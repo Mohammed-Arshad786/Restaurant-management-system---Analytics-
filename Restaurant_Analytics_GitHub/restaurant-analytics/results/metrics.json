@@ -1,0 +1,26 @@
+{
+  "selected_method": "mean_56d",
+  "selection_metric": "validation WAPE, then MAE",
+  "data_start": "2026-06-01",
+  "data_end": "2026-11-30",
+  "menu_items": 12,
+  "validation_start": "2026-10-06",
+  "validation_end": "2026-11-02",
+  "test_start": "2026-11-03",
+  "test_end": "2026-11-30",
+  "forecast_start": "2026-12-01",
+  "forecast_end": "2026-12-07",
+  "interval_target": 0.8,
+  "test_metrics": {
+    "observations": 336,
+    "actual_units": 1002,
+    "mae": 2.0995429421768708,
+    "rmse": 2.606124689070535,
+    "wape_pct": 70.40383518676931,
+    "mape_pct_nonzero": 58.837962979673655,
+    "mape_zero_rows_excluded": 79,
+    "bias_units_forecast_minus_actual": -3.375000000000002,
+    "bias_pct": -0.33682634730538946,
+    "interval_coverage_pct": 83.03571428571429
+  }
+}

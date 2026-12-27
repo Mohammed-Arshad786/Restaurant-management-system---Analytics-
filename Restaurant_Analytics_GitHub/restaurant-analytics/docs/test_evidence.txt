@@ -1,0 +1,12 @@
+Test evidence
+Date run: 2026-12-20 (Python 3.12.3)
+Command: python -m unittest discover -s tests -t . -v
+
+test_bounds_are_nonnegative (tests.test_forecast.ForecastTests.test_bounds_are_nonnegative) ... ok
+test_metrics_and_zero_actual (tests.test_forecast.ForecastTests.test_metrics_and_zero_actual) ... ok
+test_prediction_uses_only_past (tests.test_forecast.ForecastTests.test_prediction_uses_only_past) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

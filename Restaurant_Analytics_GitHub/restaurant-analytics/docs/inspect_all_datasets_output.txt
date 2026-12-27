@@ -1,0 +1,459 @@
+Output of: python scripts/inspect_all_datasets.py
+Run date: 2026-12-20, polars 2.2.0
+
+==============================
+FILE NAME: customers.csv
+==============================
+
+Dataset Shape:
+(250, 4)
+
+Column Names:
+['customer_id', 'customer_name', 'customer_segment', 'city']
+
+Missing Values:
+shape: (1, 4)
+┌─────────────┬───────────────┬──────────────────┬──────┐
+│ customer_id ┆ customer_name ┆ customer_segment ┆ city │
+│ ---         ┆ ---           ┆ ---              ┆ ---  │
+│ u32         ┆ u32           ┆ u32              ┆ u32  │
+╞═════════════╪═══════════════╪══════════════════╪══════╡
+│ 0           ┆ 0             ┆ 0                ┆ 0    │
+└─────────────┴───────────────┴──────────────────┴──────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, String]
+
+==============================
+FILE NAME: deliveries.csv
+==============================
+
+Dataset Shape:
+(1800, 4)
+
+Column Names:
+['order_id', 'delivery_time_minutes', 'delivery_status', 'order_status']
+
+Missing Values:
+shape: (1, 4)
+┌──────────┬───────────────────────┬─────────────────┬──────────────┐
+│ order_id ┆ delivery_time_minutes ┆ delivery_status ┆ order_status │
+│ ---      ┆ ---                   ┆ ---             ┆ ---          │
+│ u32      ┆ u32                   ┆ u32             ┆ u32          │
+╞══════════╪═══════════════════════╪═════════════════╪══════════════╡
+│ 0        ┆ 1225                  ┆ 0               ┆ 0            │
+└──────────┴───────────────────────┴─────────────────┴──────────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, Float64, String, String]
+
+==============================
+FILE NAME: inventory.csv
+==============================
+
+Dataset Shape:
+(10, 9)
+
+Column Names:
+['ingredient_id', 'ingredient_name', 'unit', 'opening_stock', 'unit_cost', 'used_quantity', 'remaining_stock', 'reorder_level', 'wastage_quantity']
+
+Missing Values:
+shape: (1, 9)
+┌────────────┬────────────┬──────┬────────────┬───┬────────────┬───────────┬───────────┬───────────┐
+│ ingredient ┆ ingredient ┆ unit ┆ opening_st ┆ … ┆ used_quant ┆ remaining ┆ reorder_l ┆ wastage_q │
+│ _id        ┆ _name      ┆ ---  ┆ ock        ┆   ┆ ity        ┆ _stock    ┆ evel      ┆ uantity   │
+│ ---        ┆ ---        ┆ u32  ┆ ---        ┆   ┆ ---        ┆ ---       ┆ ---       ┆ ---       │
+│ u32        ┆ u32        ┆      ┆ u32        ┆   ┆ u32        ┆ u32       ┆ u32       ┆ u32       │
+╞════════════╪════════════╪══════╪════════════╪═══╪════════════╪═══════════╪═══════════╪═══════════╡
+│ 0          ┆ 0          ┆ 0    ┆ 0          ┆ … ┆ 0          ┆ 0         ┆ 0         ┆ 0         │
+└────────────┴────────────┴──────┴────────────┴───┴────────────┴───────────┴───────────┴───────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, Int64, Int64, Float64, Float64, Float64, Float64]
+
+==============================
+FILE NAME: menu.csv
+==============================
+
+Dataset Shape:
+(12, 5)
+
+Column Names:
+['menu_item_id', 'item_name', 'category', 'selling_price', 'food_cost']
+
+Missing Values:
+shape: (1, 5)
+┌──────────────┬───────────┬──────────┬───────────────┬───────────┐
+│ menu_item_id ┆ item_name ┆ category ┆ selling_price ┆ food_cost │
+│ ---          ┆ ---       ┆ ---      ┆ ---           ┆ ---       │
+│ u32          ┆ u32       ┆ u32      ┆ u32           ┆ u32       │
+╞══════════════╪═══════════╪══════════╪═══════════════╪═══════════╡
+│ 0            ┆ 0         ┆ 0        ┆ 0             ┆ 0         │
+└──────────────┴───────────┴──────────┴───────────────┴───────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, Int64, Int64]
+
+==============================
+FILE NAME: order_items.csv
+==============================
+
+Dataset Shape:
+(3602, 6)
+
+Column Names:
+['order_item_id', 'order_id', 'menu_item_id', 'quantity', 'unit_price', 'line_total']
+
+Missing Values:
+shape: (1, 6)
+┌───────────────┬──────────┬──────────────┬──────────┬────────────┬────────────┐
+│ order_item_id ┆ order_id ┆ menu_item_id ┆ quantity ┆ unit_price ┆ line_total │
+│ ---           ┆ ---      ┆ ---          ┆ ---      ┆ ---        ┆ ---        │
+│ u32           ┆ u32      ┆ u32          ┆ u32      ┆ u32        ┆ u32        │
+╞═══════════════╪══════════╪══════════════╪══════════╪════════════╪════════════╡
+│ 0             ┆ 0        ┆ 0            ┆ 0        ┆ 0          ┆ 0          │
+└───────────────┴──────────┴──────────────┴──────────┴────────────┴────────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, Int64, Int64, Int64]
+
+==============================
+FILE NAME: orders.csv
+==============================
+
+Dataset Shape:
+(1800, 9)
+
+Column Names:
+['order_id', 'order_date', 'order_time', 'customer_id', 'order_channel', 'order_status', 'subtotal', 'discount_amount', 'total_amount']
+
+Missing Values:
+shape: (1, 9)
+┌──────────┬────────────┬───────────┬───────────┬───┬───────────┬──────────┬───────────┬───────────┐
+│ order_id ┆ order_date ┆ order_tim ┆ customer_ ┆ … ┆ order_sta ┆ subtotal ┆ discount_ ┆ total_amo │
+│ ---      ┆ ---        ┆ e         ┆ id        ┆   ┆ tus       ┆ ---      ┆ amount    ┆ unt       │
+│ u32      ┆ u32        ┆ ---       ┆ ---       ┆   ┆ ---       ┆ u32      ┆ ---       ┆ ---       │
+│          ┆            ┆ u32       ┆ u32       ┆   ┆ u32       ┆          ┆ u32       ┆ u32       │
+╞══════════╪════════════╪═══════════╪═══════════╪═══╪═══════════╪══════════╪═══════════╪═══════════╡
+│ 0        ┆ 0          ┆ 0         ┆ 0         ┆ … ┆ 0         ┆ 0        ┆ 0         ┆ 0         │
+└──────────┴────────────┴───────────┴───────────┴───┴───────────┴──────────┴───────────┴───────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, String, String, String, Int64, Float64, Float64]
+
+==============================
+FILE NAME: payments.csv
+==============================
+
+Dataset Shape:
+(1800, 4)
+
+Column Names:
+['payment_id', 'order_id', 'payment_method', 'paid_amount']
+
+Missing Values:
+shape: (1, 4)
+┌────────────┬──────────┬────────────────┬─────────────┐
+│ payment_id ┆ order_id ┆ payment_method ┆ paid_amount │
+│ ---        ┆ ---      ┆ ---            ┆ ---         │
+│ u32        ┆ u32      ┆ u32            ┆ u32         │
+╞════════════╪══════════╪════════════════╪═════════════╡
+│ 0          ┆ 0        ┆ 0              ┆ 0           │
+└────────────┴──────────┴────────────────┴─────────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, Float64]
+
+==============================
+FILE NAME: promotions.csv
+==============================
+
+Dataset Shape:
+(3, 5)
+
+Column Names:
+['promotion_id', 'promotion_name', 'start_date', 'end_date', 'discount_rate']
+
+Missing Values:
+shape: (1, 5)
+┌──────────────┬────────────────┬────────────┬──────────┬───────────────┐
+│ promotion_id ┆ promotion_name ┆ start_date ┆ end_date ┆ discount_rate │
+│ ---          ┆ ---            ┆ ---        ┆ ---      ┆ ---           │
+│ u32          ┆ u32            ┆ u32        ┆ u32      ┆ u32           │
+╞══════════════╪════════════════╪════════════╪══════════╪═══════════════╡
+│ 0            ┆ 0              ┆ 0          ┆ 0        ┆ 0             │
+└──────────────┴────────────────┴────────────┴──────────┴───────────────┘
+
+Duplicate Rows:
+0
+
+Data Types:
+[String, String, String, String, Float64]
+
+--- FIRST 10 DELIVERY ROWS ---
+shape: (10, 4)
+┌──────────┬───────────────────────┬─────────────────┬──────────────┐
+│ order_id ┆ delivery_time_minutes ┆ delivery_status ┆ order_status │
+│ ---      ┆ ---                   ┆ ---             ┆ ---          │
+│ str      ┆ f64                   ┆ str             ┆ str          │
+╞══════════╪═══════════════════════╪═════════════════╪══════════════╡
+│ O00001   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+│ O00002   ┆ null                  ┆ Not Applicable  ┆ Cancelled    │
+│ O00003   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+│ O00004   ┆ 32.0                  ┆ Delayed         ┆ Delivered    │
+│ O00005   ┆ 17.0                  ┆ Delayed         ┆ Delivered    │
+│ O00006   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+│ O00007   ┆ 58.0                  ┆ On Time         ┆ Delivered    │
+│ O00008   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+│ O00009   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+│ O00010   ┆ null                  ┆ Not Applicable  ┆ Delivered    │
+└──────────┴───────────────────────┴─────────────────┴──────────────┘
+
+--- DELIVERY STATUS COUNTS ---
+shape: (3, 2)
+┌─────────────────┬───────┐
+│ delivery_status ┆ count │
+│ ---             ┆ ---   │
+│ str             ┆ u32   │
+╞═════════════════╪═══════╡
+│ Delayed         ┆ 280   │
+│ On Time         ┆ 295   │
+│ Not Applicable  ┆ 1225  │
+└─────────────────┴───────┘
+
+--- ORDER STATUS COUNTS ---
+shape: (2, 2)
+┌──────────────┬───────┐
+│ order_status ┆ count │
+│ ---          ┆ ---   │
+│ str          ┆ u32   │
+╞══════════════╪═══════╡
+│ Delivered    ┆ 1660  │
+│ Cancelled    ┆ 140   │
+└──────────────┴───────┘
+
+--- MISSING DELIVERY TIME ---
+shape: (1_225, 2)
+┌─────────────────┬──────────────┐
+│ delivery_status ┆ order_status │
+│ ---             ┆ ---          │
+│ str             ┆ str          │
+╞═════════════════╪══════════════╡
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Cancelled    │
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Delivered    │
+│ …               ┆ …            │
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Delivered    │
+│ Not Applicable  ┆ Cancelled    │
+│ Not Applicable  ┆ Delivered    │
+└─────────────────┴──────────────┘
+
+--- MISSING DELIVERY TIME BY ORDER CHANNEL ---
+shape: (3, 3)
+┌───────────────┬─────────────────┬─────────┐
+│ order_channel ┆ delivery_status ┆ records │
+│ ---           ┆ ---             ┆ ---     │
+│ str           ┆ str             ┆ u32     │
+╞═══════════════╪═════════════════╪═════════╡
+│ Dine-in       ┆ Not Applicable  ┆ 815     │
+│ Takeaway      ┆ Not Applicable  ┆ 366     │
+│ Online        ┆ Not Applicable  ┆ 44      │
+└───────────────┴─────────────────┴─────────┘
+
+--- ONLINE ORDERS WITH MISSING DELIVERY TIME ---
+shape: (44, 4)
+┌──────────┬──────────────┬─────────────────┬───────────────────────┐
+│ order_id ┆ order_status ┆ delivery_status ┆ delivery_time_minutes │
+│ ---      ┆ ---          ┆ ---             ┆ ---                   │
+│ str      ┆ str          ┆ str             ┆ f64                   │
+╞══════════╪══════════════╪═════════════════╪═══════════════════════╡
+│ O00002   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O00087   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O00131   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O00134   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O00148   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ …        ┆ …            ┆ …               ┆ …                     │
+│ O01612   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O01689   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O01723   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O01752   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+│ O01781   ┆ Cancelled    ┆ Not Applicable  ┆ null                  │
+└──────────┴──────────────┴─────────────────┴───────────────────────┘
+
+--- ONLINE MISSING TIME BY ORDER STATUS ---
+shape: (1, 2)
+┌──────────────┬─────────┐
+│ order_status ┆ records │
+│ ---          ┆ ---     │
+│ str          ┆ u32     │
+╞══════════════╪═════════╡
+│ Cancelled    ┆ 44      │
+└──────────────┴─────────┘
+
+--- ID RELATIONSHIP VALIDATION ---
+
+Orders -> Customers
+Unmatched records: 0
+shape: (0, 1)
+┌─────────────┐
+│ customer_id │
+│ ---         │
+│ str         │
+╞═════════════╡
+└─────────────┘
+
+Order Items -> Orders
+Unmatched records: 0
+shape: (0, 1)
+┌──────────┐
+│ order_id │
+│ ---      │
+│ str      │
+╞══════════╡
+└──────────┘
+
+Order Items -> Menu
+Unmatched records: 0
+shape: (0, 1)
+┌──────────────┐
+│ menu_item_id │
+│ ---          │
+│ str          │
+╞══════════════╡
+└──────────────┘
+
+Deliveries -> Orders
+Unmatched records: 0
+shape: (0, 1)
+┌──────────┐
+│ order_id │
+│ ---      │
+│ str      │
+╞══════════╡
+└──────────┘
+
+Payments -> Orders
+Unmatched records: 0
+shape: (0, 1)
+┌──────────┐
+│ order_id │
+│ ---      │
+│ str      │
+╞══════════╡
+└──────────┘
+
+--- DUPLICATE ID VALIDATION ---
+
+customers.csv - customer_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌─────────────┬───────┐
+│ customer_id ┆ count │
+│ ---         ┆ ---   │
+│ str         ┆ u32   │
+╞═════════════╪═══════╡
+└─────────────┴───────┘
+
+orders.csv - order_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌──────────┬───────┐
+│ order_id ┆ count │
+│ ---      ┆ ---   │
+│ str      ┆ u32   │
+╞══════════╪═══════╡
+└──────────┴───────┘
+
+order_items.csv - order_item_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌───────────────┬───────┐
+│ order_item_id ┆ count │
+│ ---           ┆ ---   │
+│ str           ┆ u32   │
+╞═══════════════╪═══════╡
+└───────────────┴───────┘
+
+menu.csv - menu_item_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌──────────────┬───────┐
+│ menu_item_id ┆ count │
+│ ---          ┆ ---   │
+│ str          ┆ u32   │
+╞══════════════╪═══════╡
+└──────────────┴───────┘
+
+payments.csv - payment_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌────────────┬───────┐
+│ payment_id ┆ count │
+│ ---        ┆ ---   │
+│ str        ┆ u32   │
+╞════════════╪═══════╡
+└────────────┴───────┘
+
+deliveries.csv - order_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌──────────┬───────┐
+│ order_id ┆ count │
+│ ---      ┆ ---   │
+│ str      ┆ u32   │
+╞══════════╪═══════╡
+└──────────┴───────┘
+
+inventory.csv - ingredient_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌───────────────┬───────┐
+│ ingredient_id ┆ count │
+│ ---           ┆ ---   │
+│ str           ┆ u32   │
+╞═══════════════╪═══════╡
+└───────────────┴───────┘
+
+promotions.csv - promotion_id
+Duplicate IDs: 0
+shape: (0, 2)
+┌──────────────┬───────┐
+│ promotion_id ┆ count │
+│ ---          ┆ ---   │
+│ str          ┆ u32   │
+╞══════════════╪═══════╡
+└──────────────┴───────┘
+
+--- ORDER AMOUNT CHECK ---
+Negative amounts: 0
+Zero amounts: 0
+
+--- ORDER ITEMS CHECK ---
+Zero quantity: 0
+Negative quantity: 0
+Negative price: 0

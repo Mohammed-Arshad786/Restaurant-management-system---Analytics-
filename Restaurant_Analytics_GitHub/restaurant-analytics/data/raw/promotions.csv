@@ -1,0 +1,4 @@
+promotion_id,promotion_name,start_date,end_date,discount_rate
+PR001,Weekend Special,2026-06-01,2026-11-30,0.1
+PR002,New Customer Offer,2026-06-01,2026-11-30,0.15
+PR003,Lunch Saver,2026-06-01,2026-11-30,0.05

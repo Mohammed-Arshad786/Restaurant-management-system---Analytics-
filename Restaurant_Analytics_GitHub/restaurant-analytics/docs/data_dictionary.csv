@@ -1,0 +1,47 @@
+file,column,data_type,missing_values,description
+customers.csv,customer_id,text,0,Unique customer ID
+customers.csv,customer_name,text,0,Customer name (synthetic)
+customers.csv,customer_segment,text,0,"Customer segment (New, Occasional, Regular, Premium)"
+customers.csv,city,text,0,Customer city
+deliveries.csv,order_id,text,0,Order ID (links to orders)
+deliveries.csv,delivery_time_minutes,decimal,1225,Delivery time in minutes; empty when delivery is Not Applicable
+deliveries.csv,delivery_status,text,0,"On Time, Delayed or Not Applicable"
+deliveries.csv,order_status,text,0,Order status copied from the order
+inventory.csv,ingredient_id,text,0,Unique ingredient ID
+inventory.csv,ingredient_name,text,0,Ingredient name
+inventory.csv,unit,text,0,Unit of measure
+inventory.csv,opening_stock,integer,0,Opening stock quantity
+inventory.csv,unit_cost,integer,0,Cost per unit
+inventory.csv,used_quantity,decimal,0,Quantity used
+inventory.csv,remaining_stock,decimal,0,Stock remaining
+inventory.csv,reorder_level,decimal,0,Stock level at which to reorder
+inventory.csv,wastage_quantity,decimal,0,Quantity wasted
+menu.csv,menu_item_id,text,0,Unique menu item ID
+menu.csv,item_name,text,0,Menu item name
+menu.csv,category,text,0,Menu category
+menu.csv,selling_price,integer,0,Selling price of the item
+menu.csv,food_cost,integer,0,Food cost of the item (unit basis not verified)
+orders.csv,order_id,text,0,Unique order ID
+orders.csv,order_date,date,0,Order date (YYYY-MM-DD)
+orders.csv,order_time,text,0,Order time
+orders.csv,customer_id,text,0,Customer ID (links to customers)
+orders.csv,order_channel,text,0,Channel through which the order was placed
+orders.csv,order_status,text,0,Delivered or Cancelled
+orders.csv,subtotal,integer,0,Order value before discount
+orders.csv,discount_amount,decimal,0,Discount applied
+orders.csv,total_amount,decimal,0,Order value after discount
+order_items.csv,order_item_id,text,0,Unique line item ID
+order_items.csv,order_id,text,0,Order ID (links to orders)
+order_items.csv,menu_item_id,text,0,Menu item ID (links to menu)
+order_items.csv,quantity,integer,0,Units ordered
+order_items.csv,unit_price,integer,0,Price per unit
+order_items.csv,line_total,integer,0,Line amount
+payments.csv,payment_id,text,0,Unique payment ID
+payments.csv,order_id,text,0,Order ID (links to orders)
+payments.csv,payment_method,text,0,Payment method
+payments.csv,paid_amount,decimal,0,Amount paid
+promotions.csv,promotion_id,text,0,Unique promotion ID
+promotions.csv,promotion_name,text,0,Promotion name
+promotions.csv,start_date,date,0,Promotion start date
+promotions.csv,end_date,date,0,Promotion end date
+promotions.csv,discount_rate,decimal,0,Discount rate

@@ -1,0 +1,11 @@
+ingredient_id,ingredient_name,unit,opening_stock,unit_cost,used_quantity,remaining_stock,reorder_level,wastage_quantity
+I001,Rice,kg,120,38,43.71,76.29,30.0,1.32
+I002,Chicken,kg,55,210,42.09,12.91,13.75,2.25
+I003,Urad Dal,kg,40,115,9.74,30.26,10.0,0.58
+I004,Wheat Flour,kg,60,42,26.18,33.82,15.0,0.88
+I005,Milk,litre,80,52,44.71,35.29,20.0,0.51
+I006,Paneer,kg,25,310,39.1,-14.1,6.25,1.21
+I007,Tomato,kg,45,35,33.61,11.39,11.25,2.34
+I008,Onion,kg,70,32,5.9,64.1,17.5,0.16
+I009,Coffee Powder,kg,12,480,7.74,4.26,3.0,0.04
+I010,Cooking Oil,litre,65,145,36.76,28.24,16.25,2.82

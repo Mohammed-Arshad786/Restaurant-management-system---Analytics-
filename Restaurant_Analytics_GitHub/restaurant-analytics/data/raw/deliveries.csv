@@ -1,0 +1,1801 @@
+order_id,delivery_time_minutes,delivery_status,order_status
+O00001,,Not Applicable,Delivered
+O00002,,Not Applicable,Cancelled
+O00003,,Not Applicable,Delivered
+O00004,32.0,Delayed,Delivered
+O00005,17.0,Delayed,Delivered
+O00006,,Not Applicable,Delivered
+O00007,58.0,On Time,Delivered
+O00008,,Not Applicable,Delivered
+O00009,,Not Applicable,Delivered
+O00010,,Not Applicable,Delivered
+O00011,,Not Applicable,Delivered
+O00012,,Not Applicable,Delivered
+O00013,,Not Applicable,Delivered
+O00014,26.0,On Time,Delivered
+O00015,,Not Applicable,Delivered
+O00016,32.0,On Time,Delivered
+O00017,55.0,Delayed,Delivered
+O00018,,Not Applicable,Delivered
+O00019,53.0,On Time,Delivered
+O00020,,Not Applicable,Delivered
+O00021,,Not Applicable,Delivered
+O00022,53.0,Delayed,Delivered
+O00023,,Not Applicable,Cancelled
+O00024,,Not Applicable,Delivered
+O00025,,Not Applicable,Delivered
+O00026,,Not Applicable,Delivered
+O00027,,Not Applicable,Delivered
+O00028,,Not Applicable,Delivered
+O00029,,Not Applicable,Delivered
+O00030,,Not Applicable,Delivered
+O00031,36.0,On Time,Delivered
+O00032,,Not Applicable,Delivered
+O00033,59.0,Delayed,Delivered
+O00034,,Not Applicable,Delivered
+O00035,,Not Applicable,Delivered
+O00036,53.0,On Time,Delivered
+O00037,,Not Applicable,Delivered
+O00038,,Not Applicable,Delivered
+O00039,,Not Applicable,Delivered
+O00040,,Not Applicable,Delivered
+O00041,43.0,On Time,Delivered
+O00042,,Not Applicable,Delivered
+O00043,18.0,Delayed,Delivered
+O00044,34.0,On Time,Delivered
+O00045,33.0,On Time,Delivered
+O00046,27.0,Delayed,Delivered
+O00047,,Not Applicable,Cancelled
+O00048,,Not Applicable,Delivered
+O00049,50.0,On Time,Delivered
+O00050,,Not Applicable,Delivered
+O00051,26.0,Delayed,Delivered
+O00052,,Not Applicable,Delivered
+O00053,,Not Applicable,Delivered
+O00054,,Not Applicable,Cancelled
+O00055,,Not Applicable,Delivered
+O00056,25.0,Delayed,Delivered
+O00057,48.0,Delayed,Delivered
+O00058,49.0,Delayed,Delivered
+O00059,,Not Applicable,Delivered
+O00060,35.0,Delayed,Delivered
+O00061,,Not Applicable,Cancelled
+O00062,55.0,Delayed,Delivered
+O00063,53.0,Delayed,Delivered
+O00064,,Not Applicable,Delivered
+O00065,25.0,Delayed,Delivered
+O00066,35.0,Delayed,Delivered
+O00067,,Not Applicable,Delivered
+O00068,,Not Applicable,Delivered
+O00069,,Not Applicable,Cancelled
+O00070,,Not Applicable,Delivered
+O00071,,Not Applicable,Delivered
+O00072,,Not Applicable,Delivered
+O00073,,Not Applicable,Delivered
+O00074,44.0,Delayed,Delivered
+O00075,44.0,Delayed,Delivered
+O00076,,Not Applicable,Delivered
+O00077,18.0,Delayed,Delivered
+O00078,,Not Applicable,Delivered
+O00079,,Not Applicable,Delivered
+O00080,,Not Applicable,Delivered
+O00081,,Not Applicable,Delivered
+O00082,47.0,On Time,Delivered
+O00083,,Not Applicable,Delivered
+O00084,38.0,On Time,Delivered
+O00085,,Not Applicable,Delivered
+O00086,57.0,On Time,Delivered
+O00087,,Not Applicable,Cancelled
+O00088,,Not Applicable,Delivered
+O00089,,Not Applicable,Delivered
+O00090,,Not Applicable,Delivered
+O00091,,Not Applicable,Delivered
+O00092,56.0,On Time,Delivered
+O00093,21.0,Delayed,Delivered
+O00094,,Not Applicable,Delivered
+O00095,,Not Applicable,Delivered
+O00096,,Not Applicable,Delivered
+O00097,,Not Applicable,Delivered
+O00098,,Not Applicable,Cancelled
+O00099,,Not Applicable,Delivered
+O00100,,Not Applicable,Delivered
+O00101,,Not Applicable,Delivered
+O00102,,Not Applicable,Delivered
+O00103,51.0,On Time,Delivered
+O00104,,Not Applicable,Cancelled
+O00105,,Not Applicable,Delivered
+O00106,37.0,On Time,Delivered
+O00107,,Not Applicable,Delivered
+O00108,,Not Applicable,Delivered
+O00109,,Not Applicable,Delivered
+O00110,,Not Applicable,Delivered
+O00111,,Not Applicable,Delivered
+O00112,,Not Applicable,Delivered
+O00113,,Not Applicable,Delivered
+O00114,60.0,On Time,Delivered
+O00115,26.0,Delayed,Delivered
+O00116,23.0,Delayed,Delivered
+O00117,23.0,Delayed,Delivered
+O00118,,Not Applicable,Delivered
+O00119,,Not Applicable,Delivered
+O00120,25.0,Delayed,Delivered
+O00121,,Not Applicable,Delivered
+O00122,,Not Applicable,Delivered
+O00123,,Not Applicable,Delivered
+O00124,60.0,On Time,Delivered
+O00125,50.0,Delayed,Delivered
+O00126,37.0,On Time,Delivered
+O00127,,Not Applicable,Delivered
+O00128,,Not Applicable,Delivered
+O00129,,Not Applicable,Delivered
+O00130,,Not Applicable,Delivered
+O00131,,Not Applicable,Cancelled
+O00132,,Not Applicable,Delivered
+O00133,,Not Applicable,Delivered
+O00134,,Not Applicable,Cancelled
+O00135,,Not Applicable,Delivered
+O00136,,Not Applicable,Cancelled
+O00137,,Not Applicable,Delivered
+O00138,,Not Applicable,Delivered
+O00139,,Not Applicable,Delivered
+O00140,,Not Applicable,Delivered
+O00141,,Not Applicable,Delivered
+O00142,,Not Applicable,Delivered
+O00143,,Not Applicable,Delivered
+O00144,,Not Applicable,Delivered
+O00145,53.0,Delayed,Delivered
+O00146,44.0,On Time,Delivered
+O00147,,Not Applicable,Delivered
+O00148,,Not Applicable,Cancelled
+O00149,,Not Applicable,Delivered
+O00150,,Not Applicable,Delivered
+O00151,,Not Applicable,Delivered
+O00152,52.0,On Time,Delivered
+O00153,,Not Applicable,Cancelled
+O00154,,Not Applicable,Delivered
+O00155,,Not Applicable,Delivered
+O00156,15.0,On Time,Delivered
+O00157,,Not Applicable,Delivered
+O00158,,Not Applicable,Cancelled
+O00159,,Not Applicable,Delivered
+O00160,,Not Applicable,Delivered
+O00161,59.0,Delayed,Delivered
+O00162,23.0,Delayed,Delivered
+O00163,53.0,On Time,Delivered
+O00164,,Not Applicable,Delivered
+O00165,36.0,Delayed,Delivered
+O00166,37.0,On Time,Delivered
+O00167,,Not Applicable,Delivered
+O00168,,Not Applicable,Delivered
+O00169,59.0,On Time,Delivered
+O00170,22.0,On Time,Delivered
+O00171,,Not Applicable,Delivered
+O00172,,Not Applicable,Delivered
+O00173,30.0,On Time,Delivered
+O00174,,Not Applicable,Delivered
+O00175,,Not Applicable,Delivered
+O00176,,Not Applicable,Delivered
+O00177,51.0,Delayed,Delivered
+O00178,,Not Applicable,Delivered
+O00179,37.0,Delayed,Delivered
+O00180,,Not Applicable,Cancelled
+O00181,,Not Applicable,Delivered
+O00182,,Not Applicable,Delivered
+O00183,53.0,On Time,Delivered
+O00184,,Not Applicable,Cancelled
+O00185,,Not Applicable,Delivered
+O00186,,Not Applicable,Delivered
+O00187,,Not Applicable,Cancelled
+O00188,38.0,Delayed,Delivered
+O00189,60.0,On Time,Delivered
+O00190,51.0,Delayed,Delivered
+O00191,,Not Applicable,Delivered
+O00192,,Not Applicable,Delivered
+O00193,,Not Applicable,Delivered
+O00194,36.0,Delayed,Delivered
+O00195,,Not Applicable,Delivered
+O00196,40.0,Delayed,Delivered
+O00197,,Not Applicable,Delivered
+O00198,43.0,Delayed,Delivered
+O00199,24.0,Delayed,Delivered
+O00200,45.0,On Time,Delivered
+O00201,35.0,Delayed,Delivered
+O00202,,Not Applicable,Delivered
+O00203,,Not Applicable,Delivered
+O00204,,Not Applicable,Delivered
+O00205,54.0,On Time,Delivered
+O00206,,Not Applicable,Delivered
+O00207,,Not Applicable,Cancelled
+O00208,16.0,Delayed,Delivered
+O00209,,Not Applicable,Delivered
+O00210,26.0,On Time,Delivered
+O00211,,Not Applicable,Delivered
+O00212,,Not Applicable,Delivered
+O00213,,Not Applicable,Delivered
+O00214,,Not Applicable,Delivered
+O00215,,Not Applicable,Delivered
+O00216,,Not Applicable,Delivered
+O00217,49.0,Delayed,Delivered
+O00218,,Not Applicable,Cancelled
+O00219,42.0,On Time,Delivered
+O00220,,Not Applicable,Delivered
+O00221,39.0,Delayed,Delivered
+O00222,,Not Applicable,Cancelled
+O00223,37.0,Delayed,Delivered
+O00224,,Not Applicable,Delivered
+O00225,,Not Applicable,Delivered
+O00226,,Not Applicable,Delivered
+O00227,,Not Applicable,Delivered
+O00228,,Not Applicable,Delivered
+O00229,,Not Applicable,Delivered
+O00230,,Not Applicable,Delivered
+O00231,,Not Applicable,Delivered
+O00232,45.0,Delayed,Delivered
+O00233,,Not Applicable,Delivered
+O00234,25.0,On Time,Delivered
+O00235,,Not Applicable,Delivered
+O00236,,Not Applicable,Delivered
+O00237,,Not Applicable,Delivered
+O00238,,Not Applicable,Cancelled
+O00239,,Not Applicable,Delivered
+O00240,32.0,Delayed,Delivered
+O00241,,Not Applicable,Cancelled
+O00242,16.0,On Time,Delivered
+O00243,42.0,On Time,Delivered
+O00244,51.0,On Time,Delivered
+O00245,53.0,On Time,Delivered
+O00246,,Not Applicable,Cancelled
+O00247,,Not Applicable,Delivered
+O00248,59.0,Delayed,Delivered
+O00249,,Not Applicable,Delivered
+O00250,,Not Applicable,Cancelled
+O00251,43.0,Delayed,Delivered
+O00252,,Not Applicable,Delivered
+O00253,,Not Applicable,Delivered
+O00254,,Not Applicable,Delivered
+O00255,,Not Applicable,Delivered
+O00256,50.0,On Time,Delivered
+O00257,,Not Applicable,Delivered
+O00258,,Not Applicable,Delivered
+O00259,,Not Applicable,Delivered
+O00260,,Not Applicable,Delivered
+O00261,,Not Applicable,Cancelled
+O00262,,Not Applicable,Delivered
+O00263,,Not Applicable,Delivered
+O00264,,Not Applicable,Delivered
+O00265,18.0,Delayed,Delivered
+O00266,,Not Applicable,Delivered
+O00267,,Not Applicable,Delivered
+O00268,22.0,Delayed,Delivered
+O00269,,Not Applicable,Delivered
+O00270,,Not Applicable,Delivered
+O00271,42.0,Delayed,Delivered
+O00272,,Not Applicable,Delivered
+O00273,,Not Applicable,Delivered
+O00274,53.0,Delayed,Delivered
+O00275,,Not Applicable,Delivered
+O00276,47.0,On Time,Delivered
+O00277,,Not Applicable,Delivered
+O00278,,Not Applicable,Delivered
+O00279,,Not Applicable,Delivered
+O00280,40.0,Delayed,Delivered
+O00281,,Not Applicable,Cancelled
+O00282,21.0,Delayed,Delivered
+O00283,44.0,Delayed,Delivered
+O00284,50.0,On Time,Delivered
+O00285,,Not Applicable,Delivered
+O00286,26.0,On Time,Delivered
+O00287,16.0,Delayed,Delivered
+O00288,,Not Applicable,Delivered
+O00289,,Not Applicable,Delivered
+O00290,,Not Applicable,Delivered
+O00291,28.0,On Time,Delivered
+O00292,,Not Applicable,Delivered
+O00293,,Not Applicable,Delivered
+O00294,21.0,Delayed,Delivered
+O00295,52.0,On Time,Delivered
+O00296,,Not Applicable,Delivered
+O00297,,Not Applicable,Delivered
+O00298,,Not Applicable,Delivered
+O00299,,Not Applicable,Delivered
+O00300,48.0,On Time,Delivered
+O00301,,Not Applicable,Cancelled
+O00302,,Not Applicable,Delivered
+O00303,,Not Applicable,Delivered
+O00304,,Not Applicable,Delivered
+O00305,52.0,On Time,Delivered
+O00306,,Not Applicable,Delivered
+O00307,,Not Applicable,Delivered
+O00308,,Not Applicable,Delivered
+O00309,,Not Applicable,Delivered
+O00310,,Not Applicable,Delivered
+O00311,,Not Applicable,Delivered
+O00312,,Not Applicable,Cancelled
+O00313,39.0,On Time,Delivered
+O00314,,Not Applicable,Cancelled
+O00315,35.0,Delayed,Delivered
+O00316,60.0,On Time,Delivered
+O00317,17.0,On Time,Delivered
+O00318,,Not Applicable,Delivered
+O00319,,Not Applicable,Delivered
+O00320,,Not Applicable,Delivered
+O00321,,Not Applicable,Delivered
+O00322,,Not Applicable,Delivered
+O00323,24.0,Delayed,Delivered
+O00324,,Not Applicable,Delivered
+O00325,,Not Applicable,Delivered
+O00326,,Not Applicable,Delivered
+O00327,40.0,On Time,Delivered
+O00328,29.0,Delayed,Delivered
+O00329,39.0,Delayed,Delivered
+O00330,,Not Applicable,Delivered
+O00331,,Not Applicable,Delivered
+O00332,,Not Applicable,Cancelled
+O00333,,Not Applicable,Delivered
+O00334,37.0,On Time,Delivered
+O00335,,Not Applicable,Delivered
+O00336,25.0,On Time,Delivered
+O00337,44.0,Delayed,Delivered
+O00338,43.0,On Time,Delivered
+O00339,,Not Applicable,Cancelled
+O00340,,Not Applicable,Delivered
+O00341,22.0,On Time,Delivered
+O00342,,Not Applicable,Delivered
+O00343,41.0,Delayed,Delivered
+O00344,50.0,On Time,Delivered
+O00345,33.0,On Time,Delivered
+O00346,,Not Applicable,Delivered
+O00347,,Not Applicable,Delivered
+O00348,,Not Applicable,Delivered
+O00349,,Not Applicable,Delivered
+O00350,,Not Applicable,Delivered
+O00351,,Not Applicable,Delivered
+O00352,,Not Applicable,Delivered
+O00353,,Not Applicable,Delivered
+O00354,,Not Applicable,Delivered
+O00355,,Not Applicable,Delivered
+O00356,,Not Applicable,Delivered
+O00357,,Not Applicable,Delivered
+O00358,,Not Applicable,Delivered
+O00359,34.0,On Time,Delivered
+O00360,,Not Applicable,Delivered
+O00361,23.0,Delayed,Delivered
+O00362,,Not Applicable,Cancelled
+O00363,59.0,Delayed,Delivered
+O00364,,Not Applicable,Delivered
+O00365,51.0,On Time,Delivered
+O00366,,Not Applicable,Delivered
+O00367,,Not Applicable,Delivered
+O00368,36.0,On Time,Delivered
+O00369,,Not Applicable,Delivered
+O00370,,Not Applicable,Cancelled
+O00371,45.0,On Time,Delivered
+O00372,,Not Applicable,Delivered
+O00373,,Not Applicable,Delivered
+O00374,,Not Applicable,Delivered
+O00375,,Not Applicable,Cancelled
+O00376,,Not Applicable,Delivered
+O00377,43.0,On Time,Delivered
+O00378,44.0,Delayed,Delivered
+O00379,,Not Applicable,Delivered
+O00380,,Not Applicable,Delivered
+O00381,,Not Applicable,Delivered
+O00382,,Not Applicable,Delivered
+O00383,,Not Applicable,Delivered
+O00384,,Not Applicable,Cancelled
+O00385,57.0,On Time,Delivered
+O00386,,Not Applicable,Cancelled
+O00387,,Not Applicable,Delivered
+O00388,,Not Applicable,Delivered
+O00389,28.0,On Time,Delivered
+O00390,,Not Applicable,Delivered
+O00391,21.0,On Time,Delivered
+O00392,,Not Applicable,Delivered
+O00393,,Not Applicable,Delivered
+O00394,,Not Applicable,Delivered
+O00395,,Not Applicable,Delivered
+O00396,,Not Applicable,Delivered
+O00397,,Not Applicable,Delivered
+O00398,,Not Applicable,Cancelled
+O00399,,Not Applicable,Delivered
+O00400,,Not Applicable,Delivered
+O00401,,Not Applicable,Cancelled
+O00402,,Not Applicable,Delivered
+O00403,,Not Applicable,Delivered
+O00404,,Not Applicable,Delivered
+O00405,,Not Applicable,Delivered
+O00406,,Not Applicable,Cancelled
+O00407,,Not Applicable,Delivered
+O00408,,Not Applicable,Delivered
+O00409,,Not Applicable,Delivered
+O00410,23.0,On Time,Delivered
+O00411,,Not Applicable,Delivered
+O00412,,Not Applicable,Delivered
+O00413,,Not Applicable,Delivered
+O00414,19.0,On Time,Delivered
+O00415,,Not Applicable,Delivered
+O00416,,Not Applicable,Delivered
+O00417,46.0,On Time,Delivered
+O00418,,Not Applicable,Delivered
+O00419,,Not Applicable,Cancelled
+O00420,44.0,Delayed,Delivered
+O00421,,Not Applicable,Delivered
+O00422,,Not Applicable,Delivered
+O00423,,Not Applicable,Delivered
+O00424,16.0,On Time,Delivered
+O00425,,Not Applicable,Delivered
+O00426,,Not Applicable,Delivered
+O00427,,Not Applicable,Delivered
+O00428,52.0,Delayed,Delivered
+O00429,27.0,Delayed,Delivered
+O00430,,Not Applicable,Delivered
+O00431,,Not Applicable,Delivered
+O00432,,Not Applicable,Delivered
+O00433,,Not Applicable,Delivered
+O00434,,Not Applicable,Delivered
+O00435,18.0,Delayed,Delivered
+O00436,21.0,On Time,Delivered
+O00437,,Not Applicable,Delivered
+O00438,,Not Applicable,Delivered
+O00439,,Not Applicable,Cancelled
+O00440,16.0,Delayed,Delivered
+O00441,56.0,On Time,Delivered
+O00442,60.0,On Time,Delivered
+O00443,,Not Applicable,Delivered
+O00444,60.0,On Time,Delivered
+O00445,,Not Applicable,Delivered
+O00446,,Not Applicable,Delivered
+O00447,,Not Applicable,Delivered
+O00448,18.0,Delayed,Delivered
+O00449,,Not Applicable,Delivered
+O00450,30.0,Delayed,Delivered
+O00451,,Not Applicable,Delivered
+O00452,,Not Applicable,Delivered
+O00453,,Not Applicable,Delivered
+O00454,,Not Applicable,Delivered
+O00455,,Not Applicable,Delivered
+O00456,,Not Applicable,Delivered
+O00457,,Not Applicable,Delivered
+O00458,36.0,On Time,Delivered
+O00459,58.0,Delayed,Delivered
+O00460,,Not Applicable,Delivered
+O00461,,Not Applicable,Delivered
+O00462,32.0,Delayed,Delivered
+O00463,,Not Applicable,Delivered
+O00464,,Not Applicable,Delivered
+O00465,45.0,Delayed,Delivered
+O00466,,Not Applicable,Delivered
+O00467,,Not Applicable,Delivered
+O00468,,Not Applicable,Delivered
+O00469,,Not Applicable,Delivered
+O00470,,Not Applicable,Delivered
+O00471,,Not Applicable,Cancelled
+O00472,19.0,Delayed,Delivered
+O00473,,Not Applicable,Delivered
+O00474,,Not Applicable,Delivered
+O00475,26.0,Delayed,Delivered
+O00476,59.0,Delayed,Delivered
+O00477,54.0,On Time,Delivered
+O00478,,Not Applicable,Delivered
+O00479,,Not Applicable,Delivered
+O00480,,Not Applicable,Delivered
+O00481,44.0,Delayed,Delivered
+O00482,60.0,Delayed,Delivered
+O00483,52.0,On Time,Delivered
+O00484,,Not Applicable,Delivered
+O00485,,Not Applicable,Delivered
+O00486,,Not Applicable,Delivered
+O00487,,Not Applicable,Cancelled
+O00488,29.0,Delayed,Delivered
+O00489,,Not Applicable,Delivered
+O00490,,Not Applicable,Delivered
+O00491,,Not Applicable,Delivered
+O00492,,Not Applicable,Delivered
+O00493,,Not Applicable,Delivered
+O00494,,Not Applicable,Delivered
+O00495,,Not Applicable,Delivered
+O00496,,Not Applicable,Delivered
+O00497,,Not Applicable,Delivered
+O00498,,Not Applicable,Delivered
+O00499,58.0,On Time,Delivered
+O00500,15.0,On Time,Delivered
+O00501,34.0,On Time,Delivered
+O00502,,Not Applicable,Delivered
+O00503,,Not Applicable,Delivered
+O00504,,Not Applicable,Delivered
+O00505,,Not Applicable,Delivered
+O00506,,Not Applicable,Delivered
+O00507,,Not Applicable,Delivered
+O00508,46.0,On Time,Delivered
+O00509,,Not Applicable,Delivered
+O00510,57.0,On Time,Delivered
+O00511,24.0,Delayed,Delivered
+O00512,,Not Applicable,Delivered
+O00513,44.0,On Time,Delivered
+O00514,,Not Applicable,Delivered
+O00515,,Not Applicable,Cancelled
+O00516,,Not Applicable,Delivered
+O00517,,Not Applicable,Delivered
+O00518,,Not Applicable,Delivered
+O00519,18.0,On Time,Delivered
+O00520,,Not Applicable,Delivered
+O00521,,Not Applicable,Delivered
+O00522,,Not Applicable,Delivered
+O00523,55.0,On Time,Delivered
+O00524,,Not Applicable,Delivered
+O00525,,Not Applicable,Delivered
+O00526,20.0,Delayed,Delivered
+O00527,,Not Applicable,Delivered
+O00528,,Not Applicable,Delivered
+O00529,,Not Applicable,Delivered
+O00530,,Not Applicable,Delivered
+O00531,,Not Applicable,Delivered
+O00532,,Not Applicable,Delivered
+O00533,,Not Applicable,Delivered
+O00534,,Not Applicable,Delivered
+O00535,,Not Applicable,Delivered
+O00536,,Not Applicable,Cancelled
+O00537,,Not Applicable,Delivered
+O00538,54.0,Delayed,Delivered
+O00539,,Not Applicable,Delivered
+O00540,51.0,Delayed,Delivered
+O00541,38.0,On Time,Delivered
+O00542,,Not Applicable,Delivered
+O00543,,Not Applicable,Delivered
+O00544,,Not Applicable,Delivered
+O00545,,Not Applicable,Delivered
+O00546,,Not Applicable,Delivered
+O00547,,Not Applicable,Delivered
+O00548,22.0,Delayed,Delivered
+O00549,,Not Applicable,Delivered
+O00550,,Not Applicable,Delivered
+O00551,,Not Applicable,Delivered
+O00552,,Not Applicable,Delivered
+O00553,,Not Applicable,Delivered
+O00554,25.0,Delayed,Delivered
+O00555,27.0,On Time,Delivered
+O00556,,Not Applicable,Delivered
+O00557,,Not Applicable,Delivered
+O00558,,Not Applicable,Cancelled
+O00559,,Not Applicable,Delivered
+O00560,53.0,On Time,Delivered
+O00561,,Not Applicable,Cancelled
+O00562,,Not Applicable,Delivered
+O00563,,Not Applicable,Delivered
+O00564,23.0,Delayed,Delivered
+O00565,,Not Applicable,Delivered
+O00566,23.0,On Time,Delivered
+O00567,,Not Applicable,Delivered
+O00568,,Not Applicable,Delivered
+O00569,37.0,Delayed,Delivered
+O00570,,Not Applicable,Delivered
+O00571,,Not Applicable,Cancelled
+O00572,,Not Applicable,Delivered
+O00573,,Not Applicable,Delivered
+O00574,40.0,On Time,Delivered
+O00575,,Not Applicable,Delivered
+O00576,,Not Applicable,Delivered
+O00577,,Not Applicable,Delivered
+O00578,,Not Applicable,Delivered
+O00579,,Not Applicable,Delivered
+O00580,,Not Applicable,Delivered
+O00581,,Not Applicable,Delivered
+O00582,,Not Applicable,Delivered
+O00583,,Not Applicable,Delivered
+O00584,,Not Applicable,Delivered
+O00585,,Not Applicable,Delivered
+O00586,,Not Applicable,Delivered
+O00587,,Not Applicable,Delivered
+O00588,,Not Applicable,Delivered
+O00589,54.0,On Time,Delivered
+O00590,,Not Applicable,Cancelled
+O00591,40.0,Delayed,Delivered
+O00592,60.0,Delayed,Delivered
+O00593,,Not Applicable,Delivered
+O00594,,Not Applicable,Delivered
+O00595,,Not Applicable,Delivered
+O00596,,Not Applicable,Delivered
+O00597,35.0,On Time,Delivered
+O00598,30.0,Delayed,Delivered
+O00599,41.0,Delayed,Delivered
+O00600,34.0,Delayed,Delivered
+O00601,,Not Applicable,Delivered
+O00602,,Not Applicable,Delivered
+O00603,,Not Applicable,Delivered
+O00604,38.0,Delayed,Delivered
+O00605,,Not Applicable,Delivered
+O00606,,Not Applicable,Delivered
+O00607,,Not Applicable,Delivered
+O00608,,Not Applicable,Delivered
+O00609,,Not Applicable,Delivered
+O00610,28.0,On Time,Delivered
+O00611,,Not Applicable,Delivered
+O00612,52.0,Delayed,Delivered
+O00613,34.0,On Time,Delivered
+O00614,22.0,On Time,Delivered
+O00615,33.0,On Time,Delivered
+O00616,,Not Applicable,Delivered
+O00617,44.0,On Time,Delivered
+O00618,36.0,On Time,Delivered
+O00619,,Not Applicable,Cancelled
+O00620,,Not Applicable,Delivered
+O00621,21.0,Delayed,Delivered
+O00622,31.0,On Time,Delivered
+O00623,,Not Applicable,Delivered
+O00624,,Not Applicable,Delivered
+O00625,,Not Applicable,Delivered
+O00626,,Not Applicable,Delivered
+O00627,,Not Applicable,Delivered
+O00628,,Not Applicable,Delivered
+O00629,,Not Applicable,Delivered
+O00630,,Not Applicable,Delivered
+O00631,55.0,On Time,Delivered
+O00632,,Not Applicable,Cancelled
+O00633,54.0,On Time,Delivered
+O00634,,Not Applicable,Delivered
+O00635,40.0,On Time,Delivered
+O00636,,Not Applicable,Cancelled
+O00637,27.0,Delayed,Delivered
+O00638,,Not Applicable,Delivered
+O00639,40.0,On Time,Delivered
+O00640,17.0,On Time,Delivered
+O00641,,Not Applicable,Delivered
+O00642,,Not Applicable,Delivered
+O00643,,Not Applicable,Delivered
+O00644,,Not Applicable,Delivered
+O00645,,Not Applicable,Delivered
+O00646,,Not Applicable,Delivered
+O00647,49.0,On Time,Delivered
+O00648,58.0,On Time,Delivered
+O00649,,Not Applicable,Delivered
+O00650,,Not Applicable,Delivered
+O00651,56.0,On Time,Delivered
+O00652,28.0,On Time,Delivered
+O00653,,Not Applicable,Delivered
+O00654,55.0,Delayed,Delivered
+O00655,,Not Applicable,Delivered
+O00656,,Not Applicable,Delivered
+O00657,56.0,Delayed,Delivered
+O00658,38.0,On Time,Delivered
+O00659,,Not Applicable,Cancelled
+O00660,,Not Applicable,Delivered
+O00661,52.0,On Time,Delivered
+O00662,55.0,Delayed,Delivered
+O00663,,Not Applicable,Delivered
+O00664,52.0,Delayed,Delivered
+O00665,,Not Applicable,Delivered
+O00666,,Not Applicable,Delivered
+O00667,38.0,Delayed,Delivered
+O00668,,Not Applicable,Delivered
+O00669,,Not Applicable,Delivered
+O00670,55.0,On Time,Delivered
+O00671,55.0,Delayed,Delivered
+O00672,,Not Applicable,Delivered
+O00673,,Not Applicable,Delivered
+O00674,,Not Applicable,Delivered
+O00675,60.0,Delayed,Delivered
+O00676,,Not Applicable,Delivered
+O00677,,Not Applicable,Delivered
+O00678,47.0,Delayed,Delivered
+O00679,,Not Applicable,Delivered
+O00680,39.0,Delayed,Delivered
+O00681,36.0,On Time,Delivered
+O00682,,Not Applicable,Cancelled
+O00683,54.0,On Time,Delivered
+O00684,,Not Applicable,Delivered
+O00685,,Not Applicable,Delivered
+O00686,59.0,Delayed,Delivered
+O00687,39.0,On Time,Delivered
+O00688,,Not Applicable,Delivered
+O00689,,Not Applicable,Delivered
+O00690,,Not Applicable,Delivered
+O00691,,Not Applicable,Delivered
+O00692,,Not Applicable,Delivered
+O00693,,Not Applicable,Cancelled
+O00694,35.0,On Time,Delivered
+O00695,32.0,Delayed,Delivered
+O00696,,Not Applicable,Delivered
+O00697,19.0,Delayed,Delivered
+O00698,,Not Applicable,Delivered
+O00699,28.0,Delayed,Delivered
+O00700,,Not Applicable,Delivered
+O00701,50.0,On Time,Delivered
+O00702,20.0,Delayed,Delivered
+O00703,37.0,Delayed,Delivered
+O00704,,Not Applicable,Delivered
+O00705,,Not Applicable,Delivered
+O00706,,Not Applicable,Delivered
+O00707,,Not Applicable,Delivered
+O00708,,Not Applicable,Delivered
+O00709,,Not Applicable,Delivered
+O00710,,Not Applicable,Delivered
+O00711,,Not Applicable,Delivered
+O00712,,Not Applicable,Delivered
+O00713,,Not Applicable,Delivered
+O00714,,Not Applicable,Delivered
+O00715,,Not Applicable,Delivered
+O00716,,Not Applicable,Delivered
+O00717,,Not Applicable,Delivered
+O00718,,Not Applicable,Delivered
+O00719,39.0,Delayed,Delivered
+O00720,45.0,Delayed,Delivered
+O00721,,Not Applicable,Delivered
+O00722,,Not Applicable,Delivered
+O00723,,Not Applicable,Delivered
+O00724,,Not Applicable,Delivered
+O00725,32.0,Delayed,Delivered
+O00726,,Not Applicable,Delivered
+O00727,,Not Applicable,Delivered
+O00728,37.0,Delayed,Delivered
+O00729,,Not Applicable,Delivered
+O00730,,Not Applicable,Delivered
+O00731,,Not Applicable,Delivered
+O00732,57.0,Delayed,Delivered
+O00733,35.0,On Time,Delivered
+O00734,,Not Applicable,Delivered
+O00735,,Not Applicable,Delivered
+O00736,,Not Applicable,Delivered
+O00737,30.0,On Time,Delivered
+O00738,29.0,Delayed,Delivered
+O00739,,Not Applicable,Delivered
+O00740,54.0,On Time,Delivered
+O00741,,Not Applicable,Delivered
+O00742,,Not Applicable,Delivered
+O00743,,Not Applicable,Cancelled
+O00744,56.0,On Time,Delivered
+O00745,,Not Applicable,Delivered
+O00746,,Not Applicable,Delivered
+O00747,56.0,On Time,Delivered
+O00748,,Not Applicable,Delivered
+O00749,,Not Applicable,Delivered
+O00750,45.0,On Time,Delivered
+O00751,,Not Applicable,Cancelled
+O00752,,Not Applicable,Delivered
+O00753,,Not Applicable,Delivered
+O00754,,Not Applicable,Delivered
+O00755,,Not Applicable,Delivered
+O00756,,Not Applicable,Delivered
+O00757,,Not Applicable,Delivered
+O00758,38.0,Delayed,Delivered
+O00759,,Not Applicable,Delivered
+O00760,,Not Applicable,Delivered
+O00761,48.0,On Time,Delivered
+O00762,,Not Applicable,Delivered
+O00763,46.0,Delayed,Delivered
+O00764,,Not Applicable,Delivered
+O00765,55.0,Delayed,Delivered
+O00766,,Not Applicable,Cancelled
+O00767,,Not Applicable,Delivered
+O00768,30.0,On Time,Delivered
+O00769,,Not Applicable,Delivered
+O00770,,Not Applicable,Delivered
+O00771,,Not Applicable,Cancelled
+O00772,,Not Applicable,Cancelled
+O00773,29.0,Delayed,Delivered
+O00774,,Not Applicable,Delivered
+O00775,,Not Applicable,Cancelled
+O00776,27.0,On Time,Delivered
+O00777,47.0,On Time,Delivered
+O00778,48.0,Delayed,Delivered
+O00779,,Not Applicable,Delivered
+O00780,,Not Applicable,Cancelled
+O00781,54.0,Delayed,Delivered
+O00782,31.0,Delayed,Delivered
+O00783,,Not Applicable,Delivered
+O00784,,Not Applicable,Delivered
+O00785,,Not Applicable,Cancelled
+O00786,,Not Applicable,Delivered
+O00787,,Not Applicable,Delivered
+O00788,,Not Applicable,Delivered
+O00789,42.0,On Time,Delivered
+O00790,29.0,Delayed,Delivered
+O00791,,Not Applicable,Delivered
+O00792,,Not Applicable,Delivered
+O00793,,Not Applicable,Delivered
+O00794,,Not Applicable,Delivered
+O00795,,Not Applicable,Delivered
+O00796,31.0,On Time,Delivered
+O00797,,Not Applicable,Delivered
+O00798,,Not Applicable,Delivered
+O00799,,Not Applicable,Delivered
+O00800,,Not Applicable,Delivered
+O00801,,Not Applicable,Delivered
+O00802,,Not Applicable,Delivered
+O00803,,Not Applicable,Cancelled
+O00804,,Not Applicable,Delivered
+O00805,15.0,On Time,Delivered
+O00806,,Not Applicable,Delivered
+O00807,,Not Applicable,Delivered
+O00808,,Not Applicable,Delivered
+O00809,,Not Applicable,Delivered
+O00810,,Not Applicable,Delivered
+O00811,,Not Applicable,Delivered
+O00812,,Not Applicable,Delivered
+O00813,28.0,On Time,Delivered
+O00814,,Not Applicable,Cancelled
+O00815,,Not Applicable,Delivered
+O00816,37.0,On Time,Delivered
+O00817,,Not Applicable,Delivered
+O00818,,Not Applicable,Delivered
+O00819,60.0,On Time,Delivered
+O00820,,Not Applicable,Delivered
+O00821,,Not Applicable,Delivered
+O00822,,Not Applicable,Delivered
+O00823,,Not Applicable,Delivered
+O00824,,Not Applicable,Delivered
+O00825,,Not Applicable,Delivered
+O00826,37.0,On Time,Delivered
+O00827,,Not Applicable,Delivered
+O00828,,Not Applicable,Delivered
+O00829,,Not Applicable,Delivered
+O00830,,Not Applicable,Cancelled
+O00831,55.0,Delayed,Delivered
+O00832,51.0,Delayed,Delivered
+O00833,,Not Applicable,Delivered
+O00834,55.0,Delayed,Delivered
+O00835,,Not Applicable,Delivered
+O00836,55.0,Delayed,Delivered
+O00837,,Not Applicable,Delivered
+O00838,,Not Applicable,Delivered
+O00839,31.0,Delayed,Delivered
+O00840,59.0,On Time,Delivered
+O00841,,Not Applicable,Delivered
+O00842,26.0,Delayed,Delivered
+O00843,38.0,Delayed,Delivered
+O00844,,Not Applicable,Delivered
+O00845,38.0,On Time,Delivered
+O00846,,Not Applicable,Cancelled
+O00847,,Not Applicable,Delivered
+O00848,,Not Applicable,Delivered
+O00849,,Not Applicable,Delivered
+O00850,,Not Applicable,Cancelled
+O00851,,Not Applicable,Delivered
+O00852,34.0,On Time,Delivered
+O00853,,Not Applicable,Delivered
+O00854,,Not Applicable,Cancelled
+O00855,,Not Applicable,Delivered
+O00856,56.0,Delayed,Delivered
+O00857,,Not Applicable,Delivered
+O00858,,Not Applicable,Delivered
+O00859,,Not Applicable,Delivered
+O00860,,Not Applicable,Delivered
+O00861,55.0,On Time,Delivered
+O00862,,Not Applicable,Delivered
+O00863,,Not Applicable,Delivered
+O00864,30.0,On Time,Delivered
+O00865,,Not Applicable,Cancelled
+O00866,,Not Applicable,Delivered
+O00867,,Not Applicable,Delivered
+O00868,,Not Applicable,Delivered
+O00869,,Not Applicable,Cancelled
+O00870,,Not Applicable,Delivered
+O00871,,Not Applicable,Delivered
+O00872,46.0,On Time,Delivered
+O00873,,Not Applicable,Delivered
+O00874,58.0,Delayed,Delivered
+O00875,,Not Applicable,Delivered
+O00876,,Not Applicable,Delivered
+O00877,,Not Applicable,Delivered
+O00878,,Not Applicable,Delivered
+O00879,,Not Applicable,Cancelled
+O00880,,Not Applicable,Delivered
+O00881,,Not Applicable,Delivered
+O00882,,Not Applicable,Delivered
+O00883,18.0,On Time,Delivered
+O00884,,Not Applicable,Delivered
+O00885,,Not Applicable,Delivered
+O00886,46.0,On Time,Delivered
+O00887,,Not Applicable,Delivered
+O00888,,Not Applicable,Delivered
+O00889,16.0,Delayed,Delivered
+O00890,48.0,Delayed,Delivered
+O00891,,Not Applicable,Delivered
+O00892,,Not Applicable,Delivered
+O00893,40.0,On Time,Delivered
+O00894,,Not Applicable,Delivered
+O00895,47.0,Delayed,Delivered
+O00896,37.0,Delayed,Delivered
+O00897,57.0,On Time,Delivered
+O00898,,Not Applicable,Delivered
+O00899,,Not Applicable,Delivered
+O00900,,Not Applicable,Delivered
+O00901,,Not Applicable,Delivered
+O00902,,Not Applicable,Delivered
+O00903,,Not Applicable,Delivered
+O00904,49.0,Delayed,Delivered
+O00905,,Not Applicable,Delivered
+O00906,,Not Applicable,Delivered
+O00907,,Not Applicable,Delivered
+O00908,,Not Applicable,Delivered
+O00909,,Not Applicable,Delivered
+O00910,,Not Applicable,Delivered
+O00911,,Not Applicable,Delivered
+O00912,,Not Applicable,Delivered
+O00913,42.0,On Time,Delivered
+O00914,,Not Applicable,Delivered
+O00915,,Not Applicable,Delivered
+O00916,,Not Applicable,Cancelled
+O00917,,Not Applicable,Delivered
+O00918,,Not Applicable,Delivered
+O00919,,Not Applicable,Delivered
+O00920,45.0,Delayed,Delivered
+O00921,,Not Applicable,Delivered
+O00922,,Not Applicable,Delivered
+O00923,,Not Applicable,Delivered
+O00924,,Not Applicable,Delivered
+O00925,41.0,Delayed,Delivered
+O00926,,Not Applicable,Delivered
+O00927,,Not Applicable,Delivered
+O00928,,Not Applicable,Delivered
+O00929,,Not Applicable,Cancelled
+O00930,,Not Applicable,Delivered
+O00931,,Not Applicable,Delivered
+O00932,15.0,Delayed,Delivered
+O00933,,Not Applicable,Delivered
+O00934,60.0,Delayed,Delivered
+O00935,49.0,On Time,Delivered
+O00936,58.0,Delayed,Delivered
+O00937,,Not Applicable,Delivered
+O00938,37.0,Delayed,Delivered
+O00939,,Not Applicable,Cancelled
+O00940,26.0,On Time,Delivered
+O00941,,Not Applicable,Delivered
+O00942,22.0,On Time,Delivered
+O00943,,Not Applicable,Cancelled
+O00944,33.0,On Time,Delivered
+O00945,,Not Applicable,Cancelled
+O00946,49.0,On Time,Delivered
+O00947,,Not Applicable,Delivered
+O00948,,Not Applicable,Delivered
+O00949,,Not Applicable,Delivered
+O00950,,Not Applicable,Delivered
+O00951,17.0,Delayed,Delivered
+O00952,35.0,On Time,Delivered
+O00953,,Not Applicable,Delivered
+O00954,41.0,On Time,Delivered
+O00955,34.0,On Time,Delivered
+O00956,49.0,On Time,Delivered
+O00957,,Not Applicable,Delivered
+O00958,,Not Applicable,Delivered
+O00959,24.0,On Time,Delivered
+O00960,39.0,Delayed,Delivered
+O00961,17.0,On Time,Delivered
+O00962,,Not Applicable,Delivered
+O00963,42.0,On Time,Delivered
+O00964,,Not Applicable,Cancelled
+O00965,35.0,On Time,Delivered
+O00966,,Not Applicable,Delivered
+O00967,33.0,On Time,Delivered
+O00968,,Not Applicable,Delivered
+O00969,23.0,Delayed,Delivered
+O00970,49.0,Delayed,Delivered
+O00971,,Not Applicable,Delivered
+O00972,,Not Applicable,Delivered
+O00973,,Not Applicable,Cancelled
+O00974,,Not Applicable,Delivered
+O00975,,Not Applicable,Delivered
+O00976,,Not Applicable,Delivered
+O00977,,Not Applicable,Cancelled
+O00978,,Not Applicable,Cancelled
+O00979,29.0,On Time,Delivered
+O00980,,Not Applicable,Delivered
+O00981,,Not Applicable,Delivered
+O00982,,Not Applicable,Delivered
+O00983,34.0,Delayed,Delivered
+O00984,52.0,Delayed,Delivered
+O00985,,Not Applicable,Delivered
+O00986,,Not Applicable,Delivered
+O00987,56.0,Delayed,Delivered
+O00988,33.0,Delayed,Delivered
+O00989,27.0,On Time,Delivered
+O00990,,Not Applicable,Cancelled
+O00991,21.0,Delayed,Delivered
+O00992,28.0,On Time,Delivered
+O00993,,Not Applicable,Delivered
+O00994,,Not Applicable,Delivered
+O00995,41.0,On Time,Delivered
+O00996,59.0,On Time,Delivered
+O00997,15.0,Delayed,Delivered
+O00998,,Not Applicable,Delivered
+O00999,,Not Applicable,Delivered
+O01000,,Not Applicable,Delivered
+O01001,,Not Applicable,Delivered
+O01002,24.0,On Time,Delivered
+O01003,17.0,On Time,Delivered
+O01004,,Not Applicable,Delivered
+O01005,,Not Applicable,Delivered
+O01006,,Not Applicable,Delivered
+O01007,55.0,On Time,Delivered
+O01008,15.0,Delayed,Delivered
+O01009,,Not Applicable,Delivered
+O01010,,Not Applicable,Delivered
+O01011,,Not Applicable,Delivered
+O01012,,Not Applicable,Cancelled
+O01013,,Not Applicable,Delivered
+O01014,,Not Applicable,Delivered
+O01015,,Not Applicable,Delivered
+O01016,,Not Applicable,Delivered
+O01017,23.0,Delayed,Delivered
+O01018,,Not Applicable,Delivered
+O01019,,Not Applicable,Delivered
+O01020,,Not Applicable,Delivered
+O01021,22.0,Delayed,Delivered
+O01022,27.0,On Time,Delivered
+O01023,42.0,Delayed,Delivered
+O01024,32.0,Delayed,Delivered
+O01025,22.0,On Time,Delivered
+O01026,46.0,Delayed,Delivered
+O01027,,Not Applicable,Delivered
+O01028,,Not Applicable,Delivered
+O01029,,Not Applicable,Delivered
+O01030,,Not Applicable,Delivered
+O01031,58.0,Delayed,Delivered
+O01032,,Not Applicable,Delivered
+O01033,,Not Applicable,Delivered
+O01034,,Not Applicable,Cancelled
+O01035,,Not Applicable,Delivered
+O01036,,Not Applicable,Delivered
+O01037,36.0,On Time,Delivered
+O01038,,Not Applicable,Delivered
+O01039,22.0,On Time,Delivered
+O01040,,Not Applicable,Delivered
+O01041,49.0,On Time,Delivered
+O01042,,Not Applicable,Delivered
+O01043,30.0,On Time,Delivered
+O01044,,Not Applicable,Delivered
+O01045,,Not Applicable,Delivered
+O01046,41.0,Delayed,Delivered
+O01047,,Not Applicable,Delivered
+O01048,,Not Applicable,Delivered
+O01049,46.0,Delayed,Delivered
+O01050,,Not Applicable,Delivered
+O01051,39.0,Delayed,Delivered
+O01052,,Not Applicable,Delivered
+O01053,27.0,On Time,Delivered
+O01054,50.0,On Time,Delivered
+O01055,,Not Applicable,Cancelled
+O01056,56.0,Delayed,Delivered
+O01057,,Not Applicable,Delivered
+O01058,,Not Applicable,Delivered
+O01059,,Not Applicable,Delivered
+O01060,,Not Applicable,Delivered
+O01061,33.0,On Time,Delivered
+O01062,,Not Applicable,Delivered
+O01063,54.0,On Time,Delivered
+O01064,,Not Applicable,Cancelled
+O01065,,Not Applicable,Delivered
+O01066,,Not Applicable,Delivered
+O01067,,Not Applicable,Delivered
+O01068,,Not Applicable,Delivered
+O01069,,Not Applicable,Delivered
+O01070,51.0,Delayed,Delivered
+O01071,,Not Applicable,Delivered
+O01072,31.0,Delayed,Delivered
+O01073,,Not Applicable,Delivered
+O01074,,Not Applicable,Delivered
+O01075,,Not Applicable,Delivered
+O01076,,Not Applicable,Delivered
+O01077,,Not Applicable,Delivered
+O01078,,Not Applicable,Delivered
+O01079,,Not Applicable,Delivered
+O01080,30.0,Delayed,Delivered
+O01081,,Not Applicable,Delivered
+O01082,,Not Applicable,Delivered
+O01083,,Not Applicable,Delivered
+O01084,,Not Applicable,Delivered
+O01085,,Not Applicable,Delivered
+O01086,,Not Applicable,Cancelled
+O01087,,Not Applicable,Delivered
+O01088,45.0,Delayed,Delivered
+O01089,,Not Applicable,Delivered
+O01090,,Not Applicable,Delivered
+O01091,,Not Applicable,Delivered
+O01092,,Not Applicable,Delivered
+O01093,32.0,On Time,Delivered
+O01094,,Not Applicable,Delivered
+O01095,,Not Applicable,Cancelled
+O01096,,Not Applicable,Delivered
+O01097,44.0,On Time,Delivered
+O01098,50.0,Delayed,Delivered
+O01099,,Not Applicable,Delivered
+O01100,,Not Applicable,Delivered
+O01101,,Not Applicable,Delivered
+O01102,18.0,Delayed,Delivered
+O01103,,Not Applicable,Delivered
+O01104,,Not Applicable,Delivered
+O01105,54.0,On Time,Delivered
+O01106,,Not Applicable,Delivered
+O01107,40.0,Delayed,Delivered
+O01108,60.0,On Time,Delivered
+O01109,51.0,On Time,Delivered
+O01110,48.0,Delayed,Delivered
+O01111,,Not Applicable,Delivered
+O01112,23.0,On Time,Delivered
+O01113,,Not Applicable,Delivered
+O01114,,Not Applicable,Delivered
+O01115,,Not Applicable,Delivered
+O01116,,Not Applicable,Delivered
+O01117,,Not Applicable,Delivered
+O01118,,Not Applicable,Cancelled
+O01119,,Not Applicable,Delivered
+O01120,,Not Applicable,Delivered
+O01121,,Not Applicable,Delivered
+O01122,47.0,On Time,Delivered
+O01123,,Not Applicable,Delivered
+O01124,33.0,Delayed,Delivered
+O01125,,Not Applicable,Delivered
+O01126,52.0,On Time,Delivered
+O01127,,Not Applicable,Delivered
+O01128,,Not Applicable,Delivered
+O01129,41.0,On Time,Delivered
+O01130,,Not Applicable,Delivered
+O01131,17.0,On Time,Delivered
+O01132,,Not Applicable,Delivered
+O01133,,Not Applicable,Delivered
+O01134,,Not Applicable,Delivered
+O01135,20.0,Delayed,Delivered
+O01136,53.0,On Time,Delivered
+O01137,,Not Applicable,Delivered
+O01138,57.0,On Time,Delivered
+O01139,29.0,On Time,Delivered
+O01140,,Not Applicable,Delivered
+O01141,,Not Applicable,Delivered
+O01142,,Not Applicable,Cancelled
+O01143,31.0,Delayed,Delivered
+O01144,36.0,On Time,Delivered
+O01145,,Not Applicable,Delivered
+O01146,46.0,On Time,Delivered
+O01147,,Not Applicable,Delivered
+O01148,,Not Applicable,Delivered
+O01149,,Not Applicable,Delivered
+O01150,29.0,Delayed,Delivered
+O01151,24.0,Delayed,Delivered
+O01152,,Not Applicable,Cancelled
+O01153,43.0,On Time,Delivered
+O01154,,Not Applicable,Delivered
+O01155,,Not Applicable,Delivered
+O01156,,Not Applicable,Delivered
+O01157,,Not Applicable,Delivered
+O01158,48.0,On Time,Delivered
+O01159,60.0,Delayed,Delivered
+O01160,,Not Applicable,Delivered
+O01161,,Not Applicable,Cancelled
+O01162,,Not Applicable,Delivered
+O01163,,Not Applicable,Delivered
+O01164,,Not Applicable,Delivered
+O01165,,Not Applicable,Delivered
+O01166,,Not Applicable,Delivered
+O01167,,Not Applicable,Delivered
+O01168,,Not Applicable,Cancelled
+O01169,56.0,Delayed,Delivered
+O01170,,Not Applicable,Delivered
+O01171,15.0,On Time,Delivered
+O01172,,Not Applicable,Delivered
+O01173,29.0,Delayed,Delivered
+O01174,,Not Applicable,Delivered
+O01175,37.0,Delayed,Delivered
+O01176,23.0,On Time,Delivered
+O01177,,Not Applicable,Cancelled
+O01178,,Not Applicable,Delivered
+O01179,,Not Applicable,Delivered
+O01180,54.0,On Time,Delivered
+O01181,40.0,Delayed,Delivered
+O01182,,Not Applicable,Delivered
+O01183,19.0,On Time,Delivered
+O01184,,Not Applicable,Delivered
+O01185,,Not Applicable,Delivered
+O01186,,Not Applicable,Delivered
+O01187,,Not Applicable,Delivered
+O01188,38.0,Delayed,Delivered
+O01189,,Not Applicable,Delivered
+O01190,27.0,On Time,Delivered
+O01191,21.0,Delayed,Delivered
+O01192,,Not Applicable,Delivered
+O01193,30.0,Delayed,Delivered
+O01194,,Not Applicable,Delivered
+O01195,15.0,Delayed,Delivered
+O01196,,Not Applicable,Delivered
+O01197,,Not Applicable,Delivered
+O01198,,Not Applicable,Delivered
+O01199,,Not Applicable,Delivered
+O01200,,Not Applicable,Delivered
+O01201,,Not Applicable,Delivered
+O01202,,Not Applicable,Delivered
+O01203,30.0,On Time,Delivered
+O01204,32.0,Delayed,Delivered
+O01205,,Not Applicable,Cancelled
+O01206,60.0,On Time,Delivered
+O01207,,Not Applicable,Cancelled
+O01208,59.0,On Time,Delivered
+O01209,55.0,On Time,Delivered
+O01210,44.0,Delayed,Delivered
+O01211,,Not Applicable,Delivered
+O01212,36.0,On Time,Delivered
+O01213,,Not Applicable,Delivered
+O01214,27.0,On Time,Delivered
+O01215,31.0,On Time,Delivered
+O01216,58.0,On Time,Delivered
+O01217,,Not Applicable,Delivered
+O01218,,Not Applicable,Delivered
+O01219,,Not Applicable,Delivered
+O01220,,Not Applicable,Delivered
+O01221,,Not Applicable,Delivered
+O01222,17.0,Delayed,Delivered
+O01223,60.0,On Time,Delivered
+O01224,,Not Applicable,Delivered
+O01225,35.0,Delayed,Delivered
+O01226,,Not Applicable,Delivered
+O01227,,Not Applicable,Delivered
+O01228,25.0,On Time,Delivered
+O01229,25.0,Delayed,Delivered
+O01230,43.0,Delayed,Delivered
+O01231,,Not Applicable,Delivered
+O01232,22.0,Delayed,Delivered
+O01233,,Not Applicable,Delivered
+O01234,,Not Applicable,Delivered
+O01235,,Not Applicable,Cancelled
+O01236,,Not Applicable,Delivered
+O01237,,Not Applicable,Delivered
+O01238,,Not Applicable,Delivered
+O01239,,Not Applicable,Delivered
+O01240,42.0,Delayed,Delivered
+O01241,,Not Applicable,Delivered
+O01242,53.0,Delayed,Delivered
+O01243,,Not Applicable,Delivered
+O01244,,Not Applicable,Delivered
+O01245,,Not Applicable,Delivered
+O01246,21.0,On Time,Delivered
+O01247,,Not Applicable,Delivered
+O01248,,Not Applicable,Delivered
+O01249,,Not Applicable,Delivered
+O01250,52.0,On Time,Delivered
+O01251,,Not Applicable,Delivered
+O01252,,Not Applicable,Delivered
+O01253,,Not Applicable,Delivered
+O01254,46.0,On Time,Delivered
+O01255,,Not Applicable,Delivered
+O01256,,Not Applicable,Delivered
+O01257,34.0,On Time,Delivered
+O01258,54.0,On Time,Delivered
+O01259,,Not Applicable,Delivered
+O01260,37.0,On Time,Delivered
+O01261,,Not Applicable,Delivered
+O01262,,Not Applicable,Delivered
+O01263,,Not Applicable,Delivered
+O01264,45.0,On Time,Delivered
+O01265,,Not Applicable,Delivered
+O01266,,Not Applicable,Delivered
+O01267,40.0,Delayed,Delivered
+O01268,,Not Applicable,Delivered
+O01269,31.0,On Time,Delivered
+O01270,,Not Applicable,Delivered
+O01271,,Not Applicable,Delivered
+O01272,36.0,Delayed,Delivered
+O01273,20.0,On Time,Delivered
+O01274,52.0,On Time,Delivered
+O01275,,Not Applicable,Delivered
+O01276,43.0,On Time,Delivered
+O01277,43.0,On Time,Delivered
+O01278,,Not Applicable,Delivered
+O01279,17.0,On Time,Delivered
+O01280,,Not Applicable,Cancelled
+O01281,,Not Applicable,Delivered
+O01282,,Not Applicable,Delivered
+O01283,40.0,On Time,Delivered
+O01284,27.0,On Time,Delivered
+O01285,,Not Applicable,Delivered
+O01286,,Not Applicable,Delivered
+O01287,23.0,On Time,Delivered
+O01288,,Not Applicable,Cancelled
+O01289,19.0,On Time,Delivered
+O01290,,Not Applicable,Delivered
+O01291,,Not Applicable,Delivered
+O01292,,Not Applicable,Delivered
+O01293,,Not Applicable,Delivered
+O01294,43.0,Delayed,Delivered
+O01295,47.0,Delayed,Delivered
+O01296,45.0,Delayed,Delivered
+O01297,,Not Applicable,Cancelled
+O01298,,Not Applicable,Cancelled
+O01299,,Not Applicable,Delivered
+O01300,,Not Applicable,Delivered
+O01301,,Not Applicable,Cancelled
+O01302,,Not Applicable,Delivered
+O01303,,Not Applicable,Delivered
+O01304,,Not Applicable,Cancelled
+O01305,28.0,On Time,Delivered
+O01306,,Not Applicable,Delivered
+O01307,,Not Applicable,Delivered
+O01308,,Not Applicable,Delivered
+O01309,55.0,On Time,Delivered
+O01310,,Not Applicable,Delivered
+O01311,,Not Applicable,Delivered
+O01312,56.0,Delayed,Delivered
+O01313,,Not Applicable,Delivered
+O01314,,Not Applicable,Delivered
+O01315,,Not Applicable,Delivered
+O01316,47.0,Delayed,Delivered
+O01317,,Not Applicable,Delivered
+O01318,,Not Applicable,Delivered
+O01319,,Not Applicable,Delivered
+O01320,,Not Applicable,Cancelled
+O01321,41.0,Delayed,Delivered
+O01322,41.0,On Time,Delivered
+O01323,,Not Applicable,Delivered
+O01324,,Not Applicable,Delivered
+O01325,,Not Applicable,Delivered
+O01326,,Not Applicable,Delivered
+O01327,,Not Applicable,Delivered
+O01328,,Not Applicable,Delivered
+O01329,,Not Applicable,Delivered
+O01330,,Not Applicable,Delivered
+O01331,49.0,On Time,Delivered
+O01332,,Not Applicable,Cancelled
+O01333,,Not Applicable,Delivered
+O01334,,Not Applicable,Delivered
+O01335,46.0,Delayed,Delivered
+O01336,,Not Applicable,Delivered
+O01337,,Not Applicable,Delivered
+O01338,,Not Applicable,Delivered
+O01339,,Not Applicable,Delivered
+O01340,,Not Applicable,Cancelled
+O01341,22.0,Delayed,Delivered
+O01342,,Not Applicable,Delivered
+O01343,,Not Applicable,Delivered
+O01344,,Not Applicable,Delivered
+O01345,,Not Applicable,Delivered
+O01346,39.0,Delayed,Delivered
+O01347,,Not Applicable,Delivered
+O01348,24.0,On Time,Delivered
+O01349,47.0,Delayed,Delivered
+O01350,,Not Applicable,Delivered
+O01351,,Not Applicable,Delivered
+O01352,23.0,Delayed,Delivered
+O01353,,Not Applicable,Delivered
+O01354,,Not Applicable,Delivered
+O01355,,Not Applicable,Delivered
+O01356,49.0,On Time,Delivered
+O01357,,Not Applicable,Delivered
+O01358,,Not Applicable,Cancelled
+O01359,,Not Applicable,Delivered
+O01360,,Not Applicable,Delivered
+O01361,57.0,On Time,Delivered
+O01362,,Not Applicable,Delivered
+O01363,,Not Applicable,Delivered
+O01364,,Not Applicable,Delivered
+O01365,,Not Applicable,Delivered
+O01366,,Not Applicable,Delivered
+O01367,44.0,On Time,Delivered
+O01368,35.0,Delayed,Delivered
+O01369,49.0,On Time,Delivered
+O01370,,Not Applicable,Cancelled
+O01371,,Not Applicable,Delivered
+O01372,,Not Applicable,Delivered
+O01373,26.0,Delayed,Delivered
+O01374,,Not Applicable,Delivered
+O01375,,Not Applicable,Delivered
+O01376,,Not Applicable,Delivered
+O01377,,Not Applicable,Delivered
+O01378,,Not Applicable,Delivered
+O01379,,Not Applicable,Delivered
+O01380,,Not Applicable,Delivered
+O01381,55.0,Delayed,Delivered
+O01382,,Not Applicable,Delivered
+O01383,,Not Applicable,Delivered
+O01384,,Not Applicable,Delivered
+O01385,35.0,On Time,Delivered
+O01386,,Not Applicable,Delivered
+O01387,,Not Applicable,Cancelled
+O01388,60.0,Delayed,Delivered
+O01389,57.0,Delayed,Delivered
+O01390,,Not Applicable,Delivered
+O01391,,Not Applicable,Delivered
+O01392,,Not Applicable,Delivered
+O01393,,Not Applicable,Delivered
+O01394,,Not Applicable,Delivered
+O01395,,Not Applicable,Delivered
+O01396,,Not Applicable,Cancelled
+O01397,,Not Applicable,Delivered
+O01398,,Not Applicable,Delivered
+O01399,,Not Applicable,Cancelled
+O01400,,Not Applicable,Delivered
+O01401,39.0,Delayed,Delivered
+O01402,,Not Applicable,Delivered
+O01403,44.0,On Time,Delivered
+O01404,,Not Applicable,Delivered
+O01405,27.0,On Time,Delivered
+O01406,,Not Applicable,Delivered
+O01407,59.0,Delayed,Delivered
+O01408,,Not Applicable,Delivered
+O01409,54.0,On Time,Delivered
+O01410,,Not Applicable,Delivered
+O01411,,Not Applicable,Cancelled
+O01412,,Not Applicable,Delivered
+O01413,58.0,Delayed,Delivered
+O01414,,Not Applicable,Delivered
+O01415,,Not Applicable,Delivered
+O01416,48.0,On Time,Delivered
+O01417,57.0,Delayed,Delivered
+O01418,,Not Applicable,Delivered
+O01419,15.0,Delayed,Delivered
+O01420,29.0,Delayed,Delivered
+O01421,,Not Applicable,Delivered
+O01422,,Not Applicable,Delivered
+O01423,,Not Applicable,Delivered
+O01424,40.0,Delayed,Delivered
+O01425,,Not Applicable,Delivered
+O01426,41.0,Delayed,Delivered
+O01427,,Not Applicable,Delivered
+O01428,,Not Applicable,Delivered
+O01429,39.0,On Time,Delivered
+O01430,26.0,Delayed,Delivered
+O01431,,Not Applicable,Cancelled
+O01432,35.0,On Time,Delivered
+O01433,24.0,On Time,Delivered
+O01434,,Not Applicable,Delivered
+O01435,,Not Applicable,Delivered
+O01436,29.0,Delayed,Delivered
+O01437,29.0,Delayed,Delivered
+O01438,,Not Applicable,Delivered
+O01439,22.0,Delayed,Delivered
+O01440,35.0,Delayed,Delivered
+O01441,,Not Applicable,Delivered
+O01442,,Not Applicable,Delivered
+O01443,,Not Applicable,Cancelled
+O01444,,Not Applicable,Delivered
+O01445,31.0,On Time,Delivered
+O01446,,Not Applicable,Delivered
+O01447,,Not Applicable,Delivered
+O01448,24.0,Delayed,Delivered
+O01449,,Not Applicable,Delivered
+O01450,,Not Applicable,Delivered
+O01451,53.0,Delayed,Delivered
+O01452,,Not Applicable,Delivered
+O01453,,Not Applicable,Delivered
+O01454,,Not Applicable,Delivered
+O01455,,Not Applicable,Delivered
+O01456,,Not Applicable,Delivered
+O01457,,Not Applicable,Delivered
+O01458,,Not Applicable,Delivered
+O01459,23.0,Delayed,Delivered
+O01460,,Not Applicable,Delivered
+O01461,,Not Applicable,Delivered
+O01462,,Not Applicable,Delivered
+O01463,,Not Applicable,Delivered
+O01464,,Not Applicable,Delivered
+O01465,,Not Applicable,Delivered
+O01466,,Not Applicable,Delivered
+O01467,,Not Applicable,Cancelled
+O01468,,Not Applicable,Delivered
+O01469,,Not Applicable,Delivered
+O01470,,Not Applicable,Delivered
+O01471,,Not Applicable,Delivered
+O01472,52.0,On Time,Delivered
+O01473,,Not Applicable,Delivered
+O01474,,Not Applicable,Cancelled
+O01475,,Not Applicable,Delivered
+O01476,,Not Applicable,Delivered
+O01477,,Not Applicable,Delivered
+O01478,,Not Applicable,Delivered
+O01479,44.0,Delayed,Delivered
+O01480,17.0,Delayed,Delivered
+O01481,,Not Applicable,Delivered
+O01482,,Not Applicable,Delivered
+O01483,39.0,Delayed,Delivered
+O01484,,Not Applicable,Delivered
+O01485,,Not Applicable,Delivered
+O01486,49.0,Delayed,Delivered
+O01487,57.0,On Time,Delivered
+O01488,,Not Applicable,Delivered
+O01489,,Not Applicable,Delivered
+O01490,,Not Applicable,Delivered
+O01491,54.0,On Time,Delivered
+O01492,,Not Applicable,Delivered
+O01493,,Not Applicable,Delivered
+O01494,,Not Applicable,Delivered
+O01495,,Not Applicable,Delivered
+O01496,,Not Applicable,Delivered
+O01497,,Not Applicable,Delivered
+O01498,19.0,Delayed,Delivered
+O01499,,Not Applicable,Cancelled
+O01500,,Not Applicable,Delivered
+O01501,,Not Applicable,Delivered
+O01502,,Not Applicable,Delivered
+O01503,,Not Applicable,Delivered
+O01504,,Not Applicable,Delivered
+O01505,,Not Applicable,Delivered
+O01506,,Not Applicable,Delivered
+O01507,,Not Applicable,Cancelled
+O01508,,Not Applicable,Delivered
+O01509,,Not Applicable,Cancelled
+O01510,,Not Applicable,Delivered
+O01511,50.0,Delayed,Delivered
+O01512,,Not Applicable,Delivered
+O01513,,Not Applicable,Delivered
+O01514,,Not Applicable,Delivered
+O01515,36.0,On Time,Delivered
+O01516,,Not Applicable,Delivered
+O01517,46.0,On Time,Delivered
+O01518,,Not Applicable,Delivered
+O01519,,Not Applicable,Delivered
+O01520,,Not Applicable,Delivered
+O01521,,Not Applicable,Delivered
+O01522,,Not Applicable,Delivered
+O01523,35.0,On Time,Delivered
+O01524,,Not Applicable,Delivered
+O01525,,Not Applicable,Delivered
+O01526,24.0,On Time,Delivered
+O01527,24.0,Delayed,Delivered
+O01528,,Not Applicable,Delivered
+O01529,,Not Applicable,Delivered
+O01530,,Not Applicable,Delivered
+O01531,29.0,On Time,Delivered
+O01532,,Not Applicable,Delivered
+O01533,,Not Applicable,Delivered
+O01534,,Not Applicable,Cancelled
+O01535,,Not Applicable,Delivered
+O01536,15.0,Delayed,Delivered
+O01537,32.0,Delayed,Delivered
+O01538,,Not Applicable,Delivered
+O01539,15.0,Delayed,Delivered
+O01540,,Not Applicable,Delivered
+O01541,,Not Applicable,Delivered
+O01542,,Not Applicable,Delivered
+O01543,,Not Applicable,Delivered
+O01544,29.0,Delayed,Delivered
+O01545,,Not Applicable,Cancelled
+O01546,,Not Applicable,Delivered
+O01547,28.0,Delayed,Delivered
+O01548,,Not Applicable,Delivered
+O01549,27.0,Delayed,Delivered
+O01550,,Not Applicable,Delivered
+O01551,,Not Applicable,Delivered
+O01552,,Not Applicable,Delivered
+O01553,53.0,On Time,Delivered
+O01554,,Not Applicable,Delivered
+O01555,,Not Applicable,Delivered
+O01556,,Not Applicable,Cancelled
+O01557,,Not Applicable,Delivered
+O01558,,Not Applicable,Cancelled
+O01559,16.0,On Time,Delivered
+O01560,52.0,Delayed,Delivered
+O01561,58.0,Delayed,Delivered
+O01562,18.0,Delayed,Delivered
+O01563,37.0,On Time,Delivered
+O01564,,Not Applicable,Delivered
+O01565,,Not Applicable,Delivered
+O01566,,Not Applicable,Delivered
+O01567,,Not Applicable,Delivered
+O01568,,Not Applicable,Delivered
+O01569,,Not Applicable,Delivered
+O01570,,Not Applicable,Delivered
+O01571,,Not Applicable,Delivered
+O01572,40.0,On Time,Delivered
+O01573,,Not Applicable,Delivered
+O01574,,Not Applicable,Delivered
+O01575,,Not Applicable,Cancelled
+O01576,,Not Applicable,Delivered
+O01577,,Not Applicable,Delivered
+O01578,,Not Applicable,Delivered
+O01579,,Not Applicable,Delivered
+O01580,,Not Applicable,Delivered
+O01581,,Not Applicable,Delivered
+O01582,,Not Applicable,Delivered
+O01583,22.0,Delayed,Delivered
+O01584,,Not Applicable,Delivered
+O01585,50.0,On Time,Delivered
+O01586,,Not Applicable,Delivered
+O01587,43.0,Delayed,Delivered
+O01588,,Not Applicable,Delivered
+O01589,22.0,Delayed,Delivered
+O01590,24.0,Delayed,Delivered
+O01591,16.0,Delayed,Delivered
+O01592,,Not Applicable,Delivered
+O01593,,Not Applicable,Delivered
+O01594,,Not Applicable,Delivered
+O01595,19.0,On Time,Delivered
+O01596,,Not Applicable,Cancelled
+O01597,,Not Applicable,Cancelled
+O01598,,Not Applicable,Delivered
+O01599,57.0,On Time,Delivered
+O01600,,Not Applicable,Delivered
+O01601,,Not Applicable,Delivered
+O01602,38.0,On Time,Delivered
+O01603,,Not Applicable,Delivered
+O01604,,Not Applicable,Delivered
+O01605,48.0,Delayed,Delivered
+O01606,,Not Applicable,Delivered
+O01607,20.0,Delayed,Delivered
+O01608,36.0,Delayed,Delivered
+O01609,,Not Applicable,Delivered
+O01610,,Not Applicable,Delivered
+O01611,,Not Applicable,Delivered
+O01612,,Not Applicable,Cancelled
+O01613,,Not Applicable,Cancelled
+O01614,30.0,On Time,Delivered
+O01615,50.0,On Time,Delivered
+O01616,,Not Applicable,Delivered
+O01617,31.0,On Time,Delivered
+O01618,,Not Applicable,Delivered
+O01619,,Not Applicable,Delivered
+O01620,,Not Applicable,Delivered
+O01621,,Not Applicable,Delivered
+O01622,,Not Applicable,Delivered
+O01623,,Not Applicable,Delivered
+O01624,,Not Applicable,Delivered
+O01625,,Not Applicable,Delivered
+O01626,,Not Applicable,Delivered
+O01627,,Not Applicable,Delivered
+O01628,,Not Applicable,Delivered
+O01629,,Not Applicable,Delivered
+O01630,,Not Applicable,Delivered
+O01631,28.0,On Time,Delivered
+O01632,48.0,Delayed,Delivered
+O01633,,Not Applicable,Delivered
+O01634,,Not Applicable,Delivered
+O01635,20.0,On Time,Delivered
+O01636,44.0,On Time,Delivered
+O01637,,Not Applicable,Delivered
+O01638,,Not Applicable,Delivered
+O01639,,Not Applicable,Delivered
+O01640,,Not Applicable,Delivered
+O01641,,Not Applicable,Delivered
+O01642,53.0,On Time,Delivered
+O01643,,Not Applicable,Delivered
+O01644,18.0,On Time,Delivered
+O01645,26.0,Delayed,Delivered
+O01646,,Not Applicable,Delivered
+O01647,46.0,On Time,Delivered
+O01648,,Not Applicable,Delivered
+O01649,,Not Applicable,Cancelled
+O01650,,Not Applicable,Delivered
+O01651,,Not Applicable,Delivered
+O01652,,Not Applicable,Cancelled
+O01653,,Not Applicable,Delivered
+O01654,36.0,On Time,Delivered
+O01655,27.0,On Time,Delivered
+O01656,,Not Applicable,Delivered
+O01657,,Not Applicable,Delivered
+O01658,,Not Applicable,Delivered
+O01659,29.0,On Time,Delivered
+O01660,20.0,Delayed,Delivered
+O01661,41.0,On Time,Delivered
+O01662,58.0,Delayed,Delivered
+O01663,39.0,On Time,Delivered
+O01664,44.0,On Time,Delivered
+O01665,31.0,On Time,Delivered
+O01666,25.0,On Time,Delivered
+O01667,,Not Applicable,Delivered
+O01668,,Not Applicable,Delivered
+O01669,,Not Applicable,Delivered
+O01670,,Not Applicable,Delivered
+O01671,24.0,On Time,Delivered
+O01672,,Not Applicable,Delivered
+O01673,,Not Applicable,Delivered
+O01674,,Not Applicable,Delivered
+O01675,33.0,Delayed,Delivered
+O01676,45.0,On Time,Delivered
+O01677,29.0,On Time,Delivered
+O01678,,Not Applicable,Delivered
+O01679,,Not Applicable,Delivered
+O01680,,Not Applicable,Delivered
+O01681,,Not Applicable,Delivered
+O01682,,Not Applicable,Delivered
+O01683,,Not Applicable,Delivered
+O01684,,Not Applicable,Delivered
+O01685,27.0,On Time,Delivered
+O01686,,Not Applicable,Delivered
+O01687,,Not Applicable,Delivered
+O01688,,Not Applicable,Cancelled
+O01689,,Not Applicable,Cancelled
+O01690,,Not Applicable,Delivered
+O01691,21.0,On Time,Delivered
+O01692,,Not Applicable,Cancelled
+O01693,25.0,Delayed,Delivered
+O01694,22.0,Delayed,Delivered
+O01695,,Not Applicable,Delivered
+O01696,53.0,On Time,Delivered
+O01697,34.0,On Time,Delivered
+O01698,33.0,On Time,Delivered
+O01699,,Not Applicable,Delivered
+O01700,29.0,On Time,Delivered
+O01701,,Not Applicable,Delivered
+O01702,37.0,Delayed,Delivered
+O01703,,Not Applicable,Delivered
+O01704,15.0,Delayed,Delivered
+O01705,35.0,On Time,Delivered
+O01706,,Not Applicable,Delivered
+O01707,,Not Applicable,Delivered
+O01708,,Not Applicable,Delivered
+O01709,,Not Applicable,Delivered
+O01710,,Not Applicable,Delivered
+O01711,50.0,Delayed,Delivered
+O01712,,Not Applicable,Delivered
+O01713,37.0,On Time,Delivered
+O01714,42.0,Delayed,Delivered
+O01715,,Not Applicable,Delivered
+O01716,31.0,On Time,Delivered
+O01717,,Not Applicable,Delivered
+O01718,,Not Applicable,Delivered
+O01719,,Not Applicable,Delivered
+O01720,,Not Applicable,Delivered
+O01721,,Not Applicable,Delivered
+O01722,59.0,Delayed,Delivered
+O01723,,Not Applicable,Cancelled
+O01724,,Not Applicable,Delivered
+O01725,,Not Applicable,Delivered
+O01726,,Not Applicable,Delivered
+O01727,,Not Applicable,Delivered
+O01728,,Not Applicable,Delivered
+O01729,,Not Applicable,Delivered
+O01730,31.0,On Time,Delivered
+O01731,32.0,Delayed,Delivered
+O01732,,Not Applicable,Delivered
+O01733,,Not Applicable,Delivered
+O01734,,Not Applicable,Delivered
+O01735,36.0,Delayed,Delivered
+O01736,,Not Applicable,Delivered
+O01737,,Not Applicable,Delivered
+O01738,,Not Applicable,Delivered
+O01739,,Not Applicable,Delivered
+O01740,,Not Applicable,Delivered
+O01741,17.0,On Time,Delivered
+O01742,44.0,On Time,Delivered
+O01743,,Not Applicable,Delivered
+O01744,36.0,Delayed,Delivered
+O01745,,Not Applicable,Delivered
+O01746,15.0,Delayed,Delivered
+O01747,43.0,Delayed,Delivered
+O01748,,Not Applicable,Delivered
+O01749,,Not Applicable,Delivered
+O01750,,Not Applicable,Delivered
+O01751,,Not Applicable,Delivered
+O01752,,Not Applicable,Cancelled
+O01753,,Not Applicable,Delivered
+O01754,,Not Applicable,Delivered
+O01755,,Not Applicable,Delivered
+O01756,25.0,On Time,Delivered
+O01757,,Not Applicable,Delivered
+O01758,59.0,Delayed,Delivered
+O01759,,Not Applicable,Delivered
+O01760,19.0,Delayed,Delivered
+O01761,,Not Applicable,Delivered
+O01762,,Not Applicable,Delivered
+O01763,,Not Applicable,Delivered
+O01764,,Not Applicable,Delivered
+O01765,,Not Applicable,Delivered
+O01766,,Not Applicable,Delivered
+O01767,53.0,On Time,Delivered
+O01768,48.0,Delayed,Delivered
+O01769,,Not Applicable,Delivered
+O01770,,Not Applicable,Cancelled
+O01771,,Not Applicable,Delivered
+O01772,44.0,Delayed,Delivered
+O01773,,Not Applicable,Delivered
+O01774,,Not Applicable,Delivered
+O01775,,Not Applicable,Delivered
+O01776,,Not Applicable,Delivered
+O01777,,Not Applicable,Delivered
+O01778,,Not Applicable,Delivered
+O01779,,Not Applicable,Delivered
+O01780,,Not Applicable,Delivered
+O01781,,Not Applicable,Cancelled
+O01782,,Not Applicable,Delivered
+O01783,33.0,On Time,Delivered
+O01784,,Not Applicable,Delivered
+O01785,,Not Applicable,Delivered
+O01786,24.0,On Time,Delivered
+O01787,53.0,Delayed,Delivered
+O01788,,Not Applicable,Delivered
+O01789,,Not Applicable,Delivered
+O01790,,Not Applicable,Cancelled
+O01791,,Not Applicable,Delivered
+O01792,,Not Applicable,Delivered
+O01793,34.0,On Time,Delivered
+O01794,,Not Applicable,Delivered
+O01795,16.0,Delayed,Delivered
+O01796,,Not Applicable,Delivered
+O01797,41.0,On Time,Delivered
+O01798,19.0,Delayed,Delivered
+O01799,,Not Applicable,Cancelled
+O01800,,Not Applicable,Delivered

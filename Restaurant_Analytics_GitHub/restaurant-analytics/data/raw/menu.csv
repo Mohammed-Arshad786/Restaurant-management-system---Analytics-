@@ -1,0 +1,13 @@
+menu_item_id,item_name,category,selling_price,food_cost
+M001,Masala Dosa,South Indian,90,28
+M002,Idli (2 pcs),South Indian,45,14
+M003,Veg Meals,Meals,150,62
+M004,Chicken Biryani,Biryani,220,105
+M005,Veg Biryani,Biryani,170,72
+M006,Paneer Butter Masala,North Indian,190,88
+M007,Butter Naan,North Indian,45,15
+M008,Filter Coffee,Beverages,35,9
+M009,Fresh Lime Soda,Beverages,60,18
+M010,Gulab Jamun,Desserts,55,17
+M011,Chicken 65,Starters,160,75
+M012,Mushroom Pepper Fry,Starters,145,61

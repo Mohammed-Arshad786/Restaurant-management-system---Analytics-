@@ -1,0 +1,107 @@
+{
+  "info": {
+    "_postman_id": "defb61b8-0098-4b05-b60c-2fe5ef1ac7e4",
+    "name": "Restaurant Analytics API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60949277",
+    "_collection_link": "https://go.postman.co/collection/60949277-defb61b8-0098-4b05-b60c-2fe5ef1ac7e4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get five sample orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/orders",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Sample response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/orders",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "orders"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "Text",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"count\": 5,\n  \"orders\": [\n    {\n      \"order_id\": \"O01625\",\n      \"order_date\": \"2026-11-13\",\n      \"order_channel\": \"Takeaway\",\n      \"order_status\": \"Delivered\",\n      \"total_amount\": 685.0\n    },\n    {\n      \"order_id\": \"O00817\",\n      \"order_date\": \"2026-08-21\",\n      \"order_channel\": \"Takeaway\",\n      \"order_status\": \"Delivered\",\n      \"total_amount\": 992.75\n    },\n    {\n      \"order_id\": \"O00652\",\n      \"order_date\": \"2026-08-04\",\n      \"order_channel\": \"Online\",\n      \"order_status\": \"Delivered\",\n      \"total_amount\": 42.75\n    },\n    {\n      \"order_id\": \"O00887\",\n      \"order_date\": \"2026-08-27\",\n      \"order_channel\": \"Takeaway\",\n      \"order_status\": \"Delivered\",\n      \"total_amount\": 355.5\n    },\n    {\n      \"order_id\": \"O01649\",\n      \"order_date\": \"2026-11-16\",\n      \"order_channel\": \"Dine-in\",\n      \"order_status\": \"Cancelled\",\n      \"total_amount\": 216.0\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get delivered sales by channel",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/sales-by-channel",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "sales-by-channel"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Sample response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/sales-by-channel",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "sales-by-channel"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "Text",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"status\": \"Delivered\",\n  \"sales_by_channel\": [\n    {\n      \"order_channel\": \"Dine-in\",\n      \"orders\": 743,\n      \"total_revenue\": 323860.0\n    },\n    {\n      \"order_channel\": \"Online\",\n      \"orders\": 575,\n      \"total_revenue\": 245030.5\n    },\n    {\n      \"order_channel\": \"Takeaway\",\n      \"orders\": 342,\n      \"total_revenue\": 149725.5\n    }\n  ]\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ]
+}

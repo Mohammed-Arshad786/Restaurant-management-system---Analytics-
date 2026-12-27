@@ -1,0 +1,28 @@
+# Restaurant Orders and Sales Analysis — Practice Dataset
+
+This is a synthetic (artificial) dataset created for a four-day data analytics internship project.
+It contains no real customer information.
+
+## Files
+- customers.csv: customer profile and segment
+- menu.csv: menu items, category, selling price and food cost
+- orders.csv: order-level transactions (June–November 2026)
+- order_items.csv: line items and quantities per order
+- payments.csv: payment method and paid amount
+- deliveries.csv: delivery time/status (online orders)
+- inventory.csv: ingredient stock snapshot, usage and wastage
+- promotions.csv: sample promotion definitions
+
+## Relationships
+- orders.customer_id -> customers.customer_id
+- order_items.order_id -> orders.order_id
+- order_items.menu_item_id -> menu.menu_item_id
+- payments.order_id -> orders.order_id
+- deliveries.order_id -> orders.order_id
+
+## Notes
+- Revenue calculations should generally exclude cancelled orders.
+- `total_amount` is order value after discount.
+- Inventory is a sample snapshot, not transaction-level historical inventory.
+- Promotions are definitions only; no order-to-promotion mapping is supplied.
+- Dataset is intended for learning and demonstration, not real business decisions.

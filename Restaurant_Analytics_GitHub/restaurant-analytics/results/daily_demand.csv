@@ -1,0 +1,2197 @@
+date,menu_item_id,item_name,delivered_units
+2026-06-01,M001,Masala Dosa,6
+2026-06-01,M002,Idli (2 pcs),5
+2026-06-01,M003,Veg Meals,8
+2026-06-01,M004,Chicken Biryani,8
+2026-06-01,M005,Veg Biryani,3
+2026-06-01,M006,Paneer Butter Masala,8
+2026-06-01,M007,Butter Naan,0
+2026-06-01,M008,Filter Coffee,3
+2026-06-01,M009,Fresh Lime Soda,4
+2026-06-01,M010,Gulab Jamun,8
+2026-06-01,M011,Chicken 65,17
+2026-06-01,M012,Mushroom Pepper Fry,6
+2026-06-02,M001,Masala Dosa,0
+2026-06-02,M002,Idli (2 pcs),0
+2026-06-02,M003,Veg Meals,7
+2026-06-02,M004,Chicken Biryani,0
+2026-06-02,M005,Veg Biryani,4
+2026-06-02,M006,Paneer Butter Masala,6
+2026-06-02,M007,Butter Naan,0
+2026-06-02,M008,Filter Coffee,5
+2026-06-02,M009,Fresh Lime Soda,2
+2026-06-02,M010,Gulab Jamun,4
+2026-06-02,M011,Chicken 65,2
+2026-06-02,M012,Mushroom Pepper Fry,2
+2026-06-03,M001,Masala Dosa,0
+2026-06-03,M002,Idli (2 pcs),5
+2026-06-03,M003,Veg Meals,3
+2026-06-03,M004,Chicken Biryani,5
+2026-06-03,M005,Veg Biryani,4
+2026-06-03,M006,Paneer Butter Masala,5
+2026-06-03,M007,Butter Naan,0
+2026-06-03,M008,Filter Coffee,5
+2026-06-03,M009,Fresh Lime Soda,1
+2026-06-03,M010,Gulab Jamun,1
+2026-06-03,M011,Chicken 65,0
+2026-06-03,M012,Mushroom Pepper Fry,2
+2026-06-04,M001,Masala Dosa,1
+2026-06-04,M002,Idli (2 pcs),3
+2026-06-04,M003,Veg Meals,6
+2026-06-04,M004,Chicken Biryani,1
+2026-06-04,M005,Veg Biryani,0
+2026-06-04,M006,Paneer Butter Masala,7
+2026-06-04,M007,Butter Naan,0
+2026-06-04,M008,Filter Coffee,3
+2026-06-04,M009,Fresh Lime Soda,3
+2026-06-04,M010,Gulab Jamun,4
+2026-06-04,M011,Chicken 65,1
+2026-06-04,M012,Mushroom Pepper Fry,3
+2026-06-05,M001,Masala Dosa,0
+2026-06-05,M002,Idli (2 pcs),2
+2026-06-05,M003,Veg Meals,1
+2026-06-05,M004,Chicken Biryani,4
+2026-06-05,M005,Veg Biryani,3
+2026-06-05,M006,Paneer Butter Masala,6
+2026-06-05,M007,Butter Naan,7
+2026-06-05,M008,Filter Coffee,4
+2026-06-05,M009,Fresh Lime Soda,6
+2026-06-05,M010,Gulab Jamun,7
+2026-06-05,M011,Chicken 65,0
+2026-06-05,M012,Mushroom Pepper Fry,0
+2026-06-06,M001,Masala Dosa,0
+2026-06-06,M002,Idli (2 pcs),2
+2026-06-06,M003,Veg Meals,1
+2026-06-06,M004,Chicken Biryani,2
+2026-06-06,M005,Veg Biryani,5
+2026-06-06,M006,Paneer Butter Masala,3
+2026-06-06,M007,Butter Naan,2
+2026-06-06,M008,Filter Coffee,0
+2026-06-06,M009,Fresh Lime Soda,2
+2026-06-06,M010,Gulab Jamun,5
+2026-06-06,M011,Chicken 65,3
+2026-06-06,M012,Mushroom Pepper Fry,6
+2026-06-07,M001,Masala Dosa,2
+2026-06-07,M002,Idli (2 pcs),0
+2026-06-07,M003,Veg Meals,4
+2026-06-07,M004,Chicken Biryani,0
+2026-06-07,M005,Veg Biryani,2
+2026-06-07,M006,Paneer Butter Masala,0
+2026-06-07,M007,Butter Naan,3
+2026-06-07,M008,Filter Coffee,3
+2026-06-07,M009,Fresh Lime Soda,1
+2026-06-07,M010,Gulab Jamun,0
+2026-06-07,M011,Chicken 65,7
+2026-06-07,M012,Mushroom Pepper Fry,0
+2026-06-08,M001,Masala Dosa,0
+2026-06-08,M002,Idli (2 pcs),1
+2026-06-08,M003,Veg Meals,1
+2026-06-08,M004,Chicken Biryani,0
+2026-06-08,M005,Veg Biryani,7
+2026-06-08,M006,Paneer Butter Masala,3
+2026-06-08,M007,Butter Naan,6
+2026-06-08,M008,Filter Coffee,4
+2026-06-08,M009,Fresh Lime Soda,1
+2026-06-08,M010,Gulab Jamun,4
+2026-06-08,M011,Chicken 65,4
+2026-06-08,M012,Mushroom Pepper Fry,5
+2026-06-09,M001,Masala Dosa,4
+2026-06-09,M002,Idli (2 pcs),5
+2026-06-09,M003,Veg Meals,6
+2026-06-09,M004,Chicken Biryani,0
+2026-06-09,M005,Veg Biryani,3
+2026-06-09,M006,Paneer Butter Masala,5
+2026-06-09,M007,Butter Naan,0
+2026-06-09,M008,Filter Coffee,7
+2026-06-09,M009,Fresh Lime Soda,4
+2026-06-09,M010,Gulab Jamun,3
+2026-06-09,M011,Chicken 65,3
+2026-06-09,M012,Mushroom Pepper Fry,5
+2026-06-10,M001,Masala Dosa,2
+2026-06-10,M002,Idli (2 pcs),1
+2026-06-10,M003,Veg Meals,3
+2026-06-10,M004,Chicken Biryani,3
+2026-06-10,M005,Veg Biryani,3
+2026-06-10,M006,Paneer Butter Masala,3
+2026-06-10,M007,Butter Naan,4
+2026-06-10,M008,Filter Coffee,1
+2026-06-10,M009,Fresh Lime Soda,2
+2026-06-10,M010,Gulab Jamun,2
+2026-06-10,M011,Chicken 65,12
+2026-06-10,M012,Mushroom Pepper Fry,4
+2026-06-11,M001,Masala Dosa,7
+2026-06-11,M002,Idli (2 pcs),3
+2026-06-11,M003,Veg Meals,0
+2026-06-11,M004,Chicken Biryani,6
+2026-06-11,M005,Veg Biryani,4
+2026-06-11,M006,Paneer Butter Masala,4
+2026-06-11,M007,Butter Naan,5
+2026-06-11,M008,Filter Coffee,0
+2026-06-11,M009,Fresh Lime Soda,1
+2026-06-11,M010,Gulab Jamun,5
+2026-06-11,M011,Chicken 65,1
+2026-06-11,M012,Mushroom Pepper Fry,0
+2026-06-12,M001,Masala Dosa,7
+2026-06-12,M002,Idli (2 pcs),2
+2026-06-12,M003,Veg Meals,3
+2026-06-12,M004,Chicken Biryani,7
+2026-06-12,M005,Veg Biryani,2
+2026-06-12,M006,Paneer Butter Masala,3
+2026-06-12,M007,Butter Naan,8
+2026-06-12,M008,Filter Coffee,2
+2026-06-12,M009,Fresh Lime Soda,7
+2026-06-12,M010,Gulab Jamun,5
+2026-06-12,M011,Chicken 65,0
+2026-06-12,M012,Mushroom Pepper Fry,1
+2026-06-13,M001,Masala Dosa,4
+2026-06-13,M002,Idli (2 pcs),6
+2026-06-13,M003,Veg Meals,0
+2026-06-13,M004,Chicken Biryani,1
+2026-06-13,M005,Veg Biryani,4
+2026-06-13,M006,Paneer Butter Masala,3
+2026-06-13,M007,Butter Naan,0
+2026-06-13,M008,Filter Coffee,0
+2026-06-13,M009,Fresh Lime Soda,2
+2026-06-13,M010,Gulab Jamun,5
+2026-06-13,M011,Chicken 65,1
+2026-06-13,M012,Mushroom Pepper Fry,0
+2026-06-14,M001,Masala Dosa,0
+2026-06-14,M002,Idli (2 pcs),2
+2026-06-14,M003,Veg Meals,0
+2026-06-14,M004,Chicken Biryani,1
+2026-06-14,M005,Veg Biryani,1
+2026-06-14,M006,Paneer Butter Masala,0
+2026-06-14,M007,Butter Naan,3
+2026-06-14,M008,Filter Coffee,1
+2026-06-14,M009,Fresh Lime Soda,3
+2026-06-14,M010,Gulab Jamun,0
+2026-06-14,M011,Chicken 65,3
+2026-06-14,M012,Mushroom Pepper Fry,0
+2026-06-15,M001,Masala Dosa,5
+2026-06-15,M002,Idli (2 pcs),0
+2026-06-15,M003,Veg Meals,3
+2026-06-15,M004,Chicken Biryani,5
+2026-06-15,M005,Veg Biryani,2
+2026-06-15,M006,Paneer Butter Masala,2
+2026-06-15,M007,Butter Naan,3
+2026-06-15,M008,Filter Coffee,2
+2026-06-15,M009,Fresh Lime Soda,3
+2026-06-15,M010,Gulab Jamun,0
+2026-06-15,M011,Chicken 65,3
+2026-06-15,M012,Mushroom Pepper Fry,0
+2026-06-16,M001,Masala Dosa,0
+2026-06-16,M002,Idli (2 pcs),5
+2026-06-16,M003,Veg Meals,1
+2026-06-16,M004,Chicken Biryani,7
+2026-06-16,M005,Veg Biryani,2
+2026-06-16,M006,Paneer Butter Masala,0
+2026-06-16,M007,Butter Naan,0
+2026-06-16,M008,Filter Coffee,1
+2026-06-16,M009,Fresh Lime Soda,4
+2026-06-16,M010,Gulab Jamun,2
+2026-06-16,M011,Chicken 65,2
+2026-06-16,M012,Mushroom Pepper Fry,1
+2026-06-17,M001,Masala Dosa,6
+2026-06-17,M002,Idli (2 pcs),0
+2026-06-17,M003,Veg Meals,1
+2026-06-17,M004,Chicken Biryani,6
+2026-06-17,M005,Veg Biryani,5
+2026-06-17,M006,Paneer Butter Masala,4
+2026-06-17,M007,Butter Naan,3
+2026-06-17,M008,Filter Coffee,1
+2026-06-17,M009,Fresh Lime Soda,0
+2026-06-17,M010,Gulab Jamun,4
+2026-06-17,M011,Chicken 65,3
+2026-06-17,M012,Mushroom Pepper Fry,0
+2026-06-18,M001,Masala Dosa,0
+2026-06-18,M002,Idli (2 pcs),4
+2026-06-18,M003,Veg Meals,10
+2026-06-18,M004,Chicken Biryani,1
+2026-06-18,M005,Veg Biryani,1
+2026-06-18,M006,Paneer Butter Masala,1
+2026-06-18,M007,Butter Naan,3
+2026-06-18,M008,Filter Coffee,3
+2026-06-18,M009,Fresh Lime Soda,0
+2026-06-18,M010,Gulab Jamun,5
+2026-06-18,M011,Chicken 65,3
+2026-06-18,M012,Mushroom Pepper Fry,5
+2026-06-19,M001,Masala Dosa,6
+2026-06-19,M002,Idli (2 pcs),4
+2026-06-19,M003,Veg Meals,6
+2026-06-19,M004,Chicken Biryani,3
+2026-06-19,M005,Veg Biryani,8
+2026-06-19,M006,Paneer Butter Masala,3
+2026-06-19,M007,Butter Naan,3
+2026-06-19,M008,Filter Coffee,3
+2026-06-19,M009,Fresh Lime Soda,4
+2026-06-19,M010,Gulab Jamun,5
+2026-06-19,M011,Chicken 65,0
+2026-06-19,M012,Mushroom Pepper Fry,1
+2026-06-20,M001,Masala Dosa,6
+2026-06-20,M002,Idli (2 pcs),8
+2026-06-20,M003,Veg Meals,0
+2026-06-20,M004,Chicken Biryani,5
+2026-06-20,M005,Veg Biryani,5
+2026-06-20,M006,Paneer Butter Masala,3
+2026-06-20,M007,Butter Naan,5
+2026-06-20,M008,Filter Coffee,3
+2026-06-20,M009,Fresh Lime Soda,0
+2026-06-20,M010,Gulab Jamun,5
+2026-06-20,M011,Chicken 65,4
+2026-06-20,M012,Mushroom Pepper Fry,0
+2026-06-21,M001,Masala Dosa,1
+2026-06-21,M002,Idli (2 pcs),5
+2026-06-21,M003,Veg Meals,2
+2026-06-21,M004,Chicken Biryani,4
+2026-06-21,M005,Veg Biryani,3
+2026-06-21,M006,Paneer Butter Masala,5
+2026-06-21,M007,Butter Naan,3
+2026-06-21,M008,Filter Coffee,3
+2026-06-21,M009,Fresh Lime Soda,1
+2026-06-21,M010,Gulab Jamun,2
+2026-06-21,M011,Chicken 65,5
+2026-06-21,M012,Mushroom Pepper Fry,6
+2026-06-22,M001,Masala Dosa,2
+2026-06-22,M002,Idli (2 pcs),3
+2026-06-22,M003,Veg Meals,6
+2026-06-22,M004,Chicken Biryani,0
+2026-06-22,M005,Veg Biryani,2
+2026-06-22,M006,Paneer Butter Masala,2
+2026-06-22,M007,Butter Naan,2
+2026-06-22,M008,Filter Coffee,2
+2026-06-22,M009,Fresh Lime Soda,4
+2026-06-22,M010,Gulab Jamun,2
+2026-06-22,M011,Chicken 65,7
+2026-06-22,M012,Mushroom Pepper Fry,4
+2026-06-23,M001,Masala Dosa,3
+2026-06-23,M002,Idli (2 pcs),0
+2026-06-23,M003,Veg Meals,6
+2026-06-23,M004,Chicken Biryani,3
+2026-06-23,M005,Veg Biryani,0
+2026-06-23,M006,Paneer Butter Masala,2
+2026-06-23,M007,Butter Naan,1
+2026-06-23,M008,Filter Coffee,2
+2026-06-23,M009,Fresh Lime Soda,4
+2026-06-23,M010,Gulab Jamun,8
+2026-06-23,M011,Chicken 65,0
+2026-06-23,M012,Mushroom Pepper Fry,0
+2026-06-24,M001,Masala Dosa,2
+2026-06-24,M002,Idli (2 pcs),2
+2026-06-24,M003,Veg Meals,0
+2026-06-24,M004,Chicken Biryani,0
+2026-06-24,M005,Veg Biryani,6
+2026-06-24,M006,Paneer Butter Masala,4
+2026-06-24,M007,Butter Naan,4
+2026-06-24,M008,Filter Coffee,2
+2026-06-24,M009,Fresh Lime Soda,0
+2026-06-24,M010,Gulab Jamun,5
+2026-06-24,M011,Chicken 65,0
+2026-06-24,M012,Mushroom Pepper Fry,2
+2026-06-25,M001,Masala Dosa,2
+2026-06-25,M002,Idli (2 pcs),8
+2026-06-25,M003,Veg Meals,3
+2026-06-25,M004,Chicken Biryani,3
+2026-06-25,M005,Veg Biryani,0
+2026-06-25,M006,Paneer Butter Masala,2
+2026-06-25,M007,Butter Naan,0
+2026-06-25,M008,Filter Coffee,7
+2026-06-25,M009,Fresh Lime Soda,3
+2026-06-25,M010,Gulab Jamun,0
+2026-06-25,M011,Chicken 65,0
+2026-06-25,M012,Mushroom Pepper Fry,2
+2026-06-26,M001,Masala Dosa,5
+2026-06-26,M002,Idli (2 pcs),6
+2026-06-26,M003,Veg Meals,5
+2026-06-26,M004,Chicken Biryani,5
+2026-06-26,M005,Veg Biryani,0
+2026-06-26,M006,Paneer Butter Masala,0
+2026-06-26,M007,Butter Naan,1
+2026-06-26,M008,Filter Coffee,2
+2026-06-26,M009,Fresh Lime Soda,8
+2026-06-26,M010,Gulab Jamun,3
+2026-06-26,M011,Chicken 65,3
+2026-06-26,M012,Mushroom Pepper Fry,0
+2026-06-27,M001,Masala Dosa,7
+2026-06-27,M002,Idli (2 pcs),2
+2026-06-27,M003,Veg Meals,5
+2026-06-27,M004,Chicken Biryani,2
+2026-06-27,M005,Veg Biryani,0
+2026-06-27,M006,Paneer Butter Masala,7
+2026-06-27,M007,Butter Naan,0
+2026-06-27,M008,Filter Coffee,1
+2026-06-27,M009,Fresh Lime Soda,1
+2026-06-27,M010,Gulab Jamun,5
+2026-06-27,M011,Chicken 65,2
+2026-06-27,M012,Mushroom Pepper Fry,5
+2026-06-28,M001,Masala Dosa,1
+2026-06-28,M002,Idli (2 pcs),5
+2026-06-28,M003,Veg Meals,9
+2026-06-28,M004,Chicken Biryani,3
+2026-06-28,M005,Veg Biryani,0
+2026-06-28,M006,Paneer Butter Masala,1
+2026-06-28,M007,Butter Naan,2
+2026-06-28,M008,Filter Coffee,2
+2026-06-28,M009,Fresh Lime Soda,1
+2026-06-28,M010,Gulab Jamun,10
+2026-06-28,M011,Chicken 65,5
+2026-06-28,M012,Mushroom Pepper Fry,1
+2026-06-29,M001,Masala Dosa,1
+2026-06-29,M002,Idli (2 pcs),8
+2026-06-29,M003,Veg Meals,6
+2026-06-29,M004,Chicken Biryani,6
+2026-06-29,M005,Veg Biryani,2
+2026-06-29,M006,Paneer Butter Masala,6
+2026-06-29,M007,Butter Naan,3
+2026-06-29,M008,Filter Coffee,1
+2026-06-29,M009,Fresh Lime Soda,0
+2026-06-29,M010,Gulab Jamun,0
+2026-06-29,M011,Chicken 65,2
+2026-06-29,M012,Mushroom Pepper Fry,6
+2026-06-30,M001,Masala Dosa,1
+2026-06-30,M002,Idli (2 pcs),3
+2026-06-30,M003,Veg Meals,3
+2026-06-30,M004,Chicken Biryani,3
+2026-06-30,M005,Veg Biryani,6
+2026-06-30,M006,Paneer Butter Masala,3
+2026-06-30,M007,Butter Naan,0
+2026-06-30,M008,Filter Coffee,2
+2026-06-30,M009,Fresh Lime Soda,3
+2026-06-30,M010,Gulab Jamun,2
+2026-06-30,M011,Chicken 65,2
+2026-06-30,M012,Mushroom Pepper Fry,3
+2026-07-01,M001,Masala Dosa,5
+2026-07-01,M002,Idli (2 pcs),3
+2026-07-01,M003,Veg Meals,0
+2026-07-01,M004,Chicken Biryani,1
+2026-07-01,M005,Veg Biryani,0
+2026-07-01,M006,Paneer Butter Masala,5
+2026-07-01,M007,Butter Naan,0
+2026-07-01,M008,Filter Coffee,1
+2026-07-01,M009,Fresh Lime Soda,6
+2026-07-01,M010,Gulab Jamun,5
+2026-07-01,M011,Chicken 65,3
+2026-07-01,M012,Mushroom Pepper Fry,3
+2026-07-02,M001,Masala Dosa,6
+2026-07-02,M002,Idli (2 pcs),0
+2026-07-02,M003,Veg Meals,0
+2026-07-02,M004,Chicken Biryani,0
+2026-07-02,M005,Veg Biryani,4
+2026-07-02,M006,Paneer Butter Masala,0
+2026-07-02,M007,Butter Naan,6
+2026-07-02,M008,Filter Coffee,5
+2026-07-02,M009,Fresh Lime Soda,3
+2026-07-02,M010,Gulab Jamun,5
+2026-07-02,M011,Chicken 65,0
+2026-07-02,M012,Mushroom Pepper Fry,1
+2026-07-03,M001,Masala Dosa,4
+2026-07-03,M002,Idli (2 pcs),1
+2026-07-03,M003,Veg Meals,2
+2026-07-03,M004,Chicken Biryani,4
+2026-07-03,M005,Veg Biryani,0
+2026-07-03,M006,Paneer Butter Masala,10
+2026-07-03,M007,Butter Naan,12
+2026-07-03,M008,Filter Coffee,4
+2026-07-03,M009,Fresh Lime Soda,5
+2026-07-03,M010,Gulab Jamun,3
+2026-07-03,M011,Chicken 65,9
+2026-07-03,M012,Mushroom Pepper Fry,3
+2026-07-04,M001,Masala Dosa,2
+2026-07-04,M002,Idli (2 pcs),0
+2026-07-04,M003,Veg Meals,5
+2026-07-04,M004,Chicken Biryani,3
+2026-07-04,M005,Veg Biryani,4
+2026-07-04,M006,Paneer Butter Masala,3
+2026-07-04,M007,Butter Naan,3
+2026-07-04,M008,Filter Coffee,3
+2026-07-04,M009,Fresh Lime Soda,1
+2026-07-04,M010,Gulab Jamun,4
+2026-07-04,M011,Chicken 65,0
+2026-07-04,M012,Mushroom Pepper Fry,3
+2026-07-05,M001,Masala Dosa,5
+2026-07-05,M002,Idli (2 pcs),0
+2026-07-05,M003,Veg Meals,2
+2026-07-05,M004,Chicken Biryani,5
+2026-07-05,M005,Veg Biryani,2
+2026-07-05,M006,Paneer Butter Masala,4
+2026-07-05,M007,Butter Naan,0
+2026-07-05,M008,Filter Coffee,2
+2026-07-05,M009,Fresh Lime Soda,3
+2026-07-05,M010,Gulab Jamun,0
+2026-07-05,M011,Chicken 65,0
+2026-07-05,M012,Mushroom Pepper Fry,1
+2026-07-06,M001,Masala Dosa,0
+2026-07-06,M002,Idli (2 pcs),3
+2026-07-06,M003,Veg Meals,1
+2026-07-06,M004,Chicken Biryani,1
+2026-07-06,M005,Veg Biryani,1
+2026-07-06,M006,Paneer Butter Masala,2
+2026-07-06,M007,Butter Naan,4
+2026-07-06,M008,Filter Coffee,2
+2026-07-06,M009,Fresh Lime Soda,3
+2026-07-06,M010,Gulab Jamun,0
+2026-07-06,M011,Chicken 65,2
+2026-07-06,M012,Mushroom Pepper Fry,2
+2026-07-07,M001,Masala Dosa,7
+2026-07-07,M002,Idli (2 pcs),1
+2026-07-07,M003,Veg Meals,4
+2026-07-07,M004,Chicken Biryani,1
+2026-07-07,M005,Veg Biryani,6
+2026-07-07,M006,Paneer Butter Masala,5
+2026-07-07,M007,Butter Naan,3
+2026-07-07,M008,Filter Coffee,2
+2026-07-07,M009,Fresh Lime Soda,10
+2026-07-07,M010,Gulab Jamun,4
+2026-07-07,M011,Chicken 65,2
+2026-07-07,M012,Mushroom Pepper Fry,0
+2026-07-08,M001,Masala Dosa,2
+2026-07-08,M002,Idli (2 pcs),0
+2026-07-08,M003,Veg Meals,0
+2026-07-08,M004,Chicken Biryani,1
+2026-07-08,M005,Veg Biryani,2
+2026-07-08,M006,Paneer Butter Masala,3
+2026-07-08,M007,Butter Naan,3
+2026-07-08,M008,Filter Coffee,3
+2026-07-08,M009,Fresh Lime Soda,3
+2026-07-08,M010,Gulab Jamun,1
+2026-07-08,M011,Chicken 65,0
+2026-07-08,M012,Mushroom Pepper Fry,4
+2026-07-09,M001,Masala Dosa,2
+2026-07-09,M002,Idli (2 pcs),7
+2026-07-09,M003,Veg Meals,3
+2026-07-09,M004,Chicken Biryani,8
+2026-07-09,M005,Veg Biryani,1
+2026-07-09,M006,Paneer Butter Masala,7
+2026-07-09,M007,Butter Naan,0
+2026-07-09,M008,Filter Coffee,5
+2026-07-09,M009,Fresh Lime Soda,6
+2026-07-09,M010,Gulab Jamun,4
+2026-07-09,M011,Chicken 65,0
+2026-07-09,M012,Mushroom Pepper Fry,2
+2026-07-10,M001,Masala Dosa,3
+2026-07-10,M002,Idli (2 pcs),1
+2026-07-10,M003,Veg Meals,2
+2026-07-10,M004,Chicken Biryani,1
+2026-07-10,M005,Veg Biryani,1
+2026-07-10,M006,Paneer Butter Masala,0
+2026-07-10,M007,Butter Naan,2
+2026-07-10,M008,Filter Coffee,1
+2026-07-10,M009,Fresh Lime Soda,0
+2026-07-10,M010,Gulab Jamun,1
+2026-07-10,M011,Chicken 65,0
+2026-07-10,M012,Mushroom Pepper Fry,0
+2026-07-11,M001,Masala Dosa,3
+2026-07-11,M002,Idli (2 pcs),8
+2026-07-11,M003,Veg Meals,2
+2026-07-11,M004,Chicken Biryani,3
+2026-07-11,M005,Veg Biryani,6
+2026-07-11,M006,Paneer Butter Masala,7
+2026-07-11,M007,Butter Naan,3
+2026-07-11,M008,Filter Coffee,5
+2026-07-11,M009,Fresh Lime Soda,1
+2026-07-11,M010,Gulab Jamun,0
+2026-07-11,M011,Chicken 65,1
+2026-07-11,M012,Mushroom Pepper Fry,2
+2026-07-12,M001,Masala Dosa,0
+2026-07-12,M002,Idli (2 pcs),1
+2026-07-12,M003,Veg Meals,0
+2026-07-12,M004,Chicken Biryani,3
+2026-07-12,M005,Veg Biryani,0
+2026-07-12,M006,Paneer Butter Masala,0
+2026-07-12,M007,Butter Naan,3
+2026-07-12,M008,Filter Coffee,0
+2026-07-12,M009,Fresh Lime Soda,1
+2026-07-12,M010,Gulab Jamun,1
+2026-07-12,M011,Chicken 65,0
+2026-07-12,M012,Mushroom Pepper Fry,4
+2026-07-13,M001,Masala Dosa,3
+2026-07-13,M002,Idli (2 pcs),3
+2026-07-13,M003,Veg Meals,2
+2026-07-13,M004,Chicken Biryani,2
+2026-07-13,M005,Veg Biryani,1
+2026-07-13,M006,Paneer Butter Masala,8
+2026-07-13,M007,Butter Naan,1
+2026-07-13,M008,Filter Coffee,4
+2026-07-13,M009,Fresh Lime Soda,2
+2026-07-13,M010,Gulab Jamun,3
+2026-07-13,M011,Chicken 65,2
+2026-07-13,M012,Mushroom Pepper Fry,2
+2026-07-14,M001,Masala Dosa,3
+2026-07-14,M002,Idli (2 pcs),2
+2026-07-14,M003,Veg Meals,8
+2026-07-14,M004,Chicken Biryani,0
+2026-07-14,M005,Veg Biryani,0
+2026-07-14,M006,Paneer Butter Masala,0
+2026-07-14,M007,Butter Naan,3
+2026-07-14,M008,Filter Coffee,1
+2026-07-14,M009,Fresh Lime Soda,5
+2026-07-14,M010,Gulab Jamun,3
+2026-07-14,M011,Chicken 65,7
+2026-07-14,M012,Mushroom Pepper Fry,5
+2026-07-15,M001,Masala Dosa,6
+2026-07-15,M002,Idli (2 pcs),5
+2026-07-15,M003,Veg Meals,4
+2026-07-15,M004,Chicken Biryani,9
+2026-07-15,M005,Veg Biryani,9
+2026-07-15,M006,Paneer Butter Masala,4
+2026-07-15,M007,Butter Naan,1
+2026-07-15,M008,Filter Coffee,4
+2026-07-15,M009,Fresh Lime Soda,4
+2026-07-15,M010,Gulab Jamun,7
+2026-07-15,M011,Chicken 65,6
+2026-07-15,M012,Mushroom Pepper Fry,4
+2026-07-16,M001,Masala Dosa,2
+2026-07-16,M002,Idli (2 pcs),6
+2026-07-16,M003,Veg Meals,3
+2026-07-16,M004,Chicken Biryani,2
+2026-07-16,M005,Veg Biryani,4
+2026-07-16,M006,Paneer Butter Masala,5
+2026-07-16,M007,Butter Naan,3
+2026-07-16,M008,Filter Coffee,7
+2026-07-16,M009,Fresh Lime Soda,6
+2026-07-16,M010,Gulab Jamun,5
+2026-07-16,M011,Chicken 65,6
+2026-07-16,M012,Mushroom Pepper Fry,4
+2026-07-17,M001,Masala Dosa,6
+2026-07-17,M002,Idli (2 pcs),0
+2026-07-17,M003,Veg Meals,1
+2026-07-17,M004,Chicken Biryani,1
+2026-07-17,M005,Veg Biryani,2
+2026-07-17,M006,Paneer Butter Masala,8
+2026-07-17,M007,Butter Naan,4
+2026-07-17,M008,Filter Coffee,3
+2026-07-17,M009,Fresh Lime Soda,1
+2026-07-17,M010,Gulab Jamun,0
+2026-07-17,M011,Chicken 65,4
+2026-07-17,M012,Mushroom Pepper Fry,7
+2026-07-18,M001,Masala Dosa,4
+2026-07-18,M002,Idli (2 pcs),3
+2026-07-18,M003,Veg Meals,0
+2026-07-18,M004,Chicken Biryani,0
+2026-07-18,M005,Veg Biryani,5
+2026-07-18,M006,Paneer Butter Masala,0
+2026-07-18,M007,Butter Naan,0
+2026-07-18,M008,Filter Coffee,0
+2026-07-18,M009,Fresh Lime Soda,4
+2026-07-18,M010,Gulab Jamun,0
+2026-07-18,M011,Chicken 65,2
+2026-07-18,M012,Mushroom Pepper Fry,7
+2026-07-19,M001,Masala Dosa,3
+2026-07-19,M002,Idli (2 pcs),4
+2026-07-19,M003,Veg Meals,6
+2026-07-19,M004,Chicken Biryani,4
+2026-07-19,M005,Veg Biryani,4
+2026-07-19,M006,Paneer Butter Masala,0
+2026-07-19,M007,Butter Naan,3
+2026-07-19,M008,Filter Coffee,9
+2026-07-19,M009,Fresh Lime Soda,0
+2026-07-19,M010,Gulab Jamun,4
+2026-07-19,M011,Chicken 65,1
+2026-07-19,M012,Mushroom Pepper Fry,0
+2026-07-20,M001,Masala Dosa,2
+2026-07-20,M002,Idli (2 pcs),0
+2026-07-20,M003,Veg Meals,3
+2026-07-20,M004,Chicken Biryani,2
+2026-07-20,M005,Veg Biryani,4
+2026-07-20,M006,Paneer Butter Masala,0
+2026-07-20,M007,Butter Naan,2
+2026-07-20,M008,Filter Coffee,1
+2026-07-20,M009,Fresh Lime Soda,2
+2026-07-20,M010,Gulab Jamun,5
+2026-07-20,M011,Chicken 65,6
+2026-07-20,M012,Mushroom Pepper Fry,3
+2026-07-21,M001,Masala Dosa,0
+2026-07-21,M002,Idli (2 pcs),3
+2026-07-21,M003,Veg Meals,3
+2026-07-21,M004,Chicken Biryani,2
+2026-07-21,M005,Veg Biryani,3
+2026-07-21,M006,Paneer Butter Masala,3
+2026-07-21,M007,Butter Naan,3
+2026-07-21,M008,Filter Coffee,0
+2026-07-21,M009,Fresh Lime Soda,5
+2026-07-21,M010,Gulab Jamun,1
+2026-07-21,M011,Chicken 65,0
+2026-07-21,M012,Mushroom Pepper Fry,0
+2026-07-22,M001,Masala Dosa,4
+2026-07-22,M002,Idli (2 pcs),4
+2026-07-22,M003,Veg Meals,4
+2026-07-22,M004,Chicken Biryani,2
+2026-07-22,M005,Veg Biryani,2
+2026-07-22,M006,Paneer Butter Masala,2
+2026-07-22,M007,Butter Naan,8
+2026-07-22,M008,Filter Coffee,0
+2026-07-22,M009,Fresh Lime Soda,0
+2026-07-22,M010,Gulab Jamun,0
+2026-07-22,M011,Chicken 65,0
+2026-07-22,M012,Mushroom Pepper Fry,5
+2026-07-23,M001,Masala Dosa,1
+2026-07-23,M002,Idli (2 pcs),1
+2026-07-23,M003,Veg Meals,1
+2026-07-23,M004,Chicken Biryani,2
+2026-07-23,M005,Veg Biryani,10
+2026-07-23,M006,Paneer Butter Masala,8
+2026-07-23,M007,Butter Naan,0
+2026-07-23,M008,Filter Coffee,1
+2026-07-23,M009,Fresh Lime Soda,2
+2026-07-23,M010,Gulab Jamun,7
+2026-07-23,M011,Chicken 65,0
+2026-07-23,M012,Mushroom Pepper Fry,3
+2026-07-24,M001,Masala Dosa,0
+2026-07-24,M002,Idli (2 pcs),5
+2026-07-24,M003,Veg Meals,2
+2026-07-24,M004,Chicken Biryani,5
+2026-07-24,M005,Veg Biryani,3
+2026-07-24,M006,Paneer Butter Masala,6
+2026-07-24,M007,Butter Naan,3
+2026-07-24,M008,Filter Coffee,3
+2026-07-24,M009,Fresh Lime Soda,7
+2026-07-24,M010,Gulab Jamun,0
+2026-07-24,M011,Chicken 65,6
+2026-07-24,M012,Mushroom Pepper Fry,4
+2026-07-25,M001,Masala Dosa,3
+2026-07-25,M002,Idli (2 pcs),2
+2026-07-25,M003,Veg Meals,13
+2026-07-25,M004,Chicken Biryani,10
+2026-07-25,M005,Veg Biryani,2
+2026-07-25,M006,Paneer Butter Masala,9
+2026-07-25,M007,Butter Naan,1
+2026-07-25,M008,Filter Coffee,3
+2026-07-25,M009,Fresh Lime Soda,1
+2026-07-25,M010,Gulab Jamun,2
+2026-07-25,M011,Chicken 65,4
+2026-07-25,M012,Mushroom Pepper Fry,1
+2026-07-26,M001,Masala Dosa,6
+2026-07-26,M002,Idli (2 pcs),5
+2026-07-26,M003,Veg Meals,4
+2026-07-26,M004,Chicken Biryani,2
+2026-07-26,M005,Veg Biryani,3
+2026-07-26,M006,Paneer Butter Masala,7
+2026-07-26,M007,Butter Naan,7
+2026-07-26,M008,Filter Coffee,11
+2026-07-26,M009,Fresh Lime Soda,1
+2026-07-26,M010,Gulab Jamun,3
+2026-07-26,M011,Chicken 65,7
+2026-07-26,M012,Mushroom Pepper Fry,5
+2026-07-27,M001,Masala Dosa,4
+2026-07-27,M002,Idli (2 pcs),3
+2026-07-27,M003,Veg Meals,3
+2026-07-27,M004,Chicken Biryani,1
+2026-07-27,M005,Veg Biryani,2
+2026-07-27,M006,Paneer Butter Masala,3
+2026-07-27,M007,Butter Naan,3
+2026-07-27,M008,Filter Coffee,5
+2026-07-27,M009,Fresh Lime Soda,0
+2026-07-27,M010,Gulab Jamun,2
+2026-07-27,M011,Chicken 65,0
+2026-07-27,M012,Mushroom Pepper Fry,0
+2026-07-28,M001,Masala Dosa,0
+2026-07-28,M002,Idli (2 pcs),1
+2026-07-28,M003,Veg Meals,3
+2026-07-28,M004,Chicken Biryani,0
+2026-07-28,M005,Veg Biryani,3
+2026-07-28,M006,Paneer Butter Masala,0
+2026-07-28,M007,Butter Naan,5
+2026-07-28,M008,Filter Coffee,10
+2026-07-28,M009,Fresh Lime Soda,0
+2026-07-28,M010,Gulab Jamun,0
+2026-07-28,M011,Chicken 65,6
+2026-07-28,M012,Mushroom Pepper Fry,0
+2026-07-29,M001,Masala Dosa,4
+2026-07-29,M002,Idli (2 pcs),4
+2026-07-29,M003,Veg Meals,8
+2026-07-29,M004,Chicken Biryani,3
+2026-07-29,M005,Veg Biryani,9
+2026-07-29,M006,Paneer Butter Masala,4
+2026-07-29,M007,Butter Naan,5
+2026-07-29,M008,Filter Coffee,0
+2026-07-29,M009,Fresh Lime Soda,4
+2026-07-29,M010,Gulab Jamun,7
+2026-07-29,M011,Chicken 65,1
+2026-07-29,M012,Mushroom Pepper Fry,5
+2026-07-30,M001,Masala Dosa,3
+2026-07-30,M002,Idli (2 pcs),1
+2026-07-30,M003,Veg Meals,3
+2026-07-30,M004,Chicken Biryani,1
+2026-07-30,M005,Veg Biryani,1
+2026-07-30,M006,Paneer Butter Masala,5
+2026-07-30,M007,Butter Naan,4
+2026-07-30,M008,Filter Coffee,1
+2026-07-30,M009,Fresh Lime Soda,8
+2026-07-30,M010,Gulab Jamun,9
+2026-07-30,M011,Chicken 65,2
+2026-07-30,M012,Mushroom Pepper Fry,1
+2026-07-31,M001,Masala Dosa,0
+2026-07-31,M002,Idli (2 pcs),10
+2026-07-31,M003,Veg Meals,3
+2026-07-31,M004,Chicken Biryani,0
+2026-07-31,M005,Veg Biryani,3
+2026-07-31,M006,Paneer Butter Masala,1
+2026-07-31,M007,Butter Naan,2
+2026-07-31,M008,Filter Coffee,1
+2026-07-31,M009,Fresh Lime Soda,9
+2026-07-31,M010,Gulab Jamun,1
+2026-07-31,M011,Chicken 65,1
+2026-07-31,M012,Mushroom Pepper Fry,0
+2026-08-01,M001,Masala Dosa,5
+2026-08-01,M002,Idli (2 pcs),3
+2026-08-01,M003,Veg Meals,2
+2026-08-01,M004,Chicken Biryani,3
+2026-08-01,M005,Veg Biryani,0
+2026-08-01,M006,Paneer Butter Masala,6
+2026-08-01,M007,Butter Naan,3
+2026-08-01,M008,Filter Coffee,1
+2026-08-01,M009,Fresh Lime Soda,2
+2026-08-01,M010,Gulab Jamun,3
+2026-08-01,M011,Chicken 65,4
+2026-08-01,M012,Mushroom Pepper Fry,3
+2026-08-02,M001,Masala Dosa,7
+2026-08-02,M002,Idli (2 pcs),3
+2026-08-02,M003,Veg Meals,3
+2026-08-02,M004,Chicken Biryani,15
+2026-08-02,M005,Veg Biryani,4
+2026-08-02,M006,Paneer Butter Masala,2
+2026-08-02,M007,Butter Naan,8
+2026-08-02,M008,Filter Coffee,2
+2026-08-02,M009,Fresh Lime Soda,5
+2026-08-02,M010,Gulab Jamun,3
+2026-08-02,M011,Chicken 65,6
+2026-08-02,M012,Mushroom Pepper Fry,4
+2026-08-03,M001,Masala Dosa,3
+2026-08-03,M002,Idli (2 pcs),4
+2026-08-03,M003,Veg Meals,0
+2026-08-03,M004,Chicken Biryani,7
+2026-08-03,M005,Veg Biryani,3
+2026-08-03,M006,Paneer Butter Masala,6
+2026-08-03,M007,Butter Naan,0
+2026-08-03,M008,Filter Coffee,2
+2026-08-03,M009,Fresh Lime Soda,3
+2026-08-03,M010,Gulab Jamun,1
+2026-08-03,M011,Chicken 65,0
+2026-08-03,M012,Mushroom Pepper Fry,6
+2026-08-04,M001,Masala Dosa,0
+2026-08-04,M002,Idli (2 pcs),3
+2026-08-04,M003,Veg Meals,0
+2026-08-04,M004,Chicken Biryani,0
+2026-08-04,M005,Veg Biryani,0
+2026-08-04,M006,Paneer Butter Masala,6
+2026-08-04,M007,Butter Naan,3
+2026-08-04,M008,Filter Coffee,0
+2026-08-04,M009,Fresh Lime Soda,1
+2026-08-04,M010,Gulab Jamun,3
+2026-08-04,M011,Chicken 65,0
+2026-08-04,M012,Mushroom Pepper Fry,0
+2026-08-05,M001,Masala Dosa,4
+2026-08-05,M002,Idli (2 pcs),3
+2026-08-05,M003,Veg Meals,3
+2026-08-05,M004,Chicken Biryani,6
+2026-08-05,M005,Veg Biryani,0
+2026-08-05,M006,Paneer Butter Masala,0
+2026-08-05,M007,Butter Naan,0
+2026-08-05,M008,Filter Coffee,1
+2026-08-05,M009,Fresh Lime Soda,0
+2026-08-05,M010,Gulab Jamun,3
+2026-08-05,M011,Chicken 65,3
+2026-08-05,M012,Mushroom Pepper Fry,5
+2026-08-06,M001,Masala Dosa,3
+2026-08-06,M002,Idli (2 pcs),6
+2026-08-06,M003,Veg Meals,5
+2026-08-06,M004,Chicken Biryani,10
+2026-08-06,M005,Veg Biryani,5
+2026-08-06,M006,Paneer Butter Masala,6
+2026-08-06,M007,Butter Naan,5
+2026-08-06,M008,Filter Coffee,4
+2026-08-06,M009,Fresh Lime Soda,4
+2026-08-06,M010,Gulab Jamun,4
+2026-08-06,M011,Chicken 65,2
+2026-08-06,M012,Mushroom Pepper Fry,1
+2026-08-07,M001,Masala Dosa,5
+2026-08-07,M002,Idli (2 pcs),3
+2026-08-07,M003,Veg Meals,2
+2026-08-07,M004,Chicken Biryani,5
+2026-08-07,M005,Veg Biryani,5
+2026-08-07,M006,Paneer Butter Masala,2
+2026-08-07,M007,Butter Naan,4
+2026-08-07,M008,Filter Coffee,0
+2026-08-07,M009,Fresh Lime Soda,0
+2026-08-07,M010,Gulab Jamun,4
+2026-08-07,M011,Chicken 65,6
+2026-08-07,M012,Mushroom Pepper Fry,3
+2026-08-08,M001,Masala Dosa,0
+2026-08-08,M002,Idli (2 pcs),0
+2026-08-08,M003,Veg Meals,2
+2026-08-08,M004,Chicken Biryani,2
+2026-08-08,M005,Veg Biryani,2
+2026-08-08,M006,Paneer Butter Masala,3
+2026-08-08,M007,Butter Naan,2
+2026-08-08,M008,Filter Coffee,1
+2026-08-08,M009,Fresh Lime Soda,2
+2026-08-08,M010,Gulab Jamun,5
+2026-08-08,M011,Chicken 65,3
+2026-08-08,M012,Mushroom Pepper Fry,3
+2026-08-09,M001,Masala Dosa,3
+2026-08-09,M002,Idli (2 pcs),4
+2026-08-09,M003,Veg Meals,1
+2026-08-09,M004,Chicken Biryani,0
+2026-08-09,M005,Veg Biryani,3
+2026-08-09,M006,Paneer Butter Masala,6
+2026-08-09,M007,Butter Naan,4
+2026-08-09,M008,Filter Coffee,0
+2026-08-09,M009,Fresh Lime Soda,0
+2026-08-09,M010,Gulab Jamun,0
+2026-08-09,M011,Chicken 65,1
+2026-08-09,M012,Mushroom Pepper Fry,5
+2026-08-10,M001,Masala Dosa,0
+2026-08-10,M002,Idli (2 pcs),3
+2026-08-10,M003,Veg Meals,4
+2026-08-10,M004,Chicken Biryani,5
+2026-08-10,M005,Veg Biryani,5
+2026-08-10,M006,Paneer Butter Masala,5
+2026-08-10,M007,Butter Naan,1
+2026-08-10,M008,Filter Coffee,0
+2026-08-10,M009,Fresh Lime Soda,5
+2026-08-10,M010,Gulab Jamun,3
+2026-08-10,M011,Chicken 65,3
+2026-08-10,M012,Mushroom Pepper Fry,7
+2026-08-11,M001,Masala Dosa,6
+2026-08-11,M002,Idli (2 pcs),16
+2026-08-11,M003,Veg Meals,2
+2026-08-11,M004,Chicken Biryani,0
+2026-08-11,M005,Veg Biryani,2
+2026-08-11,M006,Paneer Butter Masala,6
+2026-08-11,M007,Butter Naan,1
+2026-08-11,M008,Filter Coffee,3
+2026-08-11,M009,Fresh Lime Soda,5
+2026-08-11,M010,Gulab Jamun,0
+2026-08-11,M011,Chicken 65,3
+2026-08-11,M012,Mushroom Pepper Fry,4
+2026-08-12,M001,Masala Dosa,3
+2026-08-12,M002,Idli (2 pcs),3
+2026-08-12,M003,Veg Meals,2
+2026-08-12,M004,Chicken Biryani,6
+2026-08-12,M005,Veg Biryani,8
+2026-08-12,M006,Paneer Butter Masala,0
+2026-08-12,M007,Butter Naan,4
+2026-08-12,M008,Filter Coffee,3
+2026-08-12,M009,Fresh Lime Soda,3
+2026-08-12,M010,Gulab Jamun,1
+2026-08-12,M011,Chicken 65,7
+2026-08-12,M012,Mushroom Pepper Fry,1
+2026-08-13,M001,Masala Dosa,1
+2026-08-13,M002,Idli (2 pcs),4
+2026-08-13,M003,Veg Meals,10
+2026-08-13,M004,Chicken Biryani,3
+2026-08-13,M005,Veg Biryani,2
+2026-08-13,M006,Paneer Butter Masala,5
+2026-08-13,M007,Butter Naan,0
+2026-08-13,M008,Filter Coffee,9
+2026-08-13,M009,Fresh Lime Soda,3
+2026-08-13,M010,Gulab Jamun,0
+2026-08-13,M011,Chicken 65,5
+2026-08-13,M012,Mushroom Pepper Fry,4
+2026-08-14,M001,Masala Dosa,2
+2026-08-14,M002,Idli (2 pcs),2
+2026-08-14,M003,Veg Meals,3
+2026-08-14,M004,Chicken Biryani,0
+2026-08-14,M005,Veg Biryani,4
+2026-08-14,M006,Paneer Butter Masala,2
+2026-08-14,M007,Butter Naan,0
+2026-08-14,M008,Filter Coffee,4
+2026-08-14,M009,Fresh Lime Soda,6
+2026-08-14,M010,Gulab Jamun,4
+2026-08-14,M011,Chicken 65,7
+2026-08-14,M012,Mushroom Pepper Fry,6
+2026-08-15,M001,Masala Dosa,3
+2026-08-15,M002,Idli (2 pcs),9
+2026-08-15,M003,Veg Meals,9
+2026-08-15,M004,Chicken Biryani,13
+2026-08-15,M005,Veg Biryani,5
+2026-08-15,M006,Paneer Butter Masala,3
+2026-08-15,M007,Butter Naan,5
+2026-08-15,M008,Filter Coffee,3
+2026-08-15,M009,Fresh Lime Soda,5
+2026-08-15,M010,Gulab Jamun,5
+2026-08-15,M011,Chicken 65,3
+2026-08-15,M012,Mushroom Pepper Fry,3
+2026-08-16,M001,Masala Dosa,2
+2026-08-16,M002,Idli (2 pcs),3
+2026-08-16,M003,Veg Meals,4
+2026-08-16,M004,Chicken Biryani,0
+2026-08-16,M005,Veg Biryani,0
+2026-08-16,M006,Paneer Butter Masala,1
+2026-08-16,M007,Butter Naan,3
+2026-08-16,M008,Filter Coffee,0
+2026-08-16,M009,Fresh Lime Soda,3
+2026-08-16,M010,Gulab Jamun,2
+2026-08-16,M011,Chicken 65,5
+2026-08-16,M012,Mushroom Pepper Fry,1
+2026-08-17,M001,Masala Dosa,0
+2026-08-17,M002,Idli (2 pcs),4
+2026-08-17,M003,Veg Meals,3
+2026-08-17,M004,Chicken Biryani,2
+2026-08-17,M005,Veg Biryani,2
+2026-08-17,M006,Paneer Butter Masala,2
+2026-08-17,M007,Butter Naan,4
+2026-08-17,M008,Filter Coffee,6
+2026-08-17,M009,Fresh Lime Soda,0
+2026-08-17,M010,Gulab Jamun,2
+2026-08-17,M011,Chicken 65,1
+2026-08-17,M012,Mushroom Pepper Fry,0
+2026-08-18,M001,Masala Dosa,0
+2026-08-18,M002,Idli (2 pcs),2
+2026-08-18,M003,Veg Meals,3
+2026-08-18,M004,Chicken Biryani,1
+2026-08-18,M005,Veg Biryani,6
+2026-08-18,M006,Paneer Butter Masala,6
+2026-08-18,M007,Butter Naan,0
+2026-08-18,M008,Filter Coffee,10
+2026-08-18,M009,Fresh Lime Soda,8
+2026-08-18,M010,Gulab Jamun,0
+2026-08-18,M011,Chicken 65,2
+2026-08-18,M012,Mushroom Pepper Fry,1
+2026-08-19,M001,Masala Dosa,4
+2026-08-19,M002,Idli (2 pcs),0
+2026-08-19,M003,Veg Meals,2
+2026-08-19,M004,Chicken Biryani,5
+2026-08-19,M005,Veg Biryani,5
+2026-08-19,M006,Paneer Butter Masala,0
+2026-08-19,M007,Butter Naan,0
+2026-08-19,M008,Filter Coffee,2
+2026-08-19,M009,Fresh Lime Soda,4
+2026-08-19,M010,Gulab Jamun,2
+2026-08-19,M011,Chicken 65,0
+2026-08-19,M012,Mushroom Pepper Fry,0
+2026-08-20,M001,Masala Dosa,4
+2026-08-20,M002,Idli (2 pcs),2
+2026-08-20,M003,Veg Meals,3
+2026-08-20,M004,Chicken Biryani,0
+2026-08-20,M005,Veg Biryani,2
+2026-08-20,M006,Paneer Butter Masala,0
+2026-08-20,M007,Butter Naan,0
+2026-08-20,M008,Filter Coffee,0
+2026-08-20,M009,Fresh Lime Soda,0
+2026-08-20,M010,Gulab Jamun,5
+2026-08-20,M011,Chicken 65,4
+2026-08-20,M012,Mushroom Pepper Fry,1
+2026-08-21,M001,Masala Dosa,4
+2026-08-21,M002,Idli (2 pcs),4
+2026-08-21,M003,Veg Meals,1
+2026-08-21,M004,Chicken Biryani,4
+2026-08-21,M005,Veg Biryani,2
+2026-08-21,M006,Paneer Butter Masala,3
+2026-08-21,M007,Butter Naan,6
+2026-08-21,M008,Filter Coffee,1
+2026-08-21,M009,Fresh Lime Soda,2
+2026-08-21,M010,Gulab Jamun,0
+2026-08-21,M011,Chicken 65,3
+2026-08-21,M012,Mushroom Pepper Fry,1
+2026-08-22,M001,Masala Dosa,4
+2026-08-22,M002,Idli (2 pcs),0
+2026-08-22,M003,Veg Meals,3
+2026-08-22,M004,Chicken Biryani,5
+2026-08-22,M005,Veg Biryani,12
+2026-08-22,M006,Paneer Butter Masala,4
+2026-08-22,M007,Butter Naan,3
+2026-08-22,M008,Filter Coffee,9
+2026-08-22,M009,Fresh Lime Soda,4
+2026-08-22,M010,Gulab Jamun,0
+2026-08-22,M011,Chicken 65,9
+2026-08-22,M012,Mushroom Pepper Fry,1
+2026-08-23,M001,Masala Dosa,9
+2026-08-23,M002,Idli (2 pcs),6
+2026-08-23,M003,Veg Meals,2
+2026-08-23,M004,Chicken Biryani,8
+2026-08-23,M005,Veg Biryani,7
+2026-08-23,M006,Paneer Butter Masala,1
+2026-08-23,M007,Butter Naan,7
+2026-08-23,M008,Filter Coffee,1
+2026-08-23,M009,Fresh Lime Soda,1
+2026-08-23,M010,Gulab Jamun,8
+2026-08-23,M011,Chicken 65,14
+2026-08-23,M012,Mushroom Pepper Fry,1
+2026-08-24,M001,Masala Dosa,0
+2026-08-24,M002,Idli (2 pcs),2
+2026-08-24,M003,Veg Meals,0
+2026-08-24,M004,Chicken Biryani,9
+2026-08-24,M005,Veg Biryani,5
+2026-08-24,M006,Paneer Butter Masala,3
+2026-08-24,M007,Butter Naan,0
+2026-08-24,M008,Filter Coffee,7
+2026-08-24,M009,Fresh Lime Soda,5
+2026-08-24,M010,Gulab Jamun,6
+2026-08-24,M011,Chicken 65,3
+2026-08-24,M012,Mushroom Pepper Fry,0
+2026-08-25,M001,Masala Dosa,3
+2026-08-25,M002,Idli (2 pcs),4
+2026-08-25,M003,Veg Meals,2
+2026-08-25,M004,Chicken Biryani,6
+2026-08-25,M005,Veg Biryani,2
+2026-08-25,M006,Paneer Butter Masala,4
+2026-08-25,M007,Butter Naan,2
+2026-08-25,M008,Filter Coffee,0
+2026-08-25,M009,Fresh Lime Soda,2
+2026-08-25,M010,Gulab Jamun,3
+2026-08-25,M011,Chicken 65,6
+2026-08-25,M012,Mushroom Pepper Fry,3
+2026-08-26,M001,Masala Dosa,1
+2026-08-26,M002,Idli (2 pcs),3
+2026-08-26,M003,Veg Meals,2
+2026-08-26,M004,Chicken Biryani,3
+2026-08-26,M005,Veg Biryani,5
+2026-08-26,M006,Paneer Butter Masala,2
+2026-08-26,M007,Butter Naan,5
+2026-08-26,M008,Filter Coffee,3
+2026-08-26,M009,Fresh Lime Soda,4
+2026-08-26,M010,Gulab Jamun,8
+2026-08-26,M011,Chicken 65,3
+2026-08-26,M012,Mushroom Pepper Fry,2
+2026-08-27,M001,Masala Dosa,0
+2026-08-27,M002,Idli (2 pcs),6
+2026-08-27,M003,Veg Meals,3
+2026-08-27,M004,Chicken Biryani,7
+2026-08-27,M005,Veg Biryani,6
+2026-08-27,M006,Paneer Butter Masala,1
+2026-08-27,M007,Butter Naan,0
+2026-08-27,M008,Filter Coffee,6
+2026-08-27,M009,Fresh Lime Soda,4
+2026-08-27,M010,Gulab Jamun,6
+2026-08-27,M011,Chicken 65,2
+2026-08-27,M012,Mushroom Pepper Fry,3
+2026-08-28,M001,Masala Dosa,3
+2026-08-28,M002,Idli (2 pcs),0
+2026-08-28,M003,Veg Meals,3
+2026-08-28,M004,Chicken Biryani,0
+2026-08-28,M005,Veg Biryani,1
+2026-08-28,M006,Paneer Butter Masala,1
+2026-08-28,M007,Butter Naan,0
+2026-08-28,M008,Filter Coffee,1
+2026-08-28,M009,Fresh Lime Soda,0
+2026-08-28,M010,Gulab Jamun,0
+2026-08-28,M011,Chicken 65,3
+2026-08-28,M012,Mushroom Pepper Fry,0
+2026-08-29,M001,Masala Dosa,0
+2026-08-29,M002,Idli (2 pcs),4
+2026-08-29,M003,Veg Meals,1
+2026-08-29,M004,Chicken Biryani,6
+2026-08-29,M005,Veg Biryani,0
+2026-08-29,M006,Paneer Butter Masala,9
+2026-08-29,M007,Butter Naan,0
+2026-08-29,M008,Filter Coffee,3
+2026-08-29,M009,Fresh Lime Soda,3
+2026-08-29,M010,Gulab Jamun,6
+2026-08-29,M011,Chicken 65,0
+2026-08-29,M012,Mushroom Pepper Fry,0
+2026-08-30,M001,Masala Dosa,7
+2026-08-30,M002,Idli (2 pcs),0
+2026-08-30,M003,Veg Meals,0
+2026-08-30,M004,Chicken Biryani,5
+2026-08-30,M005,Veg Biryani,5
+2026-08-30,M006,Paneer Butter Masala,4
+2026-08-30,M007,Butter Naan,11
+2026-08-30,M008,Filter Coffee,0
+2026-08-30,M009,Fresh Lime Soda,5
+2026-08-30,M010,Gulab Jamun,3
+2026-08-30,M011,Chicken 65,1
+2026-08-30,M012,Mushroom Pepper Fry,0
+2026-08-31,M001,Masala Dosa,4
+2026-08-31,M002,Idli (2 pcs),0
+2026-08-31,M003,Veg Meals,0
+2026-08-31,M004,Chicken Biryani,3
+2026-08-31,M005,Veg Biryani,0
+2026-08-31,M006,Paneer Butter Masala,0
+2026-08-31,M007,Butter Naan,3
+2026-08-31,M008,Filter Coffee,0
+2026-08-31,M009,Fresh Lime Soda,0
+2026-08-31,M010,Gulab Jamun,1
+2026-08-31,M011,Chicken 65,2
+2026-08-31,M012,Mushroom Pepper Fry,0
+2026-09-01,M001,Masala Dosa,7
+2026-09-01,M002,Idli (2 pcs),1
+2026-09-01,M003,Veg Meals,0
+2026-09-01,M004,Chicken Biryani,5
+2026-09-01,M005,Veg Biryani,5
+2026-09-01,M006,Paneer Butter Masala,1
+2026-09-01,M007,Butter Naan,3
+2026-09-01,M008,Filter Coffee,4
+2026-09-01,M009,Fresh Lime Soda,2
+2026-09-01,M010,Gulab Jamun,0
+2026-09-01,M011,Chicken 65,3
+2026-09-01,M012,Mushroom Pepper Fry,6
+2026-09-02,M001,Masala Dosa,3
+2026-09-02,M002,Idli (2 pcs),0
+2026-09-02,M003,Veg Meals,3
+2026-09-02,M004,Chicken Biryani,3
+2026-09-02,M005,Veg Biryani,3
+2026-09-02,M006,Paneer Butter Masala,1
+2026-09-02,M007,Butter Naan,0
+2026-09-02,M008,Filter Coffee,0
+2026-09-02,M009,Fresh Lime Soda,0
+2026-09-02,M010,Gulab Jamun,0
+2026-09-02,M011,Chicken 65,0
+2026-09-02,M012,Mushroom Pepper Fry,4
+2026-09-03,M001,Masala Dosa,4
+2026-09-03,M002,Idli (2 pcs),0
+2026-09-03,M003,Veg Meals,2
+2026-09-03,M004,Chicken Biryani,3
+2026-09-03,M005,Veg Biryani,7
+2026-09-03,M006,Paneer Butter Masala,5
+2026-09-03,M007,Butter Naan,4
+2026-09-03,M008,Filter Coffee,6
+2026-09-03,M009,Fresh Lime Soda,1
+2026-09-03,M010,Gulab Jamun,0
+2026-09-03,M011,Chicken 65,10
+2026-09-03,M012,Mushroom Pepper Fry,2
+2026-09-04,M001,Masala Dosa,7
+2026-09-04,M002,Idli (2 pcs),3
+2026-09-04,M003,Veg Meals,2
+2026-09-04,M004,Chicken Biryani,3
+2026-09-04,M005,Veg Biryani,2
+2026-09-04,M006,Paneer Butter Masala,13
+2026-09-04,M007,Butter Naan,5
+2026-09-04,M008,Filter Coffee,4
+2026-09-04,M009,Fresh Lime Soda,1
+2026-09-04,M010,Gulab Jamun,1
+2026-09-04,M011,Chicken 65,3
+2026-09-04,M012,Mushroom Pepper Fry,3
+2026-09-05,M001,Masala Dosa,9
+2026-09-05,M002,Idli (2 pcs),4
+2026-09-05,M003,Veg Meals,5
+2026-09-05,M004,Chicken Biryani,9
+2026-09-05,M005,Veg Biryani,0
+2026-09-05,M006,Paneer Butter Masala,5
+2026-09-05,M007,Butter Naan,2
+2026-09-05,M008,Filter Coffee,1
+2026-09-05,M009,Fresh Lime Soda,0
+2026-09-05,M010,Gulab Jamun,3
+2026-09-05,M011,Chicken 65,2
+2026-09-05,M012,Mushroom Pepper Fry,2
+2026-09-06,M001,Masala Dosa,3
+2026-09-06,M002,Idli (2 pcs),8
+2026-09-06,M003,Veg Meals,4
+2026-09-06,M004,Chicken Biryani,3
+2026-09-06,M005,Veg Biryani,11
+2026-09-06,M006,Paneer Butter Masala,3
+2026-09-06,M007,Butter Naan,0
+2026-09-06,M008,Filter Coffee,10
+2026-09-06,M009,Fresh Lime Soda,2
+2026-09-06,M010,Gulab Jamun,11
+2026-09-06,M011,Chicken 65,2
+2026-09-06,M012,Mushroom Pepper Fry,5
+2026-09-07,M001,Masala Dosa,4
+2026-09-07,M002,Idli (2 pcs),0
+2026-09-07,M003,Veg Meals,3
+2026-09-07,M004,Chicken Biryani,3
+2026-09-07,M005,Veg Biryani,5
+2026-09-07,M006,Paneer Butter Masala,1
+2026-09-07,M007,Butter Naan,5
+2026-09-07,M008,Filter Coffee,6
+2026-09-07,M009,Fresh Lime Soda,7
+2026-09-07,M010,Gulab Jamun,2
+2026-09-07,M011,Chicken 65,4
+2026-09-07,M012,Mushroom Pepper Fry,0
+2026-09-08,M001,Masala Dosa,10
+2026-09-08,M002,Idli (2 pcs),2
+2026-09-08,M003,Veg Meals,7
+2026-09-08,M004,Chicken Biryani,2
+2026-09-08,M005,Veg Biryani,2
+2026-09-08,M006,Paneer Butter Masala,0
+2026-09-08,M007,Butter Naan,3
+2026-09-08,M008,Filter Coffee,2
+2026-09-08,M009,Fresh Lime Soda,1
+2026-09-08,M010,Gulab Jamun,2
+2026-09-08,M011,Chicken 65,2
+2026-09-08,M012,Mushroom Pepper Fry,1
+2026-09-09,M001,Masala Dosa,6
+2026-09-09,M002,Idli (2 pcs),3
+2026-09-09,M003,Veg Meals,2
+2026-09-09,M004,Chicken Biryani,1
+2026-09-09,M005,Veg Biryani,7
+2026-09-09,M006,Paneer Butter Masala,0
+2026-09-09,M007,Butter Naan,2
+2026-09-09,M008,Filter Coffee,2
+2026-09-09,M009,Fresh Lime Soda,0
+2026-09-09,M010,Gulab Jamun,0
+2026-09-09,M011,Chicken 65,3
+2026-09-09,M012,Mushroom Pepper Fry,3
+2026-09-10,M001,Masala Dosa,5
+2026-09-10,M002,Idli (2 pcs),13
+2026-09-10,M003,Veg Meals,0
+2026-09-10,M004,Chicken Biryani,0
+2026-09-10,M005,Veg Biryani,14
+2026-09-10,M006,Paneer Butter Masala,2
+2026-09-10,M007,Butter Naan,1
+2026-09-10,M008,Filter Coffee,7
+2026-09-10,M009,Fresh Lime Soda,9
+2026-09-10,M010,Gulab Jamun,3
+2026-09-10,M011,Chicken 65,3
+2026-09-10,M012,Mushroom Pepper Fry,10
+2026-09-11,M001,Masala Dosa,4
+2026-09-11,M002,Idli (2 pcs),0
+2026-09-11,M003,Veg Meals,0
+2026-09-11,M004,Chicken Biryani,0
+2026-09-11,M005,Veg Biryani,0
+2026-09-11,M006,Paneer Butter Masala,0
+2026-09-11,M007,Butter Naan,0
+2026-09-11,M008,Filter Coffee,9
+2026-09-11,M009,Fresh Lime Soda,3
+2026-09-11,M010,Gulab Jamun,5
+2026-09-11,M011,Chicken 65,3
+2026-09-11,M012,Mushroom Pepper Fry,3
+2026-09-12,M001,Masala Dosa,2
+2026-09-12,M002,Idli (2 pcs),2
+2026-09-12,M003,Veg Meals,4
+2026-09-12,M004,Chicken Biryani,0
+2026-09-12,M005,Veg Biryani,0
+2026-09-12,M006,Paneer Butter Masala,5
+2026-09-12,M007,Butter Naan,5
+2026-09-12,M008,Filter Coffee,3
+2026-09-12,M009,Fresh Lime Soda,0
+2026-09-12,M010,Gulab Jamun,2
+2026-09-12,M011,Chicken 65,0
+2026-09-12,M012,Mushroom Pepper Fry,2
+2026-09-13,M001,Masala Dosa,2
+2026-09-13,M002,Idli (2 pcs),3
+2026-09-13,M003,Veg Meals,3
+2026-09-13,M004,Chicken Biryani,1
+2026-09-13,M005,Veg Biryani,1
+2026-09-13,M006,Paneer Butter Masala,8
+2026-09-13,M007,Butter Naan,2
+2026-09-13,M008,Filter Coffee,0
+2026-09-13,M009,Fresh Lime Soda,0
+2026-09-13,M010,Gulab Jamun,0
+2026-09-13,M011,Chicken 65,7
+2026-09-13,M012,Mushroom Pepper Fry,9
+2026-09-14,M001,Masala Dosa,4
+2026-09-14,M002,Idli (2 pcs),2
+2026-09-14,M003,Veg Meals,0
+2026-09-14,M004,Chicken Biryani,0
+2026-09-14,M005,Veg Biryani,2
+2026-09-14,M006,Paneer Butter Masala,1
+2026-09-14,M007,Butter Naan,4
+2026-09-14,M008,Filter Coffee,1
+2026-09-14,M009,Fresh Lime Soda,5
+2026-09-14,M010,Gulab Jamun,1
+2026-09-14,M011,Chicken 65,1
+2026-09-14,M012,Mushroom Pepper Fry,4
+2026-09-15,M001,Masala Dosa,3
+2026-09-15,M002,Idli (2 pcs),0
+2026-09-15,M003,Veg Meals,3
+2026-09-15,M004,Chicken Biryani,3
+2026-09-15,M005,Veg Biryani,4
+2026-09-15,M006,Paneer Butter Masala,2
+2026-09-15,M007,Butter Naan,0
+2026-09-15,M008,Filter Coffee,2
+2026-09-15,M009,Fresh Lime Soda,2
+2026-09-15,M010,Gulab Jamun,0
+2026-09-15,M011,Chicken 65,8
+2026-09-15,M012,Mushroom Pepper Fry,4
+2026-09-16,M001,Masala Dosa,6
+2026-09-16,M002,Idli (2 pcs),5
+2026-09-16,M003,Veg Meals,6
+2026-09-16,M004,Chicken Biryani,5
+2026-09-16,M005,Veg Biryani,1
+2026-09-16,M006,Paneer Butter Masala,7
+2026-09-16,M007,Butter Naan,15
+2026-09-16,M008,Filter Coffee,0
+2026-09-16,M009,Fresh Lime Soda,7
+2026-09-16,M010,Gulab Jamun,5
+2026-09-16,M011,Chicken 65,3
+2026-09-16,M012,Mushroom Pepper Fry,3
+2026-09-17,M001,Masala Dosa,6
+2026-09-17,M002,Idli (2 pcs),5
+2026-09-17,M003,Veg Meals,9
+2026-09-17,M004,Chicken Biryani,0
+2026-09-17,M005,Veg Biryani,0
+2026-09-17,M006,Paneer Butter Masala,6
+2026-09-17,M007,Butter Naan,4
+2026-09-17,M008,Filter Coffee,3
+2026-09-17,M009,Fresh Lime Soda,0
+2026-09-17,M010,Gulab Jamun,0
+2026-09-17,M011,Chicken 65,0
+2026-09-17,M012,Mushroom Pepper Fry,1
+2026-09-18,M001,Masala Dosa,0
+2026-09-18,M002,Idli (2 pcs),0
+2026-09-18,M003,Veg Meals,3
+2026-09-18,M004,Chicken Biryani,0
+2026-09-18,M005,Veg Biryani,1
+2026-09-18,M006,Paneer Butter Masala,4
+2026-09-18,M007,Butter Naan,3
+2026-09-18,M008,Filter Coffee,5
+2026-09-18,M009,Fresh Lime Soda,0
+2026-09-18,M010,Gulab Jamun,1
+2026-09-18,M011,Chicken 65,3
+2026-09-18,M012,Mushroom Pepper Fry,2
+2026-09-19,M001,Masala Dosa,0
+2026-09-19,M002,Idli (2 pcs),5
+2026-09-19,M003,Veg Meals,3
+2026-09-19,M004,Chicken Biryani,0
+2026-09-19,M005,Veg Biryani,3
+2026-09-19,M006,Paneer Butter Masala,0
+2026-09-19,M007,Butter Naan,4
+2026-09-19,M008,Filter Coffee,2
+2026-09-19,M009,Fresh Lime Soda,2
+2026-09-19,M010,Gulab Jamun,3
+2026-09-19,M011,Chicken 65,1
+2026-09-19,M012,Mushroom Pepper Fry,2
+2026-09-20,M001,Masala Dosa,5
+2026-09-20,M002,Idli (2 pcs),3
+2026-09-20,M003,Veg Meals,0
+2026-09-20,M004,Chicken Biryani,3
+2026-09-20,M005,Veg Biryani,2
+2026-09-20,M006,Paneer Butter Masala,3
+2026-09-20,M007,Butter Naan,5
+2026-09-20,M008,Filter Coffee,0
+2026-09-20,M009,Fresh Lime Soda,5
+2026-09-20,M010,Gulab Jamun,0
+2026-09-20,M011,Chicken 65,5
+2026-09-20,M012,Mushroom Pepper Fry,2
+2026-09-21,M001,Masala Dosa,5
+2026-09-21,M002,Idli (2 pcs),0
+2026-09-21,M003,Veg Meals,3
+2026-09-21,M004,Chicken Biryani,3
+2026-09-21,M005,Veg Biryani,5
+2026-09-21,M006,Paneer Butter Masala,9
+2026-09-21,M007,Butter Naan,1
+2026-09-21,M008,Filter Coffee,3
+2026-09-21,M009,Fresh Lime Soda,5
+2026-09-21,M010,Gulab Jamun,7
+2026-09-21,M011,Chicken 65,3
+2026-09-21,M012,Mushroom Pepper Fry,0
+2026-09-22,M001,Masala Dosa,2
+2026-09-22,M002,Idli (2 pcs),2
+2026-09-22,M003,Veg Meals,3
+2026-09-22,M004,Chicken Biryani,5
+2026-09-22,M005,Veg Biryani,8
+2026-09-22,M006,Paneer Butter Masala,7
+2026-09-22,M007,Butter Naan,8
+2026-09-22,M008,Filter Coffee,7
+2026-09-22,M009,Fresh Lime Soda,2
+2026-09-22,M010,Gulab Jamun,4
+2026-09-22,M011,Chicken 65,5
+2026-09-22,M012,Mushroom Pepper Fry,6
+2026-09-23,M001,Masala Dosa,0
+2026-09-23,M002,Idli (2 pcs),2
+2026-09-23,M003,Veg Meals,5
+2026-09-23,M004,Chicken Biryani,0
+2026-09-23,M005,Veg Biryani,7
+2026-09-23,M006,Paneer Butter Masala,0
+2026-09-23,M007,Butter Naan,0
+2026-09-23,M008,Filter Coffee,0
+2026-09-23,M009,Fresh Lime Soda,0
+2026-09-23,M010,Gulab Jamun,0
+2026-09-23,M011,Chicken 65,0
+2026-09-23,M012,Mushroom Pepper Fry,1
+2026-09-24,M001,Masala Dosa,6
+2026-09-24,M002,Idli (2 pcs),7
+2026-09-24,M003,Veg Meals,6
+2026-09-24,M004,Chicken Biryani,0
+2026-09-24,M005,Veg Biryani,3
+2026-09-24,M006,Paneer Butter Masala,2
+2026-09-24,M007,Butter Naan,3
+2026-09-24,M008,Filter Coffee,3
+2026-09-24,M009,Fresh Lime Soda,3
+2026-09-24,M010,Gulab Jamun,1
+2026-09-24,M011,Chicken 65,3
+2026-09-24,M012,Mushroom Pepper Fry,1
+2026-09-25,M001,Masala Dosa,0
+2026-09-25,M002,Idli (2 pcs),4
+2026-09-25,M003,Veg Meals,2
+2026-09-25,M004,Chicken Biryani,0
+2026-09-25,M005,Veg Biryani,4
+2026-09-25,M006,Paneer Butter Masala,1
+2026-09-25,M007,Butter Naan,8
+2026-09-25,M008,Filter Coffee,4
+2026-09-25,M009,Fresh Lime Soda,0
+2026-09-25,M010,Gulab Jamun,3
+2026-09-25,M011,Chicken 65,0
+2026-09-25,M012,Mushroom Pepper Fry,4
+2026-09-26,M001,Masala Dosa,3
+2026-09-26,M002,Idli (2 pcs),0
+2026-09-26,M003,Veg Meals,0
+2026-09-26,M004,Chicken Biryani,2
+2026-09-26,M005,Veg Biryani,2
+2026-09-26,M006,Paneer Butter Masala,0
+2026-09-26,M007,Butter Naan,1
+2026-09-26,M008,Filter Coffee,1
+2026-09-26,M009,Fresh Lime Soda,3
+2026-09-26,M010,Gulab Jamun,0
+2026-09-26,M011,Chicken 65,0
+2026-09-26,M012,Mushroom Pepper Fry,0
+2026-09-27,M001,Masala Dosa,2
+2026-09-27,M002,Idli (2 pcs),3
+2026-09-27,M003,Veg Meals,8
+2026-09-27,M004,Chicken Biryani,2
+2026-09-27,M005,Veg Biryani,7
+2026-09-27,M006,Paneer Butter Masala,0
+2026-09-27,M007,Butter Naan,1
+2026-09-27,M008,Filter Coffee,3
+2026-09-27,M009,Fresh Lime Soda,3
+2026-09-27,M010,Gulab Jamun,3
+2026-09-27,M011,Chicken 65,3
+2026-09-27,M012,Mushroom Pepper Fry,2
+2026-09-28,M001,Masala Dosa,4
+2026-09-28,M002,Idli (2 pcs),2
+2026-09-28,M003,Veg Meals,10
+2026-09-28,M004,Chicken Biryani,1
+2026-09-28,M005,Veg Biryani,9
+2026-09-28,M006,Paneer Butter Masala,3
+2026-09-28,M007,Butter Naan,2
+2026-09-28,M008,Filter Coffee,8
+2026-09-28,M009,Fresh Lime Soda,4
+2026-09-28,M010,Gulab Jamun,3
+2026-09-28,M011,Chicken 65,0
+2026-09-28,M012,Mushroom Pepper Fry,11
+2026-09-29,M001,Masala Dosa,4
+2026-09-29,M002,Idli (2 pcs),8
+2026-09-29,M003,Veg Meals,3
+2026-09-29,M004,Chicken Biryani,5
+2026-09-29,M005,Veg Biryani,2
+2026-09-29,M006,Paneer Butter Masala,2
+2026-09-29,M007,Butter Naan,7
+2026-09-29,M008,Filter Coffee,1
+2026-09-29,M009,Fresh Lime Soda,0
+2026-09-29,M010,Gulab Jamun,4
+2026-09-29,M011,Chicken 65,3
+2026-09-29,M012,Mushroom Pepper Fry,5
+2026-09-30,M001,Masala Dosa,0
+2026-09-30,M002,Idli (2 pcs),2
+2026-09-30,M003,Veg Meals,3
+2026-09-30,M004,Chicken Biryani,0
+2026-09-30,M005,Veg Biryani,1
+2026-09-30,M006,Paneer Butter Masala,0
+2026-09-30,M007,Butter Naan,0
+2026-09-30,M008,Filter Coffee,4
+2026-09-30,M009,Fresh Lime Soda,3
+2026-09-30,M010,Gulab Jamun,1
+2026-09-30,M011,Chicken 65,2
+2026-09-30,M012,Mushroom Pepper Fry,0
+2026-10-01,M001,Masala Dosa,4
+2026-10-01,M002,Idli (2 pcs),3
+2026-10-01,M003,Veg Meals,2
+2026-10-01,M004,Chicken Biryani,1
+2026-10-01,M005,Veg Biryani,0
+2026-10-01,M006,Paneer Butter Masala,1
+2026-10-01,M007,Butter Naan,4
+2026-10-01,M008,Filter Coffee,2
+2026-10-01,M009,Fresh Lime Soda,0
+2026-10-01,M010,Gulab Jamun,2
+2026-10-01,M011,Chicken 65,0
+2026-10-01,M012,Mushroom Pepper Fry,7
+2026-10-02,M001,Masala Dosa,4
+2026-10-02,M002,Idli (2 pcs),5
+2026-10-02,M003,Veg Meals,6
+2026-10-02,M004,Chicken Biryani,0
+2026-10-02,M005,Veg Biryani,3
+2026-10-02,M006,Paneer Butter Masala,1
+2026-10-02,M007,Butter Naan,2
+2026-10-02,M008,Filter Coffee,6
+2026-10-02,M009,Fresh Lime Soda,0
+2026-10-02,M010,Gulab Jamun,0
+2026-10-02,M011,Chicken 65,3
+2026-10-02,M012,Mushroom Pepper Fry,6
+2026-10-03,M001,Masala Dosa,1
+2026-10-03,M002,Idli (2 pcs),1
+2026-10-03,M003,Veg Meals,1
+2026-10-03,M004,Chicken Biryani,5
+2026-10-03,M005,Veg Biryani,7
+2026-10-03,M006,Paneer Butter Masala,1
+2026-10-03,M007,Butter Naan,4
+2026-10-03,M008,Filter Coffee,4
+2026-10-03,M009,Fresh Lime Soda,0
+2026-10-03,M010,Gulab Jamun,1
+2026-10-03,M011,Chicken 65,2
+2026-10-03,M012,Mushroom Pepper Fry,3
+2026-10-04,M001,Masala Dosa,3
+2026-10-04,M002,Idli (2 pcs),3
+2026-10-04,M003,Veg Meals,3
+2026-10-04,M004,Chicken Biryani,5
+2026-10-04,M005,Veg Biryani,9
+2026-10-04,M006,Paneer Butter Masala,3
+2026-10-04,M007,Butter Naan,2
+2026-10-04,M008,Filter Coffee,4
+2026-10-04,M009,Fresh Lime Soda,6
+2026-10-04,M010,Gulab Jamun,5
+2026-10-04,M011,Chicken 65,1
+2026-10-04,M012,Mushroom Pepper Fry,0
+2026-10-05,M001,Masala Dosa,0
+2026-10-05,M002,Idli (2 pcs),0
+2026-10-05,M003,Veg Meals,3
+2026-10-05,M004,Chicken Biryani,3
+2026-10-05,M005,Veg Biryani,1
+2026-10-05,M006,Paneer Butter Masala,3
+2026-10-05,M007,Butter Naan,1
+2026-10-05,M008,Filter Coffee,1
+2026-10-05,M009,Fresh Lime Soda,1
+2026-10-05,M010,Gulab Jamun,1
+2026-10-05,M011,Chicken 65,0
+2026-10-05,M012,Mushroom Pepper Fry,0
+2026-10-06,M001,Masala Dosa,3
+2026-10-06,M002,Idli (2 pcs),3
+2026-10-06,M003,Veg Meals,0
+2026-10-06,M004,Chicken Biryani,0
+2026-10-06,M005,Veg Biryani,2
+2026-10-06,M006,Paneer Butter Masala,0
+2026-10-06,M007,Butter Naan,3
+2026-10-06,M008,Filter Coffee,3
+2026-10-06,M009,Fresh Lime Soda,0
+2026-10-06,M010,Gulab Jamun,3
+2026-10-06,M011,Chicken 65,0
+2026-10-06,M012,Mushroom Pepper Fry,6
+2026-10-07,M001,Masala Dosa,3
+2026-10-07,M002,Idli (2 pcs),7
+2026-10-07,M003,Veg Meals,2
+2026-10-07,M004,Chicken Biryani,6
+2026-10-07,M005,Veg Biryani,4
+2026-10-07,M006,Paneer Butter Masala,2
+2026-10-07,M007,Butter Naan,6
+2026-10-07,M008,Filter Coffee,5
+2026-10-07,M009,Fresh Lime Soda,1
+2026-10-07,M010,Gulab Jamun,4
+2026-10-07,M011,Chicken 65,3
+2026-10-07,M012,Mushroom Pepper Fry,8
+2026-10-08,M001,Masala Dosa,5
+2026-10-08,M002,Idli (2 pcs),4
+2026-10-08,M003,Veg Meals,1
+2026-10-08,M004,Chicken Biryani,4
+2026-10-08,M005,Veg Biryani,3
+2026-10-08,M006,Paneer Butter Masala,0
+2026-10-08,M007,Butter Naan,6
+2026-10-08,M008,Filter Coffee,2
+2026-10-08,M009,Fresh Lime Soda,3
+2026-10-08,M010,Gulab Jamun,0
+2026-10-08,M011,Chicken 65,2
+2026-10-08,M012,Mushroom Pepper Fry,2
+2026-10-09,M001,Masala Dosa,3
+2026-10-09,M002,Idli (2 pcs),3
+2026-10-09,M003,Veg Meals,0
+2026-10-09,M004,Chicken Biryani,0
+2026-10-09,M005,Veg Biryani,0
+2026-10-09,M006,Paneer Butter Masala,3
+2026-10-09,M007,Butter Naan,1
+2026-10-09,M008,Filter Coffee,3
+2026-10-09,M009,Fresh Lime Soda,6
+2026-10-09,M010,Gulab Jamun,6
+2026-10-09,M011,Chicken 65,0
+2026-10-09,M012,Mushroom Pepper Fry,4
+2026-10-10,M001,Masala Dosa,0
+2026-10-10,M002,Idli (2 pcs),5
+2026-10-10,M003,Veg Meals,1
+2026-10-10,M004,Chicken Biryani,7
+2026-10-10,M005,Veg Biryani,2
+2026-10-10,M006,Paneer Butter Masala,5
+2026-10-10,M007,Butter Naan,0
+2026-10-10,M008,Filter Coffee,0
+2026-10-10,M009,Fresh Lime Soda,1
+2026-10-10,M010,Gulab Jamun,0
+2026-10-10,M011,Chicken 65,5
+2026-10-10,M012,Mushroom Pepper Fry,6
+2026-10-11,M001,Masala Dosa,0
+2026-10-11,M002,Idli (2 pcs),3
+2026-10-11,M003,Veg Meals,1
+2026-10-11,M004,Chicken Biryani,0
+2026-10-11,M005,Veg Biryani,3
+2026-10-11,M006,Paneer Butter Masala,0
+2026-10-11,M007,Butter Naan,0
+2026-10-11,M008,Filter Coffee,0
+2026-10-11,M009,Fresh Lime Soda,2
+2026-10-11,M010,Gulab Jamun,4
+2026-10-11,M011,Chicken 65,3
+2026-10-11,M012,Mushroom Pepper Fry,7
+2026-10-12,M001,Masala Dosa,3
+2026-10-12,M002,Idli (2 pcs),0
+2026-10-12,M003,Veg Meals,1
+2026-10-12,M004,Chicken Biryani,3
+2026-10-12,M005,Veg Biryani,5
+2026-10-12,M006,Paneer Butter Masala,3
+2026-10-12,M007,Butter Naan,0
+2026-10-12,M008,Filter Coffee,0
+2026-10-12,M009,Fresh Lime Soda,0
+2026-10-12,M010,Gulab Jamun,0
+2026-10-12,M011,Chicken 65,3
+2026-10-12,M012,Mushroom Pepper Fry,4
+2026-10-13,M001,Masala Dosa,3
+2026-10-13,M002,Idli (2 pcs),2
+2026-10-13,M003,Veg Meals,11
+2026-10-13,M004,Chicken Biryani,5
+2026-10-13,M005,Veg Biryani,1
+2026-10-13,M006,Paneer Butter Masala,1
+2026-10-13,M007,Butter Naan,3
+2026-10-13,M008,Filter Coffee,5
+2026-10-13,M009,Fresh Lime Soda,9
+2026-10-13,M010,Gulab Jamun,6
+2026-10-13,M011,Chicken 65,6
+2026-10-13,M012,Mushroom Pepper Fry,3
+2026-10-14,M001,Masala Dosa,4
+2026-10-14,M002,Idli (2 pcs),0
+2026-10-14,M003,Veg Meals,4
+2026-10-14,M004,Chicken Biryani,2
+2026-10-14,M005,Veg Biryani,5
+2026-10-14,M006,Paneer Butter Masala,13
+2026-10-14,M007,Butter Naan,6
+2026-10-14,M008,Filter Coffee,2
+2026-10-14,M009,Fresh Lime Soda,6
+2026-10-14,M010,Gulab Jamun,3
+2026-10-14,M011,Chicken 65,7
+2026-10-14,M012,Mushroom Pepper Fry,4
+2026-10-15,M001,Masala Dosa,3
+2026-10-15,M002,Idli (2 pcs),4
+2026-10-15,M003,Veg Meals,3
+2026-10-15,M004,Chicken Biryani,6
+2026-10-15,M005,Veg Biryani,0
+2026-10-15,M006,Paneer Butter Masala,3
+2026-10-15,M007,Butter Naan,4
+2026-10-15,M008,Filter Coffee,1
+2026-10-15,M009,Fresh Lime Soda,4
+2026-10-15,M010,Gulab Jamun,2
+2026-10-15,M011,Chicken 65,4
+2026-10-15,M012,Mushroom Pepper Fry,4
+2026-10-16,M001,Masala Dosa,6
+2026-10-16,M002,Idli (2 pcs),9
+2026-10-16,M003,Veg Meals,1
+2026-10-16,M004,Chicken Biryani,5
+2026-10-16,M005,Veg Biryani,5
+2026-10-16,M006,Paneer Butter Masala,0
+2026-10-16,M007,Butter Naan,8
+2026-10-16,M008,Filter Coffee,1
+2026-10-16,M009,Fresh Lime Soda,13
+2026-10-16,M010,Gulab Jamun,5
+2026-10-16,M011,Chicken 65,9
+2026-10-16,M012,Mushroom Pepper Fry,7
+2026-10-17,M001,Masala Dosa,3
+2026-10-17,M002,Idli (2 pcs),0
+2026-10-17,M003,Veg Meals,6
+2026-10-17,M004,Chicken Biryani,0
+2026-10-17,M005,Veg Biryani,5
+2026-10-17,M006,Paneer Butter Masala,2
+2026-10-17,M007,Butter Naan,2
+2026-10-17,M008,Filter Coffee,0
+2026-10-17,M009,Fresh Lime Soda,2
+2026-10-17,M010,Gulab Jamun,1
+2026-10-17,M011,Chicken 65,3
+2026-10-17,M012,Mushroom Pepper Fry,0
+2026-10-18,M001,Masala Dosa,6
+2026-10-18,M002,Idli (2 pcs),3
+2026-10-18,M003,Veg Meals,2
+2026-10-18,M004,Chicken Biryani,3
+2026-10-18,M005,Veg Biryani,6
+2026-10-18,M006,Paneer Butter Masala,4
+2026-10-18,M007,Butter Naan,2
+2026-10-18,M008,Filter Coffee,0
+2026-10-18,M009,Fresh Lime Soda,0
+2026-10-18,M010,Gulab Jamun,9
+2026-10-18,M011,Chicken 65,7
+2026-10-18,M012,Mushroom Pepper Fry,3
+2026-10-19,M001,Masala Dosa,0
+2026-10-19,M002,Idli (2 pcs),2
+2026-10-19,M003,Veg Meals,0
+2026-10-19,M004,Chicken Biryani,3
+2026-10-19,M005,Veg Biryani,3
+2026-10-19,M006,Paneer Butter Masala,2
+2026-10-19,M007,Butter Naan,3
+2026-10-19,M008,Filter Coffee,2
+2026-10-19,M009,Fresh Lime Soda,0
+2026-10-19,M010,Gulab Jamun,3
+2026-10-19,M011,Chicken 65,0
+2026-10-19,M012,Mushroom Pepper Fry,0
+2026-10-20,M001,Masala Dosa,6
+2026-10-20,M002,Idli (2 pcs),7
+2026-10-20,M003,Veg Meals,2
+2026-10-20,M004,Chicken Biryani,1
+2026-10-20,M005,Veg Biryani,4
+2026-10-20,M006,Paneer Butter Masala,2
+2026-10-20,M007,Butter Naan,2
+2026-10-20,M008,Filter Coffee,1
+2026-10-20,M009,Fresh Lime Soda,3
+2026-10-20,M010,Gulab Jamun,5
+2026-10-20,M011,Chicken 65,9
+2026-10-20,M012,Mushroom Pepper Fry,2
+2026-10-21,M001,Masala Dosa,8
+2026-10-21,M002,Idli (2 pcs),5
+2026-10-21,M003,Veg Meals,7
+2026-10-21,M004,Chicken Biryani,6
+2026-10-21,M005,Veg Biryani,2
+2026-10-21,M006,Paneer Butter Masala,1
+2026-10-21,M007,Butter Naan,10
+2026-10-21,M008,Filter Coffee,0
+2026-10-21,M009,Fresh Lime Soda,9
+2026-10-21,M010,Gulab Jamun,5
+2026-10-21,M011,Chicken 65,1
+2026-10-21,M012,Mushroom Pepper Fry,6
+2026-10-22,M001,Masala Dosa,4
+2026-10-22,M002,Idli (2 pcs),5
+2026-10-22,M003,Veg Meals,0
+2026-10-22,M004,Chicken Biryani,2
+2026-10-22,M005,Veg Biryani,0
+2026-10-22,M006,Paneer Butter Masala,1
+2026-10-22,M007,Butter Naan,0
+2026-10-22,M008,Filter Coffee,4
+2026-10-22,M009,Fresh Lime Soda,0
+2026-10-22,M010,Gulab Jamun,2
+2026-10-22,M011,Chicken 65,3
+2026-10-22,M012,Mushroom Pepper Fry,3
+2026-10-23,M001,Masala Dosa,2
+2026-10-23,M002,Idli (2 pcs),3
+2026-10-23,M003,Veg Meals,2
+2026-10-23,M004,Chicken Biryani,0
+2026-10-23,M005,Veg Biryani,3
+2026-10-23,M006,Paneer Butter Masala,3
+2026-10-23,M007,Butter Naan,9
+2026-10-23,M008,Filter Coffee,1
+2026-10-23,M009,Fresh Lime Soda,1
+2026-10-23,M010,Gulab Jamun,0
+2026-10-23,M011,Chicken 65,7
+2026-10-23,M012,Mushroom Pepper Fry,1
+2026-10-24,M001,Masala Dosa,4
+2026-10-24,M002,Idli (2 pcs),4
+2026-10-24,M003,Veg Meals,5
+2026-10-24,M004,Chicken Biryani,5
+2026-10-24,M005,Veg Biryani,3
+2026-10-24,M006,Paneer Butter Masala,4
+2026-10-24,M007,Butter Naan,0
+2026-10-24,M008,Filter Coffee,1
+2026-10-24,M009,Fresh Lime Soda,1
+2026-10-24,M010,Gulab Jamun,0
+2026-10-24,M011,Chicken 65,2
+2026-10-24,M012,Mushroom Pepper Fry,4
+2026-10-25,M001,Masala Dosa,0
+2026-10-25,M002,Idli (2 pcs),6
+2026-10-25,M003,Veg Meals,5
+2026-10-25,M004,Chicken Biryani,1
+2026-10-25,M005,Veg Biryani,4
+2026-10-25,M006,Paneer Butter Masala,4
+2026-10-25,M007,Butter Naan,5
+2026-10-25,M008,Filter Coffee,1
+2026-10-25,M009,Fresh Lime Soda,8
+2026-10-25,M010,Gulab Jamun,4
+2026-10-25,M011,Chicken 65,3
+2026-10-25,M012,Mushroom Pepper Fry,0
+2026-10-26,M001,Masala Dosa,0
+2026-10-26,M002,Idli (2 pcs),5
+2026-10-26,M003,Veg Meals,3
+2026-10-26,M004,Chicken Biryani,2
+2026-10-26,M005,Veg Biryani,0
+2026-10-26,M006,Paneer Butter Masala,0
+2026-10-26,M007,Butter Naan,1
+2026-10-26,M008,Filter Coffee,4
+2026-10-26,M009,Fresh Lime Soda,5
+2026-10-26,M010,Gulab Jamun,4
+2026-10-26,M011,Chicken 65,6
+2026-10-26,M012,Mushroom Pepper Fry,4
+2026-10-27,M001,Masala Dosa,3
+2026-10-27,M002,Idli (2 pcs),0
+2026-10-27,M003,Veg Meals,1
+2026-10-27,M004,Chicken Biryani,0
+2026-10-27,M005,Veg Biryani,0
+2026-10-27,M006,Paneer Butter Masala,6
+2026-10-27,M007,Butter Naan,1
+2026-10-27,M008,Filter Coffee,2
+2026-10-27,M009,Fresh Lime Soda,0
+2026-10-27,M010,Gulab Jamun,4
+2026-10-27,M011,Chicken 65,2
+2026-10-27,M012,Mushroom Pepper Fry,0
+2026-10-28,M001,Masala Dosa,2
+2026-10-28,M002,Idli (2 pcs),3
+2026-10-28,M003,Veg Meals,9
+2026-10-28,M004,Chicken Biryani,3
+2026-10-28,M005,Veg Biryani,1
+2026-10-28,M006,Paneer Butter Masala,0
+2026-10-28,M007,Butter Naan,0
+2026-10-28,M008,Filter Coffee,0
+2026-10-28,M009,Fresh Lime Soda,0
+2026-10-28,M010,Gulab Jamun,4
+2026-10-28,M011,Chicken 65,0
+2026-10-28,M012,Mushroom Pepper Fry,4
+2026-10-29,M001,Masala Dosa,1
+2026-10-29,M002,Idli (2 pcs),4
+2026-10-29,M003,Veg Meals,3
+2026-10-29,M004,Chicken Biryani,1
+2026-10-29,M005,Veg Biryani,5
+2026-10-29,M006,Paneer Butter Masala,1
+2026-10-29,M007,Butter Naan,6
+2026-10-29,M008,Filter Coffee,0
+2026-10-29,M009,Fresh Lime Soda,2
+2026-10-29,M010,Gulab Jamun,2
+2026-10-29,M011,Chicken 65,5
+2026-10-29,M012,Mushroom Pepper Fry,6
+2026-10-30,M001,Masala Dosa,1
+2026-10-30,M002,Idli (2 pcs),5
+2026-10-30,M003,Veg Meals,6
+2026-10-30,M004,Chicken Biryani,3
+2026-10-30,M005,Veg Biryani,6
+2026-10-30,M006,Paneer Butter Masala,9
+2026-10-30,M007,Butter Naan,5
+2026-10-30,M008,Filter Coffee,3
+2026-10-30,M009,Fresh Lime Soda,0
+2026-10-30,M010,Gulab Jamun,3
+2026-10-30,M011,Chicken 65,3
+2026-10-30,M012,Mushroom Pepper Fry,0
+2026-10-31,M001,Masala Dosa,0
+2026-10-31,M002,Idli (2 pcs),0
+2026-10-31,M003,Veg Meals,0
+2026-10-31,M004,Chicken Biryani,0
+2026-10-31,M005,Veg Biryani,3
+2026-10-31,M006,Paneer Butter Masala,3
+2026-10-31,M007,Butter Naan,1
+2026-10-31,M008,Filter Coffee,3
+2026-10-31,M009,Fresh Lime Soda,1
+2026-10-31,M010,Gulab Jamun,2
+2026-10-31,M011,Chicken 65,0
+2026-10-31,M012,Mushroom Pepper Fry,2
+2026-11-01,M001,Masala Dosa,5
+2026-11-01,M002,Idli (2 pcs),2
+2026-11-01,M003,Veg Meals,0
+2026-11-01,M004,Chicken Biryani,7
+2026-11-01,M005,Veg Biryani,0
+2026-11-01,M006,Paneer Butter Masala,2
+2026-11-01,M007,Butter Naan,9
+2026-11-01,M008,Filter Coffee,10
+2026-11-01,M009,Fresh Lime Soda,10
+2026-11-01,M010,Gulab Jamun,5
+2026-11-01,M011,Chicken 65,4
+2026-11-01,M012,Mushroom Pepper Fry,4
+2026-11-02,M001,Masala Dosa,2
+2026-11-02,M002,Idli (2 pcs),5
+2026-11-02,M003,Veg Meals,9
+2026-11-02,M004,Chicken Biryani,6
+2026-11-02,M005,Veg Biryani,3
+2026-11-02,M006,Paneer Butter Masala,2
+2026-11-02,M007,Butter Naan,3
+2026-11-02,M008,Filter Coffee,4
+2026-11-02,M009,Fresh Lime Soda,3
+2026-11-02,M010,Gulab Jamun,6
+2026-11-02,M011,Chicken 65,2
+2026-11-02,M012,Mushroom Pepper Fry,0
+2026-11-03,M001,Masala Dosa,5
+2026-11-03,M002,Idli (2 pcs),6
+2026-11-03,M003,Veg Meals,0
+2026-11-03,M004,Chicken Biryani,11
+2026-11-03,M005,Veg Biryani,3
+2026-11-03,M006,Paneer Butter Masala,2
+2026-11-03,M007,Butter Naan,3
+2026-11-03,M008,Filter Coffee,4
+2026-11-03,M009,Fresh Lime Soda,7
+2026-11-03,M010,Gulab Jamun,6
+2026-11-03,M011,Chicken 65,6
+2026-11-03,M012,Mushroom Pepper Fry,3
+2026-11-04,M001,Masala Dosa,2
+2026-11-04,M002,Idli (2 pcs),1
+2026-11-04,M003,Veg Meals,3
+2026-11-04,M004,Chicken Biryani,7
+2026-11-04,M005,Veg Biryani,0
+2026-11-04,M006,Paneer Butter Masala,3
+2026-11-04,M007,Butter Naan,8
+2026-11-04,M008,Filter Coffee,5
+2026-11-04,M009,Fresh Lime Soda,0
+2026-11-04,M010,Gulab Jamun,3
+2026-11-04,M011,Chicken 65,8
+2026-11-04,M012,Mushroom Pepper Fry,8
+2026-11-05,M001,Masala Dosa,4
+2026-11-05,M002,Idli (2 pcs),0
+2026-11-05,M003,Veg Meals,0
+2026-11-05,M004,Chicken Biryani,5
+2026-11-05,M005,Veg Biryani,1
+2026-11-05,M006,Paneer Butter Masala,4
+2026-11-05,M007,Butter Naan,0
+2026-11-05,M008,Filter Coffee,2
+2026-11-05,M009,Fresh Lime Soda,0
+2026-11-05,M010,Gulab Jamun,4
+2026-11-05,M011,Chicken 65,9
+2026-11-05,M012,Mushroom Pepper Fry,3
+2026-11-06,M001,Masala Dosa,2
+2026-11-06,M002,Idli (2 pcs),0
+2026-11-06,M003,Veg Meals,7
+2026-11-06,M004,Chicken Biryani,0
+2026-11-06,M005,Veg Biryani,0
+2026-11-06,M006,Paneer Butter Masala,1
+2026-11-06,M007,Butter Naan,4
+2026-11-06,M008,Filter Coffee,5
+2026-11-06,M009,Fresh Lime Soda,0
+2026-11-06,M010,Gulab Jamun,0
+2026-11-06,M011,Chicken 65,3
+2026-11-06,M012,Mushroom Pepper Fry,7
+2026-11-07,M001,Masala Dosa,0
+2026-11-07,M002,Idli (2 pcs),1
+2026-11-07,M003,Veg Meals,0
+2026-11-07,M004,Chicken Biryani,0
+2026-11-07,M005,Veg Biryani,5
+2026-11-07,M006,Paneer Butter Masala,1
+2026-11-07,M007,Butter Naan,0
+2026-11-07,M008,Filter Coffee,5
+2026-11-07,M009,Fresh Lime Soda,0
+2026-11-07,M010,Gulab Jamun,3
+2026-11-07,M011,Chicken 65,0
+2026-11-07,M012,Mushroom Pepper Fry,3
+2026-11-08,M001,Masala Dosa,5
+2026-11-08,M002,Idli (2 pcs),1
+2026-11-08,M003,Veg Meals,5
+2026-11-08,M004,Chicken Biryani,0
+2026-11-08,M005,Veg Biryani,8
+2026-11-08,M006,Paneer Butter Masala,3
+2026-11-08,M007,Butter Naan,10
+2026-11-08,M008,Filter Coffee,3
+2026-11-08,M009,Fresh Lime Soda,4
+2026-11-08,M010,Gulab Jamun,5
+2026-11-08,M011,Chicken 65,8
+2026-11-08,M012,Mushroom Pepper Fry,0
+2026-11-09,M001,Masala Dosa,3
+2026-11-09,M002,Idli (2 pcs),7
+2026-11-09,M003,Veg Meals,2
+2026-11-09,M004,Chicken Biryani,2
+2026-11-09,M005,Veg Biryani,6
+2026-11-09,M006,Paneer Butter Masala,1
+2026-11-09,M007,Butter Naan,2
+2026-11-09,M008,Filter Coffee,0
+2026-11-09,M009,Fresh Lime Soda,0
+2026-11-09,M010,Gulab Jamun,3
+2026-11-09,M011,Chicken 65,3
+2026-11-09,M012,Mushroom Pepper Fry,0
+2026-11-10,M001,Masala Dosa,3
+2026-11-10,M002,Idli (2 pcs),3
+2026-11-10,M003,Veg Meals,4
+2026-11-10,M004,Chicken Biryani,6
+2026-11-10,M005,Veg Biryani,2
+2026-11-10,M006,Paneer Butter Masala,6
+2026-11-10,M007,Butter Naan,5
+2026-11-10,M008,Filter Coffee,0
+2026-11-10,M009,Fresh Lime Soda,0
+2026-11-10,M010,Gulab Jamun,0
+2026-11-10,M011,Chicken 65,0
+2026-11-10,M012,Mushroom Pepper Fry,9
+2026-11-11,M001,Masala Dosa,3
+2026-11-11,M002,Idli (2 pcs),7
+2026-11-11,M003,Veg Meals,4
+2026-11-11,M004,Chicken Biryani,0
+2026-11-11,M005,Veg Biryani,0
+2026-11-11,M006,Paneer Butter Masala,4
+2026-11-11,M007,Butter Naan,3
+2026-11-11,M008,Filter Coffee,5
+2026-11-11,M009,Fresh Lime Soda,3
+2026-11-11,M010,Gulab Jamun,3
+2026-11-11,M011,Chicken 65,1
+2026-11-11,M012,Mushroom Pepper Fry,0
+2026-11-12,M001,Masala Dosa,1
+2026-11-12,M002,Idli (2 pcs),0
+2026-11-12,M003,Veg Meals,5
+2026-11-12,M004,Chicken Biryani,2
+2026-11-12,M005,Veg Biryani,8
+2026-11-12,M006,Paneer Butter Masala,0
+2026-11-12,M007,Butter Naan,2
+2026-11-12,M008,Filter Coffee,0
+2026-11-12,M009,Fresh Lime Soda,2
+2026-11-12,M010,Gulab Jamun,2
+2026-11-12,M011,Chicken 65,0
+2026-11-12,M012,Mushroom Pepper Fry,0
+2026-11-13,M001,Masala Dosa,1
+2026-11-13,M002,Idli (2 pcs),4
+2026-11-13,M003,Veg Meals,7
+2026-11-13,M004,Chicken Biryani,4
+2026-11-13,M005,Veg Biryani,2
+2026-11-13,M006,Paneer Butter Masala,1
+2026-11-13,M007,Butter Naan,1
+2026-11-13,M008,Filter Coffee,3
+2026-11-13,M009,Fresh Lime Soda,5
+2026-11-13,M010,Gulab Jamun,3
+2026-11-13,M011,Chicken 65,0
+2026-11-13,M012,Mushroom Pepper Fry,4
+2026-11-14,M001,Masala Dosa,3
+2026-11-14,M002,Idli (2 pcs),0
+2026-11-14,M003,Veg Meals,4
+2026-11-14,M004,Chicken Biryani,0
+2026-11-14,M005,Veg Biryani,5
+2026-11-14,M006,Paneer Butter Masala,0
+2026-11-14,M007,Butter Naan,6
+2026-11-14,M008,Filter Coffee,2
+2026-11-14,M009,Fresh Lime Soda,1
+2026-11-14,M010,Gulab Jamun,1
+2026-11-14,M011,Chicken 65,6
+2026-11-14,M012,Mushroom Pepper Fry,3
+2026-11-15,M001,Masala Dosa,5
+2026-11-15,M002,Idli (2 pcs),9
+2026-11-15,M003,Veg Meals,5
+2026-11-15,M004,Chicken Biryani,3
+2026-11-15,M005,Veg Biryani,0
+2026-11-15,M006,Paneer Butter Masala,8
+2026-11-15,M007,Butter Naan,9
+2026-11-15,M008,Filter Coffee,2
+2026-11-15,M009,Fresh Lime Soda,1
+2026-11-15,M010,Gulab Jamun,9
+2026-11-15,M011,Chicken 65,2
+2026-11-15,M012,Mushroom Pepper Fry,4
+2026-11-16,M001,Masala Dosa,0
+2026-11-16,M002,Idli (2 pcs),3
+2026-11-16,M003,Veg Meals,4
+2026-11-16,M004,Chicken Biryani,3
+2026-11-16,M005,Veg Biryani,0
+2026-11-16,M006,Paneer Butter Masala,3
+2026-11-16,M007,Butter Naan,0
+2026-11-16,M008,Filter Coffee,3
+2026-11-16,M009,Fresh Lime Soda,3
+2026-11-16,M010,Gulab Jamun,4
+2026-11-16,M011,Chicken 65,5
+2026-11-16,M012,Mushroom Pepper Fry,6
+2026-11-17,M001,Masala Dosa,1
+2026-11-17,M002,Idli (2 pcs),4
+2026-11-17,M003,Veg Meals,0
+2026-11-17,M004,Chicken Biryani,5
+2026-11-17,M005,Veg Biryani,6
+2026-11-17,M006,Paneer Butter Masala,1
+2026-11-17,M007,Butter Naan,3
+2026-11-17,M008,Filter Coffee,4
+2026-11-17,M009,Fresh Lime Soda,0
+2026-11-17,M010,Gulab Jamun,1
+2026-11-17,M011,Chicken 65,0
+2026-11-17,M012,Mushroom Pepper Fry,7
+2026-11-18,M001,Masala Dosa,2
+2026-11-18,M002,Idli (2 pcs),1
+2026-11-18,M003,Veg Meals,7
+2026-11-18,M004,Chicken Biryani,3
+2026-11-18,M005,Veg Biryani,4
+2026-11-18,M006,Paneer Butter Masala,0
+2026-11-18,M007,Butter Naan,4
+2026-11-18,M008,Filter Coffee,2
+2026-11-18,M009,Fresh Lime Soda,3
+2026-11-18,M010,Gulab Jamun,3
+2026-11-18,M011,Chicken 65,3
+2026-11-18,M012,Mushroom Pepper Fry,8
+2026-11-19,M001,Masala Dosa,6
+2026-11-19,M002,Idli (2 pcs),6
+2026-11-19,M003,Veg Meals,3
+2026-11-19,M004,Chicken Biryani,8
+2026-11-19,M005,Veg Biryani,2
+2026-11-19,M006,Paneer Butter Masala,3
+2026-11-19,M007,Butter Naan,1
+2026-11-19,M008,Filter Coffee,3
+2026-11-19,M009,Fresh Lime Soda,5
+2026-11-19,M010,Gulab Jamun,0
+2026-11-19,M011,Chicken 65,2
+2026-11-19,M012,Mushroom Pepper Fry,2
+2026-11-20,M001,Masala Dosa,0
+2026-11-20,M002,Idli (2 pcs),0
+2026-11-20,M003,Veg Meals,1
+2026-11-20,M004,Chicken Biryani,0
+2026-11-20,M005,Veg Biryani,0
+2026-11-20,M006,Paneer Butter Masala,6
+2026-11-20,M007,Butter Naan,2
+2026-11-20,M008,Filter Coffee,2
+2026-11-20,M009,Fresh Lime Soda,0
+2026-11-20,M010,Gulab Jamun,0
+2026-11-20,M011,Chicken 65,0
+2026-11-20,M012,Mushroom Pepper Fry,5
+2026-11-21,M001,Masala Dosa,2
+2026-11-21,M002,Idli (2 pcs),8
+2026-11-21,M003,Veg Meals,1
+2026-11-21,M004,Chicken Biryani,5
+2026-11-21,M005,Veg Biryani,0
+2026-11-21,M006,Paneer Butter Masala,1
+2026-11-21,M007,Butter Naan,8
+2026-11-21,M008,Filter Coffee,2
+2026-11-21,M009,Fresh Lime Soda,4
+2026-11-21,M010,Gulab Jamun,2
+2026-11-21,M011,Chicken 65,3
+2026-11-21,M012,Mushroom Pepper Fry,5
+2026-11-22,M001,Masala Dosa,3
+2026-11-22,M002,Idli (2 pcs),2
+2026-11-22,M003,Veg Meals,4
+2026-11-22,M004,Chicken Biryani,0
+2026-11-22,M005,Veg Biryani,4
+2026-11-22,M006,Paneer Butter Masala,4
+2026-11-22,M007,Butter Naan,0
+2026-11-22,M008,Filter Coffee,3
+2026-11-22,M009,Fresh Lime Soda,2
+2026-11-22,M010,Gulab Jamun,11
+2026-11-22,M011,Chicken 65,1
+2026-11-22,M012,Mushroom Pepper Fry,2
+2026-11-23,M001,Masala Dosa,10
+2026-11-23,M002,Idli (2 pcs),6
+2026-11-23,M003,Veg Meals,0
+2026-11-23,M004,Chicken Biryani,3
+2026-11-23,M005,Veg Biryani,1
+2026-11-23,M006,Paneer Butter Masala,4
+2026-11-23,M007,Butter Naan,3
+2026-11-23,M008,Filter Coffee,8
+2026-11-23,M009,Fresh Lime Soda,6
+2026-11-23,M010,Gulab Jamun,1
+2026-11-23,M011,Chicken 65,3
+2026-11-23,M012,Mushroom Pepper Fry,3
+2026-11-24,M001,Masala Dosa,2
+2026-11-24,M002,Idli (2 pcs),5
+2026-11-24,M003,Veg Meals,0
+2026-11-24,M004,Chicken Biryani,2
+2026-11-24,M005,Veg Biryani,3
+2026-11-24,M006,Paneer Butter Masala,8
+2026-11-24,M007,Butter Naan,2
+2026-11-24,M008,Filter Coffee,0
+2026-11-24,M009,Fresh Lime Soda,2
+2026-11-24,M010,Gulab Jamun,9
+2026-11-24,M011,Chicken 65,7
+2026-11-24,M012,Mushroom Pepper Fry,2
+2026-11-25,M001,Masala Dosa,3
+2026-11-25,M002,Idli (2 pcs),4
+2026-11-25,M003,Veg Meals,2
+2026-11-25,M004,Chicken Biryani,4
+2026-11-25,M005,Veg Biryani,0
+2026-11-25,M006,Paneer Butter Masala,3
+2026-11-25,M007,Butter Naan,2
+2026-11-25,M008,Filter Coffee,4
+2026-11-25,M009,Fresh Lime Soda,4
+2026-11-25,M010,Gulab Jamun,2
+2026-11-25,M011,Chicken 65,0
+2026-11-25,M012,Mushroom Pepper Fry,1
+2026-11-26,M001,Masala Dosa,3
+2026-11-26,M002,Idli (2 pcs),0
+2026-11-26,M003,Veg Meals,2
+2026-11-26,M004,Chicken Biryani,0
+2026-11-26,M005,Veg Biryani,8
+2026-11-26,M006,Paneer Butter Masala,0
+2026-11-26,M007,Butter Naan,4
+2026-11-26,M008,Filter Coffee,4
+2026-11-26,M009,Fresh Lime Soda,0
+2026-11-26,M010,Gulab Jamun,5
+2026-11-26,M011,Chicken 65,1
+2026-11-26,M012,Mushroom Pepper Fry,3
+2026-11-27,M001,Masala Dosa,0
+2026-11-27,M002,Idli (2 pcs),4
+2026-11-27,M003,Veg Meals,8
+2026-11-27,M004,Chicken Biryani,0
+2026-11-27,M005,Veg Biryani,0
+2026-11-27,M006,Paneer Butter Masala,8
+2026-11-27,M007,Butter Naan,5
+2026-11-27,M008,Filter Coffee,6
+2026-11-27,M009,Fresh Lime Soda,0
+2026-11-27,M010,Gulab Jamun,5
+2026-11-27,M011,Chicken 65,8
+2026-11-27,M012,Mushroom Pepper Fry,4
+2026-11-28,M001,Masala Dosa,3
+2026-11-28,M002,Idli (2 pcs),4
+2026-11-28,M003,Veg Meals,1
+2026-11-28,M004,Chicken Biryani,5
+2026-11-28,M005,Veg Biryani,1
+2026-11-28,M006,Paneer Butter Masala,1
+2026-11-28,M007,Butter Naan,1
+2026-11-28,M008,Filter Coffee,4
+2026-11-28,M009,Fresh Lime Soda,0
+2026-11-28,M010,Gulab Jamun,4
+2026-11-28,M011,Chicken 65,4
+2026-11-28,M012,Mushroom Pepper Fry,5
+2026-11-29,M001,Masala Dosa,1
+2026-11-29,M002,Idli (2 pcs),4
+2026-11-29,M003,Veg Meals,0
+2026-11-29,M004,Chicken Biryani,1
+2026-11-29,M005,Veg Biryani,0
+2026-11-29,M006,Paneer Butter Masala,2
+2026-11-29,M007,Butter Naan,4
+2026-11-29,M008,Filter Coffee,0
+2026-11-29,M009,Fresh Lime Soda,3
+2026-11-29,M010,Gulab Jamun,5
+2026-11-29,M011,Chicken 65,0
+2026-11-29,M012,Mushroom Pepper Fry,3
+2026-11-30,M001,Masala Dosa,3
+2026-11-30,M002,Idli (2 pcs),0
+2026-11-30,M003,Veg Meals,0
+2026-11-30,M004,Chicken Biryani,1
+2026-11-30,M005,Veg Biryani,1
+2026-11-30,M006,Paneer Butter Masala,2
+2026-11-30,M007,Butter Naan,0
+2026-11-30,M008,Filter Coffee,3
+2026-11-30,M009,Fresh Lime Soda,1
+2026-11-30,M010,Gulab Jamun,10
+2026-11-30,M011,Chicken 65,5
+2026-11-30,M012,Mushroom Pepper Fry,3
