@@ -1,4 +1,0 @@
-# forecast.py and the local API need only the standard library plus matplotlib
-matplotlib>=3.5
-# scripts/ (data cleaning and inspection)
-polars>=1.0
